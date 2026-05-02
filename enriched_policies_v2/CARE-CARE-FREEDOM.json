@@ -1,0 +1,590 @@
+{
+  "provider_information": {
+    "provider_id": "CARE",
+    "provider_name": "Care Health Insurance Limited",
+    "claim_settlement_ratio": 87.23,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": 1.82,
+    "network_hospitals_count": 18500,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "CARE-CARE-FREEDOM",
+    "plan_name": "Care Freedom",
+    "product_uin": "IRDA/NL-HLT/RHI/P-H/V.I/36/2014-15",
+    "policy_category": null,
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": 1,
+      "max_child": null,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Self",
+      "Spouse",
+      "Dependent Children"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": []
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Percentage of SI",
+      "limit_value": 1,
+      "is_percentage": true,
+      "max_cap_inr": null,
+      "room_category": null,
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "Percentage of SI",
+      "limit_value": 2,
+      "is_percentage": true,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 30,
+      "post_hospitalization_days": 30
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": "Annexure 1"
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": 0.1
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": false,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": false,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Automatic",
+      "trigger": "On Complete Exhaustion",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": false,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": 1,
+      "vaccination_covered": false
+    },
+    "mental_health_cover": {
+      "is_covered": false,
+      "as_per_mhca_2017": false
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": true,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": null,
+    "max_bonus_percentage": null,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 24,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Arthritis (if non-infective)",
+      "Osteoarthritis and Osteoporosis",
+      "Gout",
+      "Rheumatism",
+      "Spinal Disorders",
+      "Joint Replacement Surgery",
+      "Surgical treatments for Benign ear, nose and throat (ENT) disorders and surgeries (including but not limited to Adenoidectomy, Mastoidectomy, Tonsillectomy and Tympanoplasty), Nasal Septum Deviation, Sinusitis and related disorders",
+      "Benign Prostatic Hypertrophy",
+      "Cataract",
+      "Dilatation and Curettage",
+      "Fissure / Fistula in anus",
+      "Hemorrhoids / Piles",
+      "Pilonidal Sinus",
+      "Ulcers of Gastro Intestinal tract",
+      "Surgery of Genito urinary system unless necessitated by malignancy",
+      "All types of Hernia",
+      "Hydrocele",
+      "Hysterectomy for menorrhagia or fibromyoma or prolapse of uterus unless necessitated by malignancy",
+      "Internal tumors, skin tumors, cysts, nodules, polyps including breast lumps (each of any kind) unless malignant",
+      "Kidney Stone / Ureteric Stone / Lithotripsy/Gall Bladder Stone",
+      "Myomectomy for fibroids",
+      "Varicose veins and varicose ulcers",
+      "Pancreatitis",
+      "End stage liver disease",
+      "Procedures for Retinal disorders",
+      "Cerebrovascular accident",
+      "Renal Failure / End Stage Renal Disease",
+      "Cardiomyopathies",
+      "Myocardial Infarction",
+      "Heart Failure",
+      "Arrhythmia/Heart blocks",
+      "All types of Cancer",
+      "Arthroscopic Knee Surgeries/ACL Reconstruction/Meniscal and Ligament Repair"
+    ],
+    "maternity_months": null,
+    "ped_buyback_available": false,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": null,
+      "age_based": [
+        {
+          "age_range": "71+",
+          "percentage": 10
+        }
+      ],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [
+    {
+      "condition_name": "Treatment of Cataract",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatment of Total Knee Replacement",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Surgery for treatment of all types of Hernia",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Hysterectomy",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Surgeries for Benign Prostate Hypertrophy (BPH)",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Surgical treatment of stones of renal system",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatment of Cerebrovascular and Cardiovascular disorders",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatments/Surgeries for Cancer",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatment of other renal complications and Disorders",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatment for breakage of bones",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 24,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": null
+    }
+  ],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Any condition or treatment as specified in Annexure-II",
+        "description": "Any Claim in respect of any Insured Person for, arising out of or directly or indirectly due to any of the following shall not be admissible unless expressly stated to the contrary elsewhere in the Policy terms and conditions",
+        "exception": null
+      },
+      {
+        "name": "Treatment/consultation in listed hospitals",
+        "description": "The Company shall not admit any Claim in respect of an Insured Person which involves treatment/consultation in any of the hospitals as listed in Annexure - III.",
+        "exception": null
+      },
+      {
+        "name": "Sexually transmitted diseases",
+        "description": "Any condition directly or indirectly caused by or associated with any sexually transmitted disease, including Genital Warts, Syphilis, Gonorrhoea, Genital Herpes, Chlamydia, Pubic Lice and Trichomoniasis, Acquired Immuno Deficiency Syndrome (AIDS) whether or not arising out of HIV, Human T-Cell Lymphotropic Virus Type III (HTLV-III or IITLB-III) or Lymphadinopathy Associated Virus (LAV) or the mutants derivative or Variations Deficiency Syndrome or any Syndrome or condition of a similar kind.",
+        "exception": null
+      },
+      {
+        "name": "Pregnancy, childbirth, maternity, abortion",
+        "description": "Any treatment arising from or traceable to pregnancy (including voluntary termination), miscarriage (unless due to an Accident), childbirth, maternity (including caesarian section), abortion or complications of any of these. This exclusion will not apply to ectopic pregnancy.",
+        "exception": "This exclusion will not apply to ectopic pregnancy."
+      },
+      {
+        "name": "Fertility, sterilization, birth control",
+        "description": "Any treatment arising from or traceable to any fertility, sterilization, birth control procedures, contraceptive supplies or services including complications arising due to supplying services or Assisted Reproductive Technology.",
+        "exception": null
+      },
+      {
+        "name": "Treatment by unauthorized practitioner",
+        "description": "Treatment taken from anyone who is not a Medical Practitioner or from a Medical Practitioner who is practicing outside the discipline for which he is licensed or any kind of self-medication.",
+        "exception": null
+      },
+      {
+        "name": "Routine eye and ear examinations, dentures, artificial teeth",
+        "description": "Charges incurred in connection with cost of routine eye and ear examinations, dentures, artificial teeth and all other similar external appliances and / or devices whether for diagnosis or treatment.",
+        "exception": null
+      },
+      {
+        "name": "Unproven/Experimental or investigational treatments",
+        "description": "Unproven/Experimental or investigational treatments which are not consistent with or incidental to the diagnosis and treatment of the positive existence or presence of any Illness for which confinement is required at a Hospital. Any Illness or treatment which is a result or a consequence of undergoing such experimental or unproven treatment.",
+        "exception": null
+      },
+      {
+        "name": "High Intensity Focused Ultra Sound, Balloon Sinuplasty, Enhanced External Counter Pulsation Therapy and related therapies",
+        "description": "Expenses incurred on High Intensity Focused Ultra Sound, Balloon Sinuplasty, Enhanced External Counter Pulsation Therapy and related therapies. Deep Brain Simulation, Hyperbaric Oxygen Therapy, Robotic Surgery, Holmium Laser Enucleation of Prostate, KTP Laser surgeries, Femto laser surgeries and such other similar therapies.",
+        "exception": null
+      },
+      {
+        "name": "Prosthesis, corrective devices, external durable medical equipment",
+        "description": "Any expenses incurred on prosthesis, corrective devices, external durable medical equipment of any kind, like wheelchairs, walkers, belts, collars, caps, splints, braces, stockings of any kind, diabetic footwear, glucometer/thermometer, crutches, ambulatory devices, instruments used in treatment of sleep apnea syndrome (C.P.A.P) or continuous ambulatory peritoneal dialysis (C.A.P.D.) and oxygen concentrator for asthmatic condition, cost of cochlear implants and related surgery.",
+        "exception": null
+      },
+      {
+        "name": "Treatment related to sleep disorder or sleep apnea syndrome, general debility",
+        "description": "Any treatment related to sleep disorder or sleep apnea syndrome, general debility convalescence, cure, rest cure, health hydros, nature cure clinics, sanatorium treatment, Rehabilitation measures, private duty nursing, respite care, long-term nursing care, custodial care or any treatment in an establishment that is not a Hospital.",
+        "exception": null
+      },
+      {
+        "name": "External Congenital Anomaly, genetic disorders or illness or defects or anomalies",
+        "description": "Treatment of any external Congenital Anomaly, genetic disorders or illness or defects or anomalies or treatment relating to external birth defects.",
+        "exception": null
+      },
+      {
+        "name": "Mental illness, stress or psychological disorders",
+        "description": "Treatment of mental illness, stress or psychological disorders.",
+        "exception": null
+      },
+      {
+        "name": "Aesthetic treatment, cosmetic surgery or plastic surgery",
+        "description": "Aesthetic treatment, cosmetic surgery or plastic surgery or related treatment of any description, including any complication arising from these treatments, other than as may be necessitated due to an Injury, cancer or burns.",
+        "exception": "other than as may be necessitated due to an Injury, cancer or burns."
+      },
+      {
+        "name": "Treatment/surgery for change of sex or gender reassignments",
+        "description": "Any treatment/surgery for change of sex or gender reassignments including any complication arising from these treatments.",
+        "exception": null
+      },
+      {
+        "name": "Circumcision",
+        "description": "Circumcision unless necessary for treatment of an Illness or as may be necessitated due to an Accident.",
+        "exception": "unless necessary for treatment of an Illness or as may be necessitated due to an Accident."
+      },
+      {
+        "name": "Preventive care, vaccination",
+        "description": "All preventive care, vaccination, including inoculation and immunizations (except in case of post-bite treatment), vitamins and tonics.",
+        "exception": "except in case of post-bite treatment"
+      },
+      {
+        "name": "Artificial life maintenance",
+        "description": "Artificial life maintenance, including life support machine use, where such support machine use, where such treatment will not result in recovery or restoration of the previous state of health.",
+        "exception": null
+      },
+      {
+        "name": "Donor treatment",
+        "description": "All expenses related to donor treatment, including surgery to remove organs from the donor, in case of transplant surgery.",
+        "exception": null
+      },
+      {
+        "name": "Non-allopathic treatment",
+        "description": "Non-allopathic treatment.",
+        "exception": null
+      },
+      {
+        "name": "OPD Treatment",
+        "description": "Any OPD Treatment.",
+        "exception": null
+      },
+      {
+        "name": "Treatment received outside India",
+        "description": "Treatment received outside India.",
+        "exception": null
+      },
+      {
+        "name": "Diagnostic, X-ray or laboratory examinations",
+        "description": "Charges incurred at Hospital primarily for diagnostic, X-ray or laboratory examinations not consistent with or incidental to the diagnosis and treatment of the positive existence or presence of any Illness or Injury, for which In-patient Care/ Day Care Treatment is required.",
+        "exception": null
+      },
+      {
+        "name": "War",
+        "description": "War (whether declared or not) and war like occurrence or invasion, acts of foreign enemies, hostilities, civil war, rebellion, revolutions, insurrections, mutiny, military or usurped power, seizure, capture, arrest, restraints and detainment of all kinds.",
+        "exception": null
+      },
+      {
+        "name": "Breach of law",
+        "description": "Any Illness or Injury directly or indirectly resulting or arising from or occurring during commission of any breach of any law by the Insured Person with any criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Self-destruction or self-inflicted Injury",
+        "description": "Act of self-destruction or self-inflicted Injury, attempted suicide or suicide while sane or insane or Illness or Injury attributable to consumption, use, misuse or abuse of tobacco, intoxicating drugs and alcohol or hallucinogens.",
+        "exception": null
+      },
+      {
+        "name": "Medical certificate, treatment or Illness related documents",
+        "description": "Any charges incurred to procure any medical certificate, treatment or Illness related documents pertaining to any period of Hospitalization or Illness.",
+        "exception": null
+      },
+      {
+        "name": "Personal comfort and convenience items or services",
+        "description": "Personal comfort and convenience items or services including but not limited to T.V. (wherever specifically charged separately), charges for access to telephone and telephone calls (wherever specifically charged separately), foodstuffs (except patient's diet), cosmetics, hygiene articles, body or baby care products and bath additive, barber or beauty service, guest service as well as similar incidental services and supplies.",
+        "exception": null
+      },
+      {
+        "name": "RMO charges, service charge, surcharge, night charges",
+        "description": "Expenses related to any kind of RMO charges, service charge, surcharge, night charges levied by the Hospital under whatever head.",
+        "exception": null
+      },
+      {
+        "name": "Nuclear, chemical or biological attack or weapons",
+        "description": "Nuclear, chemical or biological attack or weapons, contributed to, caused by, resulting from or from any other cause or event contributing concurrently or in any other sequence to the loss, claim or expense. For the purpose of this exclusion:",
+        "exception": null
+      },
+      {
+        "name": "Impairment of an Insured Person's intellectual faculties",
+        "description": "Impairment of an Insured Person's intellectual faculties by abuse of stimulants or depressants",
+        "exception": null
+      },
+      {
+        "name": "Alopecia, wigs and/or toupee and all hair or hair fall treatment and products.",
+        "description": "Alopecia, wigs and/or toupee and all hair or hair fall treatment and products.",
+        "exception": null
+      },
+      {
+        "name": "Treatment taken in a clinic, rest home, convalescent home",
+        "description": "Any treatment taken in a clinic, rest home, convalescent home for the addicted, detoxification center, sanatorium, home for the aged, mentally disturbed, remodeling clinic or similar institutions.",
+        "exception": null
+      },
+      {
+        "name": "Multifocal lens implantation for cataract.",
+        "description": "Multifocal lens implantation for cataract.",
+        "exception": null
+      },
+      {
+        "name": "Remicade, Avastin or similar injectable treatment.",
+        "description": "Remicade, Avastin or similar injectable treatment.",
+        "exception": null
+      },
+      {
+        "name": "Oral Chemotherapy.",
+        "description": "Oral Chemotherapy.",
+        "exception": null
+      },
+      {
+        "name": "Hazardous Activities",
+        "description": "Any claim related to Hazardous Activities.",
+        "exception": null
+      },
+      {
+        "name": "Pre-existing disorders",
+        "description": "If the Insured Person is suffering from or has been diagnosed with or has been treated for any of the following disorders prior to the first Policy Start Date, then costs of treatment related to or arising from the disorder whether directly or indirectly will be permanently excluded from coverage under the Policy:-",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Illness during first 30 days",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      },
+      {
+        "name": "Specific Illnesses or Surgical Procedures",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "Pre-existing Disease",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Good Health+",
+      "addon_type": "Optional Cover",
+      "description": "Entitles the Insured Person to avail up to 8 consultations with Network Service Providers, up to the limit per consultation and the applicable Co-pay specified in the Policy Certificate.",
+      "premium_impact": null,
+      "key_benefit": "Avail consultations with Network Service Providers and discounts at pharmacies and wellness centers."
+    },
+    {
+      "addon_name": "Home Care",
+      "addon_type": "Optional Cover",
+      "description": "Indemnifies the Insured Person for the expenses incurred up to up to the limit of Rs. 1,000 per day towards the hiring of a Qualified Nurse with the purpose of providing necessary care and convenience to the Insured Person to perform his necessary daily activities, which facilitate his necessary activities of daily living and are recommended and certified by a Medical Practitioner to be necessary in writing",
+      "premium_impact": null,
+      "key_benefit": "Covers expenses for hiring a Qualified Nurse for home care."
+    },
+    {
+      "addon_name": "Health Check+",
+      "addon_type": "Optional Cover",
+      "description": "Provides annual health check-up for the Insured Person for the list of medical tests specified.",
+      "premium_impact": null,
+      "key_benefit": "Provides annual health check-up with specified medical tests."
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "Submit a pre-authorization form to the Company for approval. Only upon due approval from the Company, Cashless Facility can be availed at any Network Hospital.",
+        "Present the health card provided by the Company under this Policy along with a valid photo identification document (Voter ID card / Driving License / Passport / PAN Card or any other identification documentation as approved by the Company).",
+        "The Company will confirm in writing authorization or rejection of the request to avail Cashless Facility for the Insured Person's Hospitalization.",
+        "If the request for availing Cashless Facility is authorized by the Company, then payment for the Medical Expenses incurred in respect of the Insured Person shall not have to be made to the extent that such Medical Expenses are covered under this Policy and fall within the amount authorized in writing by the Company for availing Cashless Facility. All original bills and evidence of treatment for the Medical Expenses incurred in respect of the Hospitalization of the Insured Person and all other information and documentation specified at Clause 6.4 shall be submitted to the Network Provider immediately and in any event before the Insured Person's discharge from Hospital."
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 48,
+      "submission_within_days": 15,
+      "settlement_tat_days": 30
+    },
+    "documents_required": [
+      "Duly completed and signed Claim form, in original",
+      "Medical Practitioner's referral letter advising Hospitalization",
+      "Medical Practitioner's prescription advising drugs/diagnostic tests/consultation",
+      "Original bills, receipts and discharge card from the Hospital/Medical Practitioner",
+      "Original bills from pharmacy/chemists",
+      "Original pathological/diagnostic test reports/radiology reports and payment receipts",
+      "Indoor case papers",
+      "Original investigation test reports and payment receipts",
+      "Ambulance Receipt",
+      "Any other document as required by the Company to assess the Claim"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T19:23:52.783395",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "Care_Freedom_TandC",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Care/Care Freedom/Care_Freedom_TandC.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": [],
+    "enriched_at": "2026-01-11T02:41:44.441071",
+    "enriched_fields": [
+      "claim_settlement_ratio",
+      "network_hospitals_count",
+      "solvency_ratio"
+    ]
+  }
+}

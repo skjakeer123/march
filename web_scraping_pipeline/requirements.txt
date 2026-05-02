@@ -1,0 +1,64 @@
+# Web Scraping Pipeline Requirements
+
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.3
+
+# MCP Tools (Firecrawl integration)
+# Note: Install via MCP configuration in Claude Code
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database
+sqlite3  # Built-in with Python
+
+# Scheduling & automation
+schedule>=1.2.0
+python-crontab>=3.0.0
+
+# Logging & monitoring
+python-json-logger>=2.0.7
+
+# Browser automation (fallback for complex sites)
+selenium>=4.15.0
+playwright>=1.40.0
+
+# Text processing
+regex>=2023.10.3
+
+# Validation
+pydantic>=2.5.0
+
+# Testing
+pytest>=7.4.3
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+
+# API clients
+httpx>=0.25.2
+
+# Configuration
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+
+# Async support
+aiohttp>=3.9.1
+asyncio>=3.4.3
+
+# Retry & rate limiting
+tenacity>=8.2.3
+ratelimit>=2.2.1
+
+# Data validation & quality
+cerberus>=1.3.5
+jsonschema>=4.20.0
+
+# Email notifications
+smtplib  # Built-in with Python
+
+# CLI tools
+click>=8.1.7
+rich>=13.7.0

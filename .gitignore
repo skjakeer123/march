@@ -1,0 +1,134 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+backend.log
+backend_output.log
+
+# Database
+*.db-journal
+# Allow the main database to be committed for deployment
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.hypothesis/
+
+# Build outputs
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+# Large data directories (uncomment if you want to ignore)
+Health_Policy/
+Term_Policy/
+results/
+outputs/
+
+# Temporary files
+*.tmp
+*.temp
+*_temp.json
+*.bak
+
+# JupyterNotebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ngrok
+ngrok.yml
+.ngrok2/
+
+# Streamlit comparison test app (temporary)
+qa_comparison_test/
+*.zip
+
+# Temporary Excel files and backups
+~$*.xlsx
+~$*.xls
+*.xlsx#
+predefined_qa_database_*.xlsx
+!predefined_qa_database_20251021_223029.xlsx
+policy_features_qa_*.xlsx
+!policy_features_qa_20251022_205957.xlsx
+
+# Deployment scripts (temporary)
+deploy_to_gcp.sh
+fix_and_deploy.sh
+deploy/
+DEPLOY_NOW.md
+GCLOUD_DEPLOYMENT.md
+MANUAL_DEPLOY_STEPS.md
+
+# Database files (local development only)
+*.db
+backend/*.db
+policy_database.db
+
+# Policy document PDFs (large binary files)
+Policy Documents/

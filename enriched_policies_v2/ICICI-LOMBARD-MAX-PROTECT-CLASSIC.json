@@ -1,0 +1,407 @@
+{
+  "provider_information": {
+    "provider_id": "ICICI Lombard",
+    "provider_name": "ICICI Lombard General Insurance Company Limited",
+    "claim_settlement_ratio": 91.42,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": 2.43,
+    "network_hospitals_count": 10000,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "ICICI-LOMBARD-MAX-PROTECT-CLASSIC",
+    "plan_name": "MaxProtect",
+    "product_uin": "ICIHLIP24084V012324",
+    "policy_category": "Individual",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": null,
+      "max_child": null,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Spouse",
+      "Dependent Children",
+      "Brother(s)",
+      "Sister(s)",
+      "Dependent parent(s)"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [],
+    "policy_term_options": [
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Specific Room Type",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "As Per Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 180
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": 10000,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Unlimited",
+      "trigger": "For Different Illness",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": null,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": null,
+      "from_day": null,
+      "vaccination_covered": null
+    },
+    "mental_health_cover": {
+      "is_covered": null,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": false,
+      "is_addon": null,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": 10000,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 20,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 48,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Surgery on tonsils, adenoids and sinuses",
+      "Mastoidectomy",
+      "Tympanoplasty",
+      "Myomectomy, Hysterectomy unless because of malignancy",
+      "All types of Skin and internal tumours/ cysts/nodules/ polyps of any kind including breast lumps unless malignant",
+      "Benign Prostatic Hypertrophy",
+      "Cataract & age related eye ailments",
+      "Gastric and Duodenal erosions & ulcers",
+      "Arthritis, gout, rheumatism and spinal disorders",
+      "All types of Hernia, Hydrocele",
+      "Fissures &/or Fistula in anus, haemorrhoids/piles",
+      "Prolapse inter vertebral disc & spinal diseases unless arising from accident",
+      "Joint replacements unless due to accident",
+      "Sinusitis and related disorders",
+      "Stones in the urinary and biliary systems",
+      "Dilatation and curettage, Endometriosis",
+      "Dialysis required for chronic renal failure",
+      "Deviated Nasal Septum",
+      "Varicose Veins/ Varicose Ulcers"
+    ],
+    "maternity_months": null,
+    "ped_buyback_available": true,
+    "ped_buyback_reduces_to_months": 24
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": false,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": false,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Breach of law",
+        "description": "Expenses for treatment directly arising from or being a consequence of the Insured person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Excluded providers",
+        "description": "Expenses incurred towards treatment in any hospital or by any doctor or any other provider specifically excluded by us and disclosed on our website / notified to you are not admissible. However, in case of life threatening situations or following an accident, expenses up to the stage of stabilisation are payable but not the complete claim.",
+        "exception": null
+      },
+      {
+        "name": "Treatment for alcoholism, drug or substance abuse",
+        "description": "Treatment for alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in health hydros, nature cure clinics, spas or similar establishments",
+        "description": "Treatments received in health hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription",
+        "description": "Dietary supplements and substances that can be purchased without prescription, including but not limited to vitamins, minerals and organic substances unless prescribed by a doctor as part of hospitalisation claim or day care procedure.",
+        "exception": null
+      },
+      {
+        "name": "Refractive error",
+        "description": "Expenses related to the treatment for correction of eye sight due to refractive error less than 7.5 dioptres.",
+        "exception": null
+      },
+      {
+        "name": "Unproven treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for any treatment.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and infertility",
+        "description": "Expenses related to birth control, sterility and infertility. This includes:\ni. Any type of contraception, sterilization\nii. Assisted reproductive services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIST, ICSI\niii. Gestational surrogacy\niv. Reversal of sterilization",
+        "exception": null
+      },
+      {
+        "name": "Hazardous or adventure sports",
+        "description": "Expenses related to any treatment required due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Cosmetic or plastic surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless needed because of an accident, burn(s) or cancer or as part of the medically necessary treatment to remove a direct and immediate health risk to the insured.",
+        "exception": "needed because of an accident, burn(s) or cancer or as part of the medically necessary treatment to remove a direct and immediate health risk to the insured"
+      },
+      {
+        "name": "Any injury or illness caused by or arising from or attributed to war, invasion, acts of foreign enemies, hostilities (whether war be declared or not), civil war, commotion, unrest, rebellion, revolution, military or usurped power or confiscation or nationalisation or requisition of or damage by or under the order of any government or public local authority.",
+        "description": "Any injury or illness caused by or arising from or attributed to war, invasion, acts of foreign enemies, hostilities (whether war be declared or not), civil war, commotion, unrest, rebellion, revolution, military or usurped power or confiscation or nationalisation or requisition of or damage by or under the order of any government or public local authority.",
+        "exception": null
+      },
+      {
+        "name": "Any Illness or Injury caused by or contributed to by nuclear weapons/materials or arising from or contributed to by ionising radiation or contamination by radioactivity by any nuclear fuel or from any nuclear waste or from the combustion of nuclear fuel.",
+        "description": "Any Illness or Injury caused by or contributed to by nuclear weapons/materials or arising from or contributed to by ionising radiation or contamination by radioactivity by any nuclear fuel or from any nuclear waste or from the combustion of nuclear fuel.",
+        "exception": null
+      },
+      {
+        "name": "Intentional self-injury",
+        "description": "Intentional self-injury (whether arising from an attempt to commit suicide or otherwise) will not be covered.",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-existing diseases",
+        "waiting_period_months": 48,
+        "buyback_available": true
+      },
+      {
+        "name": "Specified disease/procedure waiting period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "30-day waiting period",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      },
+      {
+        "name": "Bariatric surgery",
+        "waiting_period_months": 36,
+        "buyback_available": false
+      },
+      {
+        "name": "Worldwide Cover",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Pre-exiting disease (PED) waiting period reduction",
+      "addon_type": "Optional cover",
+      "description": "On payment of additional premium, waiting period for Medical Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be reduced to 24 months of continuous coverage after the date of inception of the first policy with insurer.",
+      "premium_impact": "additional premium",
+      "key_benefit": "PED waiting period reduced to 24 months"
+    },
+    {
+      "addon_name": "Room eligibility",
+      "addon_type": "Optional cover",
+      "description": "On payment of applicable premium, the Insured Person shall be eligible to change the room category as specified in the Policy Schedule/ Product Benefit Table",
+      "premium_impact": "applicable premium",
+      "key_benefit": "Change the room category"
+    },
+    {
+      "addon_name": "Air Ambulance Cover",
+      "addon_type": "Additional cover",
+      "description": "We will cover the expenses incurred on Air Ambulance services up to the Annual Sum Insured which are offered by a healthcare or an air ambulance service provider and which have been used during the Policy Period to transfer the Insured Person to the nearest Hospital with adequate emergency facilities for the provision of Emergency Care",
+      "premium_impact": "N/A",
+      "key_benefit": "Covers air ambulance expenses"
+    },
+    {
+      "addon_name": "Home Care Treatment",
+      "addon_type": "Additional cover",
+      "description": "We will cover the Medical Expenses incurred by the Insured Person on Home Care Treatment as mentioned in policy schedule provided that: a) The Medical Practitioner advices the Insured Person in writing to undergo treatment at home b) There is a continuous active line of treatment with monitoring of the health status by a Medical Practitioner for each day through the duration of the home care treatment.",
+      "premium_impact": "N/A",
+      "key_benefit": "Covers medical expenses incurred on home care treatment"
+    },
+    {
+      "addon_name": "Worldwide Cover",
+      "addon_type": "Additional cover",
+      "description": "We will cover the Insured person for hospitalization expenses including planned hospitalisation incurred outside India up to the Annual Sum Insured maximum up to \u20b93 Crore subject to the terms & conditions specified hereunder",
+      "premium_impact": "N/A",
+      "key_benefit": "Covers hospitalization expenses incurred outside India"
+    },
+    {
+      "addon_name": "Claim Protector",
+      "addon_type": "Additional cover",
+      "description": "If a claim has been accepted under the \"Inpatient Care\" or \"Daycare Procedure/Treatments\" Cover, the items which are included in the List of Excluded items (Please refer List I- Items for which coverage is not available in the Policy), which are non - payable, to the particular claim, will become payable.",
+      "premium_impact": "N/A",
+      "key_benefit": "Covers non-payable items"
+    },
+    {
+      "addon_name": "Preventive Health Check-up",
+      "addon_type": "Additional cover",
+      "description": "The Company will cover the cost of health check-up on cashless basis up to \u20b910,000 in a policy year. Only that Insured / Insured Person who has attained minimum age of 21 years at the time of first policy/Renewal shall be eligible for a health check-up.",
+      "premium_impact": "N/A",
+      "key_benefit": "Covers the cost of health check-up"
+    },
+    {
+      "addon_name": "Second Opinion for Critical Illness",
+      "addon_type": "Additional cover",
+      "description": "We shall arrange E-opinion on a cashless basis from our empanelled Medical Practitioners in case the Insured Person is diagnosed with any of the below listed critical Illnesses during the Policy Period, and at his/her sole discretion chooses to avail an E-opinion",
+      "premium_impact": "N/A",
+      "key_benefit": "Arranges E-opinion on a cashless basis"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": 2,
+      "process_steps": [
+        "Prior to taking treatment and/or incurring Medical Expenses at a Network Provider, You must contact the Company or Our in house claim processing team accompanied with full particulars namely, Policy Number, Your name, Your relationship with Proposer, nature of Illness or Injury, name and address of the Medical Practitioner/ Hospital and any other information that may be relevant to the Illness/ Injury/ Hospitalisation.",
+        "You must request pre-authorisation at least 48 hours before a planned Hospitalisation and in case of an emergency situation, within 24 hours of Hospitalisation.",
+        "To avail of Cashless Hospitalisation facility, you are required to produce the health card, as provided to You with this Policy, subject to the terms and conditions for the usage of the said health card Or You can seek pre authorization by providing Your Policy number and ID proof to the hospital who can co-ordinate with Our claim team to provide cashless facility.",
+        "We will consider Your request after having obtained accurate and complete information for the Illness or Injury for which cashless Hospitalisation facility is sought by You and We will confirm Your request in writing."
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": null,
+      "submission_within_days": 30,
+      "settlement_tat_days": 30
+    },
+    "documents_required": [
+      "Duly completed Claim form signed by You and the Medical Practitioner.",
+      "Original bills, receipts and discharge certificate/card from the Hospital/Medical Practitioner",
+      "Original bills from chemists supported by proper prescription.",
+      "Original investigation test reports and payment receipts.",
+      "Indoor case papers",
+      "Medical Practitioner's referral letter advising Hospitalisation in non-Accident cases.",
+      "Any other document as required by Us or Our In house claim processing team to investigate the Claim or Our obligation to make payment for it"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T19:41:30.472993",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "policy-wordings_maxprotect",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/ICICI Lombard/Max Protect Classic/policy-wordings_maxprotect.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": [],
+    "enriched_at": "2026-01-11T02:41:44.444567",
+    "enriched_fields": [
+      "claim_settlement_ratio",
+      "network_hospitals_count",
+      "solvency_ratio"
+    ]
+  }
+}

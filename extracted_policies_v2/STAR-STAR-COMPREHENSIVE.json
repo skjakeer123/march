@@ -1,0 +1,426 @@
+{
+  "provider_information": {
+    "provider_id": "STAR",
+    "provider_name": "Star Health and Allied Insurance Company Limited",
+    "claim_settlement_ratio": null,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": null,
+    "network_hospitals_count": null,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "STAR-STAR-COMPREHENSIVE",
+    "plan_name": "STAR COMPREHENSIVE INSURANCE POLICY",
+    "product_uin": "SHAHLIP25037V082425",
+    "policy_category": "Individual, Family Floater",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": "V.22/2024"
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": 70,
+      "min_child_days": 91,
+      "max_child": 25,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Self",
+      "Spouse",
+      "Dependent Children"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": true,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      500000,
+      750000,
+      1000000,
+      1500000,
+      2000000,
+      2500000,
+      5000000,
+      7500000,
+      10000000
+    ],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 30,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Specific Room Type",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Single Private AC",
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 90
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": 250000
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Automatic",
+      "trigger": "On Complete Exhaustion",
+      "times_per_year": 1
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": 24,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": true
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": 1,
+      "vaccination_covered": true
+    },
+    "mental_health_cover": {
+      "is_covered": true,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": false,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": "every claim free year"
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 50,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 36,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Treatment of Cataract and diseases of the anterior and posterior chamber of the Eye",
+      "Diseases of ENT",
+      "Diseases related to Thyroid",
+      "Benign diseases of the breast",
+      "Subcutaneous Benign Lumps",
+      "Sebaceous cyst",
+      "Dermoid cyst",
+      "Mucous cyst lip / cheek",
+      "Carpal Tunnel Syndrome",
+      "Trigger Finger",
+      "Lipoma",
+      "Neurofibroma",
+      "Fibroadenoma",
+      "Ganglion",
+      "All treatments (Conservative, Operative treatment) and all types of intervention for Diseases related to Tendon, Ligament, Fascia, Bones and Joint Including Arthroscopy and Arthroplasty / Joint Replacement",
+      "All types of treatment for Degenerative disc and Vertebral diseases including Replacement of bones and joints and Degenerative diseases of the Musculo-skeletal system",
+      "Prolapse of Intervertebral Disc",
+      "All treatments (conservative, interventional, laparoscopic and open) related to Hepato-pancreato-biliary diseases including Gall bladder and Pancreatic calculi",
+      "All types of management for Kidney and Genitourinary tract calculi",
+      "All types of Hernia",
+      "Desmoid Tumor",
+      "Umbilical Granuloma",
+      "Umbilical Sinus",
+      "Umbilical Fistula",
+      "All treatments (conservative, interventional, laparoscopic and open) related to all Diseases of Cervix, Uterus, Fallopian tubes, Ovaries, Uterine Bleeding, Pelvic Inflammatory Diseases",
+      "All Diseases of Prostate",
+      "Stricture Urethra",
+      "all Obstructive Uropathies",
+      "Benign Tumours of Epididymis",
+      "Spermatocele",
+      "Varicocele",
+      "Hydrocele",
+      "Fistula",
+      "Fissure in Ano",
+      "Hemorrhoids",
+      "Pilonidal Sinus and Fistula",
+      "Rectal Prolapse",
+      "Stress Incontinence",
+      "Varicose veins and Varicose ulcers",
+      "All types of transplant and related surgeries",
+      "Congenital Internal disease / defect"
+    ],
+    "maternity_months": 24,
+    "ped_buyback_available": true,
+    "ped_buyback_reduces_to_months": 12
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": 10,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": false,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Obesity/Weight Control",
+        "description": "Expenses related to the surgical treatment of obesity that does not fulfill all the conditions mentioned in the policy document.",
+        "exception": null
+      },
+      {
+        "name": "Change-of-Gender treatments",
+        "description": "Expenses related to any treatment, including surgical management, to change characteristics of the body to those of the opposite sex.",
+        "exception": null
+      },
+      {
+        "name": "Cosmetic or plastic Surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured.",
+        "exception": "Covered if for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured."
+      },
+      {
+        "name": "Hazardous or Adventure sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Breach of law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Excluded Providers",
+        "description": "Expenses incurred towards treatment in any hospital or by any Medical Practitioner or any other provider specifically excluded by the Insurer and disclosed in its website / notified to the policyholders are not admissible.",
+        "exception": "Expenses up to the stage of stabilization are payable but not the complete claim in case of life threatening situations or following an accident."
+      },
+      {
+        "name": "Treatment for Alcoholism, drug or substance abuse or any addictive condition and consequences thereof",
+        "description": "Expenses related to treatment for Alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in health hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons",
+        "description": "Expenses related to treatments received in health hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription",
+        "description": "Expenses related to dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a medical practitioner as part of hospitalization claim or day care procedure",
+        "exception": "Covered if prescribed by a medical practitioner as part of hospitalization claim or day care procedure"
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and Infertility",
+        "description": "Expenses related to sterility and infertility. This includes any type of contraception, sterilization, Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI, Gestational Surrogacy, Reversal of sterilization",
+        "exception": null
+      },
+      {
+        "name": "Intentional self injury",
+        "description": "Expenses related to intentional self injury.",
+        "exception": null
+      },
+      {
+        "name": "Injury/disease caused by or arising from or attributable to war, invasion, act of foreign enemy, warlike operations (whether war be declared or not)",
+        "description": "Expenses related to injury/disease caused by or arising from or attributable to war, invasion, act of foreign enemy, warlike operations (whether war be declared or not).",
+        "exception": null
+      },
+      {
+        "name": "Injury or disease caused by or contributed to by nuclear weapons/materials",
+        "description": "Expenses related to injury or disease caused by or contributed to by nuclear weapons/materials.",
+        "exception": null
+      },
+      {
+        "name": "Expenses incurred on Enhanced External Counter Pulsation Therapy and related therapies, Chelation therapy, Hyperbaric Oxygen Therapy, Rotational Field Quantum Magnetic Resonance Therapy, VAX-D, Low level laser therapy, Photodynamic therapy",
+        "description": "Expenses incurred on Enhanced External Counter Pulsation Therapy and related therapies, Chelation therapy, Hyperbaric Oxygen Therapy, Rotational Field Quantum Magnetic Resonance Therapy, VAX-D, Low level laser therapy, Photodynamic therapy.",
+        "exception": null
+      },
+      {
+        "name": "Unconventional, Untested, Experimental therapies",
+        "description": "Expenses related to unconventional, Untested, Experimental therapies.",
+        "exception": null
+      },
+      {
+        "name": "Autologous derived Stromal vascular fraction, Chondrocyte Implantation, Procedures using Platelet Rich plasma and Intra articular injection therapy",
+        "description": "Expenses related to Autologous derived Stromal vascular fraction, Chondrocyte Implantation, Procedures using Platelet Rich plasma and Intra articular injection therapy.",
+        "exception": null
+      },
+      {
+        "name": "Biologicals, except when administered as an in-patient, when clinically indicated and hospitalization warranted",
+        "description": "Expenses related to Biologicals, except when administered as an in-patient, when clinically indicated and hospitalization warranted.",
+        "exception": "Covered when administered as an in-patient, when clinically indicated and hospitalization warranted"
+      },
+      {
+        "name": "Hospital registration charges, admission charges, record charges, telephone charges and such other charges",
+        "description": "Expenses related to Hospital registration charges, admission charges, record charges, telephone charges and such other charges.",
+        "exception": null
+      },
+      {
+        "name": "Cochlear implants and procedure related hospitalization expenses. Cost of spectacles and contact lens(in excess of what is specifically provided), hearing aids, walkers and crutches, wheel chairs, CPAP, BIPAP, Continuous Ambulatory Peritoneal Dialysis, infusion pump and such other similar aids",
+        "description": "Expenses related to Cochlear implants and procedure related hospitalization expenses. Cost of spectacles and contact lens(in excess of what is specifically provided), hearing aids, walkers and crutches, wheel chairs, CPAP, BIPAP, Continuous Ambulatory Peritoneal Dialysis, infusion pump and such other similar aids.",
+        "exception": null
+      },
+      {
+        "name": "Any hospitalizations which are not Medically Necessary / does not warrant Hospitalization",
+        "description": "Expenses related to Any hospitalizations which are not Medically Necessary / does not warrant Hospitalization.",
+        "exception": null
+      },
+      {
+        "name": "Existing disease/s, disclosed by the Insured and mentioned in the policy schedule under Permanent Exclusion (based on Insured's consent)",
+        "description": "Expenses related to Existing disease/s, disclosed by the Insured and mentioned in the policy schedule under Permanent Exclusion (based on Insured's consent).",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-Existing Diseases",
+        "waiting_period_months": 36,
+        "buyback_available": true
+      },
+      {
+        "name": "Specified disease/procedure waiting period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "30-day waiting period",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Optional Cover (Buy back of Pre existing Disease Waiting Period)",
+      "addon_type": "Addon",
+      "description": "On payment of additional premium the Insured Person has the option to opt for reduction of waiting period in respect of Pre-Existing Diseases from 36 months to 12 months.",
+      "premium_impact": "additional premium",
+      "key_benefit": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 12 months of continuous coverage after the date of inception of the first policy with insurer"
+    },
+    {
+      "addon_name": "Accidental Death and Permanent Total Disablement",
+      "addon_type": "Addon",
+      "description": "If at any time during the Period of Insurance, the Insured Person shall sustain any bodily injury resulting solely and directly from Accident caused by external, violent and visible means then the Company will pay as under",
+      "premium_impact": "The sum insured for this Section is equal to the sum insured opted for Health Section",
+      "key_benefit": "Accidental Death of Insured Person: If following an Accident that causes death of the Insured Person within 12 Calendar months from the date of Accident, then the Company will pay an amount as compensation the Sum Insured mentioned in the Schedule"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "Step 1: On admission in the hospital, produce the customer ID Card issued by the Company at the Hospital Helpdesk",
+        "Step 2: Obtain the Pre-authorisation Form from the Hospital Help Desk, complete the Patient Information and resubmit to the Hospital Help Desk",
+        "Step 3: The Treating Doctor will complete the hospitalisation/treatment information and the hospital will fill up expected cost of treatment. This form is submitted to the Company",
+        "Step 4: The Company will process the request and call for additional documents / clarifications if the information furnished is inadequate",
+        "Step 5: Once all the details are furnished, the Company will process the request as per the terms and conditions as well as the exclusions therein and either approve or reject the request based on the merits",
+        "Step 6: In case of emergency hospitalization information to be given within 24 hours after hospitalization"
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 24,
+      "submission_within_days": 15,
+      "settlement_tat_days": null
+    },
+    "documents_required": [
+      "Duly completed claim form",
+      "Pre Admission investigations and treatment papers",
+      "Discharge Summary from the hospital",
+      "Cash receipts from hospital, chemists",
+      "Cash receipts and reports for tests done",
+      "Receipts from doctors, surgeons, anesthetist",
+      "Certificate from the attending doctor regarding the diagnosis",
+      "Copy of PAN card",
+      "KYC (Identity proof with Address) of the proposer, as per AML Guidelines",
+      "NEFT documents viz., Customer name, Bank Account No., Name of the Bank, IFSC code",
+      "CKYC No. of the proposer (if available)"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:07:17.532358",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "Policy - Star Comprehensive Insurance Policy - wording",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Star/Star Comprehensive/Policy - Star Comprehensive Insurance Policy - wording.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": []
+  }
+}

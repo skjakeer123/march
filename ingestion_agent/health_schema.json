@@ -1,0 +1,270 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Health Insurance Policy Schema",
+  "description": "A comprehensive schema for defining and comparing health insurance products in India, corrected for LlamaIndex compatibility.",
+  "type": "object",
+  "properties": {
+    "provider_information": {
+      "type": "object",
+      "description": "Stores high-level details about the insurance company.",
+      "properties": {
+        "provider_id": {
+          "type": "string",
+          "description": "A unique identifier for the insurance company."
+        },
+        "provider_name": {
+          "type": "string",
+          "description": "The full name of the insurance company."
+        },
+        "claim_settlement_ratio": {
+          "type": "number",
+          "description": "The insurer's claim settlement ratio for the last financial year."
+        },
+        "incurred_claim_ratio": {
+          "type": "number",
+          "description": "The ratio of net claims paid to net premiums earned."
+        },
+        "solvency_ratio": {
+          "type": "number",
+          "description": "The insurer's capital adequacy ratio, indicating financial health."
+        },
+        "network_hospitals_count": {
+          "type": "integer",
+          "description": "The total number of network hospitals available for cashless service."
+        }
+      },
+      "required": ["provider_id", "provider_name", "claim_settlement_ratio"],
+      "additionalProperties": false
+    },
+    "policy_identification": {
+      "type": "object",
+      "description": "Basic information to uniquely identify a specific insurance plan.",
+      "properties": {
+        "policy_id": {
+          "type": "string",
+          "description": "A unique identifier for this specific policy plan."
+        },
+        "plan_name": {
+          "type": "string",
+          "description": "The commercial name of the plan."
+        },
+        "product_uin": {
+          "type": "string",
+          "description": "The Unique Identification Number assigned by IRDAI."
+        },
+        "policy_category": {
+          "type": "string",
+          "description": "The primary category of the plan.",
+          "enum": ["Individual", "Family Floater", "Senior Citizen", "Critical Illness", "Top-Up"]
+        }
+      },
+      "required": ["policy_id", "plan_name", "product_uin", "policy_category"],
+      "additionalProperties": false
+    },
+    "core_financials_and_terms": {
+        "type": "object",
+        "description": "Defines the policy's scope, cost, and duration.",
+        "properties": {
+            "sum_insured_options": {
+                "type": "array",
+                "items": { "type": "integer" },
+                "description": "A list of available coverage amounts in INR."
+            },
+            "policy_term_options": {
+                "type": "array",
+                "items": { "type": "integer" },
+                "description": "Available policy durations in years."
+            },
+            "premium_details": {
+                "type": "object",
+                "properties": {
+                    "base_premium_for_standard_profile": { "type": "number" },
+                    "payment_modes": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": ["Annual", "Half-Yearly", "Quarterly", "Monthly"]
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "is_tax_benefit_eligible_80d": {
+                "type": "boolean",
+                "description": "true if the policy is eligible for tax deductions under Section 80D."
+            }
+        },
+        "required": ["sum_insured_options", "policy_term_options"],
+        "additionalProperties": false
+    },
+    "coverage_and_benefits": {
+        "type": "object",
+        "description": "Details on what the policy covers.",
+        "properties": {
+            "in_patient_hospitalization": {
+                "type": "object",
+                "properties": {
+                    "is_covered": { "type": "boolean" },
+                    "pre_hospitalization_days_covered": { "type": "integer" },
+                    "post_hospitalization_days_covered": { "type": "integer" }
+                },
+                "additionalProperties": false
+            },
+            "room_rent_limits": {
+                "type": "object",
+                "properties": {
+                    "limit_type": { "type": "string", "enum": ["No Capping", "Specific Room Type", "Percentage of Sum Insured", "Specific Amount"] },
+                    "description": { "type": "string" }
+                },
+                "additionalProperties": false
+            },
+            "icu_charge_limits": {
+                "type": "object",
+                "properties": {
+                    "limit_type": { "type": "string", "enum": ["No Capping", "As Per Actuals", "Percentage of Sum Insured"] },
+                    "description": { "type": "string" }
+                },
+                "additionalProperties": false
+            },
+            "daycare_procedures": {
+                "type": "object",
+                "properties": {
+                    "is_covered": { "type": "boolean" },
+                    "covered_procedures_list": { "type": "string" }
+                },
+                "additionalProperties": false
+            },
+            "domiciliary_hospitalization": { "type": "boolean" },
+            "organ_donor_expenses": { "type": "boolean" },
+            "ambulance_cover": {
+                "type": "object",
+                "properties": {
+                    "is_covered": { "type": "boolean" },
+                    "limit_per_hospitalization": { "type": "integer" }
+                },
+                "additionalProperties": false
+            },
+            "no_claim_bonus": {
+                "type": "object",
+                "properties": {
+                    "is_available": { "type": "boolean" },
+                    "bonus_type": { "type": "string", "enum": ["Cumulative Bonus on Sum Insured", "Discount on Premium"] },
+                    "bonus_percentage_per_year": { "type": "integer" },
+                    "max_bonus_percentage": { "type": "integer" }
+                },
+                "additionalProperties": false
+            },
+            "restoration_benefit": {
+                "type": "object",
+                "properties": {
+                    "is_available": { "type": "boolean" },
+                    "restoration_type": { "type": "string", "enum": ["100% Restoration", "Unlimited Restoration"] },
+                    "trigger_condition": { "type": "string", "enum": ["On Partial Exhaustion", "On Complete Exhaustion"] }
+                },
+                "additionalProperties": false
+            },
+            "annual_health_checkup": { "type": "boolean" },
+            "maternity_cover": {
+                "type": "object",
+                "properties": {
+                    "is_available": { "type": "boolean" },
+                    "waiting_period_months": { "type": "integer" },
+                    "limit_normal_delivery": { "type": "integer" },
+                    "limit_caesarean_delivery": { "type": "integer" }
+                },
+                "additionalProperties": false
+            },
+            "newborn_baby_cover": { "type": "boolean" },
+            "opd_cover": { "type": "boolean" },
+            "ayush_treatment_cover": { "type": "boolean" }
+        },
+        "additionalProperties": false
+    },
+    "conditions_and_cost_sharing": {
+        "type": "object",
+        "description": "Important limitations, waiting periods, and cost-sharing clauses.",
+        "properties": {
+            "waiting_periods": {
+                "type": "object",
+                "properties": {
+                    "initial_period_days": { "type": "integer" },
+                    "specific_ailments_period_years": { "type": "integer" },
+                    "pre_existing_diseases_period_years": { "type": "integer" }
+                },
+                "additionalProperties": false
+            },
+            "co_payment": {
+                "type": "object",
+                "properties": {
+                    "is_applicable": { "type": "boolean" },
+                    "details": { "type": "string" }
+                },
+                "additionalProperties": false
+            },
+            "deductible": {
+                "type": "integer",
+                "description": "The initial amount the policyholder must pay (mainly for super top-up plans)."
+            },
+            "disease_wise_sub_limits": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "disease_name": { "type": "string" },
+                        "limit_description": { "type": "string" }
+                    },
+                    "required": ["disease_name", "limit_description"],
+                    "additionalProperties": false
+                }
+            }
+        },
+        "additionalProperties": false
+    },
+    "exclusions": {
+        "type": "object",
+        "description": "A summary of what is not covered by the policy.",
+        "properties": {
+            "permanent_exclusions": {
+                "type": "array",
+                "items": { "type": "string" }
+            }
+        },
+        "additionalProperties": false
+    },
+    "metadata": {
+        "type": "object",
+        "description": "Links structured data to source policy documents for retrieval and verification by an AI system.",
+        "properties": {
+            "source_document_id": { "type": "string" },
+            "source_document_filepath": { "type": "string", "format": "uri" },
+            "data_extraction_date": { "type": "string", "format": "date-time" },
+            "chunk_details": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "chunk_id": { "type": "string" },
+                        "chunk_text": { "type": "string" },
+                        "embedding_vector": { "type": "array", "items": { "type": "number" } },
+                        "source_page_number": { "type": "integer" },
+                        "related_schema_fields": { "type": "array", "items": { "type": "string" } }
+                    },
+                    "required": ["chunk_id", "chunk_text"],
+                    "additionalProperties": false
+                }
+            }
+        },
+        "additionalProperties": false
+    }
+  },
+  "required": [
+    "provider_information",
+    "policy_identification",
+    "core_financials_and_terms",
+    "coverage_and_benefits",
+    "conditions_and_cost_sharing"
+  ],
+  "additionalProperties": false
+}
+
+

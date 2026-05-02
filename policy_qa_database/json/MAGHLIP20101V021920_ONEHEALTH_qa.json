@@ -1,0 +1,249 @@
+{
+  "policy_id": "MAGHLIP20101V021920_ONEHEALTH",
+  "policy_name": "OneHealth",
+  "provider_name": "MAGMA HDI General Insurance Company Ltd.",
+  "generated_at": "2025-10-19T20:54:36.453039",
+  "total_questions": 40,
+  "qa_pairs": [
+    {
+      "question_number": 1,
+      "question": "What is the name of this insurance policy and which company provides it?",
+      "answer": "This is the **OneHealth** policy provided by **MAGMA HDI General Insurance Company Ltd.**.",
+      "category": "Basic Information"
+    },
+    {
+      "question_number": 2,
+      "question": "What type of policy is this (Individual/Family Floater/Senior Citizen)?",
+      "answer": "This is a **Family Floater** policy.",
+      "category": "Basic Information"
+    },
+    {
+      "question_number": 3,
+      "question": "What are the sum insured options available in this policy?",
+      "answer": "Unable to generate answer",
+      "category": "Basic Information"
+    },
+    {
+      "question_number": 4,
+      "question": "What are the premium payment modes available?",
+      "answer": "Premium payment modes: **Annual, Monthly**.",
+      "category": "Basic Information"
+    },
+    {
+      "question_number": 5,
+      "question": "Is this policy eligible for tax benefits under Section 80D?",
+      "answer": "**Yes**, this policy is eligible for tax benefits under Section 80D.",
+      "category": "Basic Information"
+    },
+    {
+      "question_number": 6,
+      "question": "What is covered under in-patient hospitalization in this policy?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 7,
+      "question": "How many days of pre-hospitalization and post-hospitalization are covered?",
+      "answer": "Based on the provided policy data,",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 8,
+      "question": "What are the room rent limits in this policy?",
+      "answer": "Unable to generate answer",
+      "category": "General"
+    },
+    {
+      "question_number": 9,
+      "question": "Are daycare procedures covered? If yes, provide details.",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 10,
+      "question": "Is ambulance cover available? What is the limit per hospitalization?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 11,
+      "question": "Is maternity coverage available? What is the waiting period and coverage limit?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 12,
+      "question": "Does this policy cover newborn baby expenses? What are the details?",
+      "answer": "Unable to generate answer",
+      "category": "General"
+    },
+    {
+      "question_number": 13,
+      "question": "Are AYUSH treatments (Ayurveda, Yoga, Unani, Siddha, Homeopathy) covered?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 14,
+      "question": "Is domiciliary hospitalization covered? What are the conditions?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 15,
+      "question": "Does this policy offer OPD (Outpatient Department) coverage?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 16,
+      "question": "What is the No Claim Bonus benefit in this policy? How much can it increase?",
+      "answer": "Unable to generate answer",
+      "category": "Special Features"
+    },
+    {
+      "question_number": 17,
+      "question": "Does this policy offer restoration benefit? How does it work?",
+      "answer": "Unable to generate answer",
+      "category": "Special Features"
+    },
+    {
+      "question_number": 18,
+      "question": "Is annual health check-up included? What is covered?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 19,
+      "question": "Are organ donor expenses covered in this policy?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 20,
+      "question": "Does this policy cover critical illnesses? What are they?",
+      "answer": "Unable to generate answer",
+      "category": "Special Features"
+    },
+    {
+      "question_number": 21,
+      "question": "Is there a provision for lifelong renewal in this policy?",
+      "answer": "Unable to generate answer",
+      "category": "Special Features"
+    },
+    {
+      "question_number": 22,
+      "question": "What alternative treatment options are covered (if any)?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 23,
+      "question": "Are there any wellness or preventive care benefits?",
+      "answer": "Unable to generate answer",
+      "category": "General"
+    },
+    {
+      "question_number": 24,
+      "question": "What is the initial waiting period for this policy?",
+      "answer": "The initial waiting period is **30 days**.",
+      "category": "Waiting Periods"
+    },
+    {
+      "question_number": 25,
+      "question": "What is the waiting period for pre-existing diseases?",
+      "answer": "The waiting period for pre-existing diseases is **4 years**.",
+      "category": "Waiting Periods"
+    },
+    {
+      "question_number": 26,
+      "question": "What is the waiting period for specific ailments/diseases?",
+      "answer": "The waiting period for specific ailments/diseases is **2 years**.",
+      "category": "Waiting Periods"
+    },
+    {
+      "question_number": 27,
+      "question": "Are there any waiting period waivers available?",
+      "answer": "Unable to generate answer",
+      "category": "Waiting Periods"
+    },
+    {
+      "question_number": 28,
+      "question": "What are the major exclusions in this policy?",
+      "answer": "Unable to generate answer",
+      "category": "Exclusions & Limitations"
+    },
+    {
+      "question_number": 29,
+      "question": "Are there any disease-specific sub-limits? What are they?",
+      "answer": "Unable to generate answer",
+      "category": "Exclusions & Limitations"
+    },
+    {
+      "question_number": 30,
+      "question": "What treatments or conditions are permanently excluded?",
+      "answer": "Unable to generate answer",
+      "category": "Exclusions & Limitations"
+    },
+    {
+      "question_number": 31,
+      "question": "Are cosmetic or plastic surgeries covered?",
+      "answer": "Unable to generate answer",
+      "category": "Coverage & Benefits"
+    },
+    {
+      "question_number": 32,
+      "question": "What are the geographical limitations (if any)?",
+      "answer": "Unable to generate answer",
+      "category": "General"
+    },
+    {
+      "question_number": 33,
+      "question": "Is co-payment applicable in this policy? What percentage?",
+      "answer": "**Yes**, co-payment is applicable. A mandatory 20% co-payment is applicable for insured persons aged 61 years or more at the policy inception date. Additionally, a zone-based co-payment applies if treatment is taken in a higher zone than the one specified in the policy.",
+      "category": "Cost Sharing"
+    },
+    {
+      "question_number": 34,
+      "question": "Are there any deductibles in this policy?",
+      "answer": "Unable to generate answer",
+      "category": "Cost Sharing"
+    },
+    {
+      "question_number": 35,
+      "question": "How does zone-based co-payment work (if applicable)?",
+      "answer": "Unable to generate answer",
+      "category": "Cost Sharing"
+    },
+    {
+      "question_number": 36,
+      "question": "What is the claim settlement ratio of the insurance provider?",
+      "answer": "Unable to generate answer",
+      "category": "Claims & Network"
+    },
+    {
+      "question_number": 37,
+      "question": "How many network hospitals does this policy have access to?",
+      "answer": "Based on the provided policy data, the OneHealth policy has access to 0 network hospitals. This information is found under the provider information section of the policy details.",
+      "category": "Claims & Network"
+    },
+    {
+      "question_number": 38,
+      "question": "What is the cashless claim process for this policy?",
+      "answer": "Unable to generate answer",
+      "category": "Claims & Network"
+    },
+    {
+      "question_number": 39,
+      "question": "What makes this policy unique compared to other health insurance policies?",
+      "answer": "Unable to generate answer",
+      "category": "General"
+    },
+    {
+      "question_number": 40,
+      "question": "Who should consider buying this policy (target customer profile)?",
+      "answer": "Unable to generate answer",
+      "category": "General"
+    }
+  ]
+}

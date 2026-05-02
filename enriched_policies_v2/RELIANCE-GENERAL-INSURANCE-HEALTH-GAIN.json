@@ -1,0 +1,571 @@
+{
+  "provider_information": {
+    "provider_id": "RELIANCE",
+    "provider_name": "Reliance General Insurance Company Limited",
+    "claim_settlement_ratio": 99.57,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": 1.65,
+    "network_hospitals_count": 8000,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "RELIANCE-GENERAL-INSURANCE-HEALTH-GAIN",
+    "plan_name": "Reliance Health Gain Policy",
+    "product_uin": "RELHLIP22229V032122",
+    "policy_category": "Individual, Family Floater",
+    "plan_variant": "Plus, Power and Prime",
+    "effective_date": null,
+    "version": "2.0"
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": 91,
+      "max_child": 25,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "legally wedded spouse",
+      "Parents and/or Parents- in law",
+      "maximum six dependent children"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": null,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      300000,
+      500000,
+      1000000,
+      2500000,
+      3000000,
+      5000000,
+      10000000
+    ],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Specific Room Type",
+      "limit_value": null,
+      "is_percentage": null,
+      "max_cap_inr": null,
+      "room_category": "Single Private AC",
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "As Per Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 60
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": 50.0
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": 1500,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": 50.0
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Unlimited",
+      "trigger": "On Complete Exhaustion",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": false,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": 91,
+      "vaccination_covered": null
+    },
+    "mental_health_cover": {
+      "is_covered": true,
+      "as_per_mhca_2017": true
+    },
+    "opd_cover": {
+      "is_available": false,
+      "is_addon": null,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": 3000,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 33,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": 33,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 36,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Rhinitis",
+      "Sinusitis",
+      "Adenoidectomy",
+      "Tonsillitis",
+      "Tonsillectomy",
+      "Mastoidectomy",
+      "Tympanoplasty",
+      "Surgery for nasal septum deviation",
+      "Surgery for turbinate hypertrophy",
+      "Nasal concha resection",
+      "Nasal polypectomy",
+      "Cataract",
+      "Hysterectomy unless necessitated by malignancy",
+      "Cysts, polyps, including breast lumps",
+      "Polycystic ovarian diseases",
+      "Fibromyoma",
+      "Adenomyosis",
+      "Endometriosis",
+      "Prolapsed uterus",
+      "Non-infective arthritis",
+      "Gout and rheumatism",
+      "Osteoporosis",
+      "Ligament, tendon and meniscal tear",
+      "Prolapsed intervertebral disk",
+      "Joint replacement surgery",
+      "Cholelithiasis",
+      "Cholecystitis",
+      "Pancreatitis",
+      "Fissure/ fistula in anus, haemorrhoids, pilonidal sinus",
+      "Gastro Esophageal Reflux Disorder (GERD), ulcer and erosion of stomach and duodenum",
+      "Cirrhosis (however alcoholic cirrhosis is permanently excluded)",
+      "Perineal and perianal abscess",
+      "Rectal prolapse",
+      "Cholecystectomy",
+      "Surgery of hernia",
+      "Calculus diseases of urogenital system including kidney, ureter, bladder stones",
+      "Benign hyperplasia of prostate",
+      "Varicocele",
+      "Surgery on prostate unless necessitated by malignancy",
+      "Surgery for hydrocele/ rectocele"
+    ],
+    "maternity_months": null,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": 20,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": [
+        10000,
+        25000,
+        50000,
+        100000
+      ]
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Cosmetic or Plastic Surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of Medically Necessary Treatment to remove a direct and immediate health risk to the insured.",
+        "exception": "For reconstruction following an Accident, Burn(s) or Cancer or as part of Medically Necessary Treatment to remove a direct and immediate health risk to the insured."
+      },
+      {
+        "name": "Self-injury",
+        "description": "Any intentional self-inflicted Injury, suicide or attempted suicide.",
+        "exception": null
+      },
+      {
+        "name": "Nuclear Attack",
+        "description": "Nuclear, Chemical or Biological attack/ weapons, contributed to, caused by, resulting from or from any other cause or event contributing concurrently or in any other sequence to the loss, claim or expense.",
+        "exception": null
+      },
+      {
+        "name": "War",
+        "description": "War (whether declared or not) and war like occurrence or invasion, acts of foreign enemies, hostilities, civil war, rebellion, revolutions, insurrections, mutiny, military or usurped power, seizure, capture, arrest, restraints and detainment of all kinds.",
+        "exception": null
+      },
+      {
+        "name": "Change-of-Gender Treatments",
+        "description": "Expenses related to any treatment, including surgical management, to change characteristics of the body to those of the opposite sex.",
+        "exception": null
+      },
+      {
+        "name": "Hazardous or Adventure Sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Breach of Law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Substance Abuse and Alcohol",
+        "description": "Treatment for, Alcoholism, drug or substance abuse or any addictive condition and consequences thereof",
+        "exception": null
+      },
+      {
+        "name": "Wellness and Rejuvenation",
+        "description": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary Supplements & Substances",
+        "description": "Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a Medical Practitioner as part of hospitalization claim or day care procedure.",
+        "exception": null
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and Infertility",
+        "description": "Expenses related to sterility and infertility. This includes: Any type of contraception, sterilization, Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI, Gestational Surrogacy",
+        "exception": null
+      },
+      {
+        "name": "Treatment outside Discipline",
+        "description": "Treatment taken from anyone not falling within the scope of definition of Medical Practitioner or from a Medical Practitioner who is practicing outside the discipline for which he is licensed or any kind of self-medication",
+        "exception": null
+      },
+      {
+        "name": "Hearing Aids and spectacles",
+        "description": "Any charges incurred on hearing aids, cost of spectacles, contact lenses, routine eye and ear examinations.",
+        "exception": null
+      },
+      {
+        "name": "External durable medical equipment",
+        "description": "Any expenses incurred on, corrective devices, external durable medical equipment of any kind, like wheelchairs, walkers, belts, collars, caps, splints, braces, stockings of any kind, diabetic footwear, glucometer/thermometer, crutches, ambulatory devices, instruments used in treatment of sleep apnea syndrome (C.P.A.P) or continuous ambulatory peritoneal dialysis (C.A.P.D.) and oxygen concentrator for asthmatic condition.",
+        "exception": null
+      },
+      {
+        "name": "Sleep Apnea",
+        "description": "Any treatment related to sleep apnea, general debility and convalescence.",
+        "exception": null
+      },
+      {
+        "name": "External Congenital Anomaly",
+        "description": "Treatment of External Congenital Anomaly.",
+        "exception": null
+      },
+      {
+        "name": "Artificial Life support equipment's",
+        "description": "Artificial life maintenance, including life support machine use, where such treatment will not result in recovery or restoration of the previous state of health.",
+        "exception": null
+      },
+      {
+        "name": "Non-payable items",
+        "description": "Expenses against items mentioned in \"Annexure A- List I\" shall not be payable.",
+        "exception": "This exclusion shall be waived off, if Optional Benefit - 3.7.1.3\"Consumable Cover\" has been opted under the Policy."
+      },
+      {
+        "name": "Outpatient Treatment",
+        "description": "Treatment which has been done on an outpatient basis without any associated Hospitalization.",
+        "exception": null
+      },
+      {
+        "name": "Overseas Treatment",
+        "description": "Treatment received outside India.",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-Existing Diseases",
+        "waiting_period_months": 36,
+        "buyback_available": true
+      },
+      {
+        "name": "Specific Waiting Period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "First Thirty Days Waiting Period",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      },
+      {
+        "name": "15 DAYS WAITING PERIOD FOR COVID-19",
+        "waiting_period_months": 0.5,
+        "buyback_available": false
+      },
+      {
+        "name": "24 MONTHS WAITING PERIOD FOR VISION CORRECTION",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Guaranteed Cumulative Bonus",
+      "addon_type": "Optional Cover",
+      "description": "Provides a guaranteed cumulative bonus without reduction in case of a claim",
+      "premium_impact": "Additional premium",
+      "key_benefit": "No reduction in cumulative bonus after a claim"
+    },
+    {
+      "addon_name": "Unlimited Reinstatement of Base Sum Insured",
+      "addon_type": "Optional Cover",
+      "description": "Reinstates the base sum insured unlimited times during the policy year",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Unlimited reinstatement of base sum insured"
+    },
+    {
+      "addon_name": "Consumables Cover",
+      "addon_type": "Optional Cover",
+      "description": "Covers the cost of consumables during hospitalization",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Covers expenses for listed consumables"
+    },
+    {
+      "addon_name": "Double Cover",
+      "addon_type": "Optional Cover",
+      "description": "Provides an additional 100% of base sum insured on the same claim",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Additional 100% of base sum insured"
+    },
+    {
+      "addon_name": "Change in Room Rent Limits",
+      "addon_type": "Optional Cover",
+      "description": "Allows the policyholder to opt for a higher room rent category",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Higher room rent eligibility"
+    },
+    {
+      "addon_name": "Reduction in Pre-Existing Waiting Period",
+      "addon_type": "Optional Cover",
+      "description": "Reduces the waiting period for pre-existing diseases",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Reduced waiting period for pre-existing diseases"
+    },
+    {
+      "addon_name": "Voluntary Aggregate Deductible",
+      "addon_type": "Optional Cover",
+      "description": "Provides a discount in the premium if the policyholder opts for an annual aggregate deductible",
+      "premium_impact": "Discount in premium",
+      "key_benefit": "Discount on premium"
+    },
+    {
+      "addon_name": "Removal of Co-Payment",
+      "addon_type": "Optional Cover",
+      "description": "Waives off the co-payment condition",
+      "premium_impact": "Additional premium",
+      "key_benefit": "No co-payment"
+    },
+    {
+      "addon_name": "Hospital Cash",
+      "addon_type": "Optional Cover",
+      "description": "Provides a daily cash amount during hospitalization",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Daily cash benefit during hospitalization"
+    },
+    {
+      "addon_name": "Change in Pre-Post Hospitalization Limit",
+      "addon_type": "Optional Cover",
+      "description": "Allows to change the coverage period for pre and post hospitalization",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Extended pre and post hospitalization coverage"
+    },
+    {
+      "addon_name": "Air Ambulance",
+      "addon_type": "Optional Cover",
+      "description": "Covers expenses incurred on availing Air Ambulance services",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for air ambulance services"
+    },
+    {
+      "addon_name": "Radio Taxi",
+      "addon_type": "Optional Cover",
+      "description": "Covers expenses incurred on availing registered Radio cab operator services",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for radio taxi services"
+    },
+    {
+      "addon_name": "Convalescence Cover",
+      "addon_type": "Optional Cover",
+      "description": "Pays a lump sum amount if the insured person is hospitalized for a minimum period of 7 continuous and consecutive days",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Lump sum payment for convalescence"
+    },
+    {
+      "addon_name": "Health Checkup",
+      "addon_type": "Optional Cover",
+      "description": "Provides expenses for listed diagnostic or preventive medical tests",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for health checkup"
+    },
+    {
+      "addon_name": "Vaccination Cover",
+      "addon_type": "Optional Cover",
+      "description": "Provides expenses for the listed vaccines",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for vaccination"
+    },
+    {
+      "addon_name": "Change in Modern Treatment Limits",
+      "addon_type": "Optional Cover",
+      "description": "Allows to change the coverage limit under Plans Plus and power for Benefit 3.1.4 Modern Treatment",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Change in Modern Treatment Limits"
+    },
+    {
+      "addon_name": "Vision Correction",
+      "addon_type": "Optional Cover",
+      "description": "Covers medical expenses for correction of eyesight due to refractive error",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for vision correction"
+    },
+    {
+      "addon_name": "Second Opinion",
+      "addon_type": "Optional Cover",
+      "description": "Indemnifies the cost incurred for availing second medical opinion from a Medical Practitioner within India",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for second opinion"
+    },
+    {
+      "addon_name": "Home Care Treatment",
+      "addon_type": "Optional Cover",
+      "description": "Covers Medical Expenses, incurred during the Policy Year, towards Home Care Treatment",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for Home Care Treatment"
+    },
+    {
+      "addon_name": "Companion Cover",
+      "addon_type": "Optional Cover",
+      "description": "Pays a fixed daily amount towards the expenses of a Companion during the Inpatient Treatment of the Insured Person",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for Companion"
+    },
+    {
+      "addon_name": "Child Care Cover",
+      "addon_type": "Optional Cover",
+      "description": "Pays a fixed daily amount towards the childcare expenses of an Insured Child",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Coverage for Child Care"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": 6,
+      "process_steps": [
+        "Step 1: Show health card at network hospital",
+        "Step 2: Hospital sends pre-auth request",
+        "Step 3: Insurer approves within 6 hours",
+        "Step 4: Treatment done, final bill settled"
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 24,
+      "submission_within_days": 15,
+      "settlement_tat_days": 21
+    },
+    "documents_required": [
+      "Duly completed and signed Claim Form, in original",
+      "Medical Practitioner's referral letter advising Hospitalization",
+      "Medical Practitioner's prescription advising drugs / diagnostic tests / consultation",
+      "Original bills, receipts and discharge card from the Hospital / Medical Practitioner",
+      "Original bills from pharmacy / chemists",
+      "Original pathological / diagnostic test reports and payment receipts",
+      "Indoor case papers",
+      "Ambulance receipt and bill",
+      "First Information Report/ Final Police Report, if applicable",
+      "Post mortem report, if available"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:24:44.891089",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "Reliance_Health_Gain_Policy_Wordings",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Reliance General Insurance/Health Gain/Reliance_Health_Gain_Policy_Wordings.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": [],
+    "enriched_at": "2026-01-11T02:41:44.465394",
+    "enriched_fields": [
+      "claim_settlement_ratio",
+      "network_hospitals_count",
+      "solvency_ratio"
+    ]
+  }
+}

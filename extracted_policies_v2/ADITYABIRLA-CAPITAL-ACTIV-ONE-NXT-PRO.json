@@ -1,0 +1,410 @@
+{
+  "provider_information": {
+    "provider_id": "ADIHL",
+    "provider_name": "Aditya Birla Health Insurance Co. Limited",
+    "claim_settlement_ratio": null,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": null,
+    "network_hospitals_count": null,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "ADITYABIRLA-CAPITAL-ACTIV-ONE-NXT-PRO",
+    "plan_name": "Health Booster",
+    "product_uin": "ADIHLIA25035V012425",
+    "policy_category": "Individual",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": null,
+      "max_child": null,
+      "max_renewal_age": null
+    },
+    "family_definition": [],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      1000000,
+      1500000,
+      2500000,
+      10000000
+    ],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 30,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": null
+    },
+    "icu_charges": {
+      "limit_type": "As Per Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": null,
+      "post_hospitalization_days": null
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": null,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": null,
+      "trigger": "On Complete Exhaustion",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": true
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": null,
+      "vaccination_covered": null
+    },
+    "mental_health_cover": {
+      "is_covered": null,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": true,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": false,
+    "bonus_type": null,
+    "bonus_percentage_per_year": null,
+    "max_bonus_percentage": null,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": null,
+    "pre_existing_disease_months": null,
+    "specific_ailments_months": null,
+    "specific_ailments_list": [],
+    "maternity_months": null,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": [
+        20000,
+        30000,
+        50000,
+        100000,
+        200000,
+        300000,
+        500000
+      ]
+    }
+  },
+  "disease_sublimits": [
+    {
+      "condition_name": "Treatment of Cataract",
+      "limit_amount_inr": 20000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": "per eye"
+    },
+    {
+      "condition_name": "Treatment of Total Knee Replacement and Treatment of Total Hip Replacement",
+      "limit_amount_inr": 70000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": "per knee/per hip"
+    },
+    {
+      "condition_name": "Surgery for treatment of all types of Hernia",
+      "limit_amount_inr": 50000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    },
+    {
+      "condition_name": "Hysterectomy",
+      "limit_amount_inr": 50000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    },
+    {
+      "condition_name": "Surgeries for Benign Prostate Hypertrophy (BPH)",
+      "limit_amount_inr": 50000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatment of all Renal Disorders and complications",
+      "limit_amount_inr": 50000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatment of Cerebrovascular and Cardiovascular disorders",
+      "limit_amount_inr": 150000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatments/Surgeries for Cancer",
+      "limit_amount_inr": 150000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    },
+    {
+      "condition_name": "Treatment for breakage of bones",
+      "limit_amount_inr": 150000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    }
+  ],
+  "exclusions": {
+    "permanent_exclusions": [],
+    "waiting_period_exclusions": [
+      {
+        "name": "Maternity Cover",
+        "waiting_period_months": 9,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Sub-Limits",
+      "addon_type": "Addon",
+      "description": "Limits the maximum cumulative liability for treatment of specified illnesses or conditions.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Limits the amount payable for specific treatments."
+    },
+    {
+      "addon_name": "Co-Payment",
+      "addon_type": "Addon",
+      "description": "A pre-determined percentage of co-payment is applied to each admissible claim.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Reduces the premium amount."
+    },
+    {
+      "addon_name": "Aggregate Deductible",
+      "addon_type": "Addon",
+      "description": "The insured person bears an amount equal to the aggregate deductible for all admissible claims made in a policy year.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Reduces the premium amount."
+    },
+    {
+      "addon_name": "Waiver of Co-Payment",
+      "addon_type": "Addon",
+      "description": "Mandatory co-payment applicable in the base policy shall not apply completely or partially on payable claims.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Removes or reduces the co-payment amount."
+    },
+    {
+      "addon_name": "Sum Insured Multiplier",
+      "addon_type": "Addon",
+      "description": "Base sum insured of the policy is combined for the entire tenure opted.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Combined sum insured will be available for the entire policy tenure."
+    },
+    {
+      "addon_name": "Removal of Super Credit",
+      "addon_type": "Addon",
+      "description": "The insured person will not receive the additional percentage of base sum insured under super credit benefit.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Not specified"
+    },
+    {
+      "addon_name": "Modification of Super Reload",
+      "addon_type": "Addon",
+      "description": "Super reload benefit in the base policy will be available only once during the policy year.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Not specified"
+    },
+    {
+      "addon_name": "Unlimited Care",
+      "addon_type": "Addon",
+      "description": "Coverage for the medical expenses incurred in respect of hospitalization under in-patient treatment without any limits on the base sum insured.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Coverage without any limits on the base sum insured."
+    },
+    {
+      "addon_name": "Air Ambulance (Domestic)",
+      "addon_type": "Addon",
+      "description": "Covers expenses incurred for ambulance transportation from the site of the first occurrence of the illness or accident to the nearest hospital.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers expenses for air ambulance transportation."
+    },
+    {
+      "addon_name": "Maternity Cover",
+      "addon_type": "Addon",
+      "description": "Insured person will get a lump-sum amount as maternity expenses.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Lump-sum amount for maternity expenses."
+    },
+    {
+      "addon_name": "Maternity Care",
+      "addon_type": "Addon",
+      "description": "Insured person may avail wellness services as mentioned in the policy schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Wellness services for maternity care."
+    },
+    {
+      "addon_name": "NRI Discount",
+      "addon_type": "Addon",
+      "description": "If the insured person qualifies as an NRI, then the insured person will be entitled to a pre-defined discount.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Discount for NRI policyholders."
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "Step 1: Show health card at network hospital",
+        "Step 2: Hospital sends pre-auth request",
+        "Step 3: Insurer approves within X hours",
+        "Step 4: Treatment done, final bill settled"
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": null,
+      "submission_within_days": null,
+      "settlement_tat_days": 30
+    },
+    "documents_required": [
+      "Filled claim form",
+      "Hospital discharge summary",
+      "Original bills and receipts",
+      "Investigation reports",
+      "Doctor's prescription",
+      "Photo ID proof",
+      "etc..."
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:40:42.348883",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "NXT_Pro_PolicyWording",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/AdityaBirla Capital/Activ One Nxt Pro/NXT_Pro_PolicyWording.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": []
+  }
+}

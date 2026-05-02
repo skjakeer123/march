@@ -1,0 +1,274 @@
+{
+  "provider_information": {
+    "provider_id": "NIVA",
+    "provider_name": "Niva Bupa Health Insurance Company Limited",
+    "claim_settlement_ratio": 85.18,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": 1.89,
+    "network_hospitals_count": 7000,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "NBHHLIP22156V032122",
+    "plan_name": "Health Recharge",
+    "product_uin": "NBHHLIP22156V032122",
+    "policy_category": "Top-Up",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": null,
+      "max_child": null,
+      "max_renewal_age": null
+    },
+    "family_definition": [],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      200000,
+      300000,
+      400000,
+      500000,
+      750000,
+      1000000,
+      1500000,
+      2500000,
+      4000000,
+      4500000,
+      6500000,
+      7000000,
+      9000000,
+      9500000
+    ],
+    "policy_term_options": [
+      1
+    ],
+    "premium_details": {
+      "indicative_premium": 4339,
+      "payment_modes": []
+    },
+    "tax_benefit_80d": null,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Percentage of SI",
+      "limit_value": 1,
+      "is_percentage": true,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": false
+    },
+    "icu_charges": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 90
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": 1500,
+      "air_ambulance_covered": false,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": false,
+      "restoration_percentage": null,
+      "restoration_type": null,
+      "trigger": null,
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": false,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": false,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": false,
+      "from_day": null,
+      "vaccination_covered": null
+    },
+    "mental_health_cover": {
+      "is_covered": true,
+      "as_per_mhca_2017": false
+    },
+    "opd_cover": {
+      "is_available": false,
+      "is_addon": false,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": false,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 5,
+    "max_bonus_percentage": 50,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": null,
+    "pre_existing_disease_months": null,
+    "specific_ailments_months": null,
+    "specific_ailments_list": [],
+    "maternity_months": null,
+    "ped_buyback_available": false,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": false,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": [
+        "10k",
+        "25k",
+        "50k",
+        "1L",
+        "2L",
+        "3L",
+        "4L",
+        "5L",
+        "6L",
+        "7L",
+        "8L",
+        "9L",
+        "10L"
+      ]
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [],
+    "waiting_period_exclusions": []
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Personal Accident cover",
+      "addon_type": "Rider",
+      "description": "Accident Death, Accident Permanent Total Disability, Accident Permanent Partial Disability",
+      "premium_impact": "additional premium",
+      "key_benefit": "Options available: 1Lac, 2Lacs and 5Lacs to 50Lacs (in multiple of 5Lacs)"
+    },
+    {
+      "addon_name": "Critical illness cover",
+      "addon_type": "Rider",
+      "description": "Critical illness cover",
+      "premium_impact": "additional premium",
+      "key_benefit": "Options available: 1Lac to 10Lacs (in multiple of 1 Lac)"
+    },
+    {
+      "addon_name": "Modification in room rent",
+      "addon_type": "Rider",
+      "description": "Single private room; covered up to Sum Insured (optional available only for deductible more than 50,000)",
+      "premium_impact": "additional premium",
+      "key_benefit": "Single private room; covered up to Sum Insured"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "Step 1: Show health card at network hospital",
+        "Step 2: Hospital sends pre-auth request",
+        "Step 3: Insurer approves within X hours",
+        "Step 4: Treatment done, final bill settled"
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": null,
+      "submission_within_days": null,
+      "settlement_tat_days": null
+    },
+    "documents_required": [
+      "Filled claim form",
+      "Hospital discharge summary",
+      "Original bills and receipts",
+      "Investigation reports",
+      "Doctor's prescription",
+      "Photo ID proof",
+      "etc..."
+    ]
+  },
+  "portability": {
+    "is_portable": null,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:50:17.365231",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "Niva_HR v2_Brochure_v3",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Niva/Aspire Gold+ Combo/Niva_HR v2_Brochure_v3.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": [],
+    "enriched_at": "2026-01-11T02:41:44.424272",
+    "enriched_fields": [
+      "claim_settlement_ratio",
+      "network_hospitals_count",
+      "solvency_ratio"
+    ]
+  }
+}

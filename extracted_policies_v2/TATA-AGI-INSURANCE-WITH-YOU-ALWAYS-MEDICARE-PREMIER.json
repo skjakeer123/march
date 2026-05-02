@@ -1,0 +1,646 @@
+{
+  "provider_information": {
+    "provider_id": "TATA AIG",
+    "provider_name": "TATA AIG General Insurance Company Limited",
+    "claim_settlement_ratio": null,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": null,
+    "network_hospitals_count": null,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "TATA-AGI-INSURANCE-WITH-YOU-ALWAYS-MEDICARE-PREMIER",
+    "plan_name": "TATA AIG MediCare Premier",
+    "product_uin": "TATHLIP26052V052526",
+    "policy_category": "Individual",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": null,
+      "max_child": 12,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Self",
+      "Spouse",
+      "Dependent Children"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      500000,
+      7500000,
+      10000000,
+      20000000,
+      30000000
+    ],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 30,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": null
+    },
+    "icu_charges": {
+      "limit_type": "As Per Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 90
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": 5000,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": 500000
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Automatic",
+      "trigger": "For Different Illness",
+      "times_per_year": 1
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": 36,
+      "normal_delivery_limit": 50000,
+      "caesarean_limit": 50000,
+      "pre_natal_post_natal_covered": false
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": 1,
+      "vaccination_covered": true
+    },
+    "mental_health_cover": {
+      "is_covered": null,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": false,
+      "annual_limit": 5000
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": 1.0,
+      "max_limit_inr": 10000,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 50,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": 50,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 24,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Tumors, Cysts, polyps including breast lumps (benign) (Arbud, Granthi, including arbud in Sthana)",
+      "Polycystic ovarian disease (garbhashaya granthi), Fibromyoma {Aartav dushti (Sowmya arbudham)}, Adenomyosis, Endometriosis (Udavarthani yoni vyaazpt)",
+      "Prolapsed Uterus (Yoni bhramsha)",
+      "Gout and Rheumatism, (Vaathraktha and Aamvaat / Aadhya vata), Rheumatoid arthritis, Non-infective arthritis (Sandhi shool {Dhatukshay janya or Avrodhjanya, both, Sandhigata vata, Vata roga})",
+      "Ligament, Tendon or Meniscal tear (Sira, kandara, maamsgat vaat janya shool, sandhi shola)",
+      "Prolapsed Inter-Vertebral Disc (Katishool, Greevashool, Grudhrasi vata) and Spinal Diseases including spondylitis/spondylosis unless arising from Accident",
+      "Cholelithiasis (yakrut roga)",
+      "Pancreatitis",
+      "Fissure/fistula in anus, haemorrhoids, pilonidal sinus (Arsha, Parikartika, bhagandar, gudagat vranshoth, nadi vrana)",
+      "Ulcer & erosion of stomach & duodenum",
+      "Gastro Esophageal Reflux Disorder (GERD) (Parinamshool, annadravakhya shool, Amlapitta, Grahani)",
+      "Liver Cirrhosis",
+      "Perineal Abscesses (bhagandhara)",
+      "Perianal / Anal Abscesses",
+      "Calculus diseases of Urogenital system Example: Kidney stone, Urinary bladder stone (Ashmari of all types)",
+      "Benign Hyperplasia of prostate (Asththila vruddhi)",
+      "Varicocele (Vruddhi, Vrushanshoth)",
+      "Cataract (avrana Shukla), Retinal detachment, Glaucoma (abhishyandha)",
+      "Congenital Internal Diseases",
+      "Osteoarthritis and osteoporosis (Asthikshay/ asti gata vata)",
+      "Systemic connective tissue disorders, inflammatory polyarthropathies",
+      "Adenoidectomy",
+      "Mastoidectomy",
+      "Tonsillectomy",
+      "Tympanoplasty",
+      "Surgery for nasal septum deviation and Nasal concha resection",
+      "Surgery for Turbinate hypertrophy",
+      "Hysterectomy",
+      "Joint replacement (for example: Knee replacement, Hip replacement)",
+      "Cholecystectomy",
+      "Hernioplasty or Herniorraphy",
+      "Surgery/procedure for Benign prostate enlargement",
+      "Surgery for Hydrocele/ Rectocele/Spermatocele",
+      "Surgery of varicose veins and varicose ulcers",
+      "Obesity / Weight control procedures including Gastric bypass surgeries"
+    ],
+    "maternity_months": 36,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": false,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": false,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Hazardous or Adventure Sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving",
+        "exception": null
+      },
+      {
+        "name": "Breach of law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Excluded Providers",
+        "description": "Expenses incurred towards treatment in any hospital or by any Medical Practitioner or any other provider specifically excluded by the Insurer and disclosed in its website / notified to the policyholders are not admissible. However, in case of life threatening situations or following an accident, expenses up to the stage of stabilization are payable but not the complete claim.",
+        "exception": "Expenses up to the stage of stabilization are payable but not the complete claim in case of life threatening situations or following an accident"
+      },
+      {
+        "name": "Alcoholic pancreatitis",
+        "description": "Alcoholic pancreatitis",
+        "exception": null
+      },
+      {
+        "name": "Congenital External Diseases, defects or anomalies",
+        "description": "Congenital External Diseases, defects or anomalies;",
+        "exception": null
+      },
+      {
+        "name": "Stem cell therapy",
+        "description": "Stem cell therapy",
+        "exception": "however hematopoietic stem cells for bone marrow transplant for haematological conditions will be covered under benefit B1 or B4 of this policy"
+      },
+      {
+        "name": "Growth hormone therapy",
+        "description": "Growth hormone therapy;",
+        "exception": null
+      },
+      {
+        "name": "Sleep-apnoea",
+        "description": "Sleep-apnoea",
+        "exception": null
+      },
+      {
+        "name": "Admission primarily for administration of Intra-articular or intra-lesional injections or Intravenous immunoglobulin infusion or supplementary medications like Zolendronic Acid",
+        "description": "Admission primarily for administration of Intra-articular or intra-lesional injections or Intravenous immunoglobulin infusion or supplementary medications like Zolendronic Acid",
+        "exception": null
+      },
+      {
+        "name": "Venereal disease, sexually transmitted disease or illness",
+        "description": "Venereal disease, sexually transmitted disease or illness;",
+        "exception": null
+      },
+      {
+        "name": "All preventive care, vaccination including inoculation and immunisations",
+        "description": "All preventive care, vaccination including inoculation and immunisations",
+        "exception": "except in case of post-bite treatment and other vaccines explicitly covered"
+      },
+      {
+        "name": "Dental treatment or surgery of any kind",
+        "description": "Dental treatment or surgery of any kind",
+        "exception": "except as specified in ‘Inpatient Treatment – Dental'."
+      },
+      {
+        "name": "Any form of Non-Allopathic treatment",
+        "description": "Any form of Non-Allopathic treatment",
+        "exception": "except AYUSH Benefit"
+      },
+      {
+        "name": "Any existing disease specifically mentioned as Permanent exclusion in the Policy Schedule",
+        "description": "Any existing disease specifically mentioned as Permanent exclusion in the Policy Schedule",
+        "exception": null
+      },
+      {
+        "name": "War or any act of war, invasion, act of foreign enemy, war like operations",
+        "description": "War or any act of war, invasion, act of foreign enemy, war like operations (whether war be declared or not or caused during service in the armed forces of any country), civil war, public defence, rebellion, revolution, insurrection, military or usurped acts, nuclear weapons/materials, chemical and biological weapons, ionising radiation.",
+        "exception": null
+      },
+      {
+        "name": "Nuclear, chemical or biological attack or weapons",
+        "description": "Nuclear, chemical or biological attack or weapons, contributed to, caused by, resulting from or from any other cause or event contributing concurrently or in any other sequence to the loss, claim or expense.",
+        "exception": null
+      },
+      {
+        "name": "Any Insured Person's participation or involvement in naval, military or air force operation",
+        "description": "Any Insured Person's participation or involvement in naval, military or air force operation,",
+        "exception": null
+      },
+      {
+        "name": "Intentional self-injury or attempted suicide while sane or insane",
+        "description": "Intentional self-injury or attempted suicide while sane or insane.",
+        "exception": null
+      },
+      {
+        "name": "Items of personal comfort and convenience",
+        "description": "Items of personal comfort and convenience like television (wherever specifically charged for), charges for access to telephone and telephone calls, internet, foodstuffs (except patient's diet), cosmetics, hygiene articles, body care products and bath additive, barber or beauty service, guest service",
+        "exception": null
+      },
+      {
+        "name": "Treatment rendered by a Medical Practitioner which is outside his discipline",
+        "description": "Treatment rendered by a Medical Practitioner which is outside his discipline",
+        "exception": null
+      },
+      {
+        "name": "Doctor's fees charged by the Medical Practitioner sharing the same residence as an Insured Person or who is an immediate relative of an Insured Person's family",
+        "description": "Doctor's fees charged by the Medical Practitioner sharing the same residence as an Insured Person or who is an immediate relative of an Insured Person's family.",
+        "exception": null
+      },
+      {
+        "name": "Provision or fitting of hearing aids, spectacles or contact lenses including optometric therapy",
+        "description": "Provision or fitting of hearing aids, spectacles or contact lenses including optometric therapy",
+        "exception": "unless explicitly stated and covered in the policy"
+      },
+      {
+        "name": "Any treatment and associated expenses for alopecia, baldness, wigs, or toupees, medical supplies including elastic stockings, diabetic test strips, and similar products.",
+        "description": "Any treatment and associated expenses for alopecia, baldness, wigs, or toupees, medical supplies including elastic stockings, diabetic test strips, and similar products.",
+        "exception": null
+      },
+      {
+        "name": "Any treatment or part of a treatment that is not of a reasonable charge, not medically necessary; drugs or treatments which are not supported by a prescription.",
+        "description": "Any treatment or part of a treatment that is not of a reasonable charge, not medically necessary; drugs or treatments which are not supported by a prescription.",
+        "exception": null
+      },
+      {
+        "name": "Crutches or any other external appliance and/or device used for diagnosis or treatment",
+        "description": "Crutches or any other external appliance and/or device used for diagnosis or treatment",
+        "exception": "except when used intra-operatively and explicitly stated and covered in the policy"
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "30 Days Waiting Period",
+        "waiting_period_months": 0.986,
+        "buyback_available": false
+      },
+      {
+        "name": "Specified Disease/Procedure Waiting Period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "Pre-existing Diseases Waiting Period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "Investigation and evaluation",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Rest cure, rehabilitation and respite care",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Obesity/ Weight Control",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Change-of-Gender treatments",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Cosmetic or Plastic Surgery",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Treatment for, Alcoholism, drug or substance abuse or any addictive condition and consequences thereof",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Refractive error",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Unproven treatments",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Sterility and infertility",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      },
+      {
+        "name": "Maternity",
+        "waiting_period_months": 36,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "AYUSH Benefit",
+      "addon_type": "Addon",
+      "description": "Covers Medical Expenses incurred for treatment as In-Patient or Day Care Treatment in an AYUSH Hospital/ AYUSH day care centre.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers Pre-Hospitalization and Post-Hospitalization Medical Expenses subject to AYUSH In-Patient hospitalization or AYUSH day care treatment claim being admissible under this benefit."
+    },
+    {
+      "addon_name": "Compassionate travel",
+      "addon_type": "Addon",
+      "description": "In the event the Insured Person is Hospitalized in India for more than Five consecutive days in a place where no adult member of his immediate family is present, we will cover for expenses related to a round trip economy class air ticket, or first-class railway ticket, to allow the Immediate Family Member be at his bedside for the duration of his stay in the hospital.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers travel expenses for family member to be at bedside of hospitalized insured."
+    },
+    {
+      "addon_name": "Global Cover for Planned Hospitalization",
+      "addon_type": "Addon",
+      "description": "Covers Medical Expenses of the Insured Person incurred outside India, upto the sum insured, provided that the diagnosis was made in India and the insured travels abroad for treatment.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers medical expenses for planned hospitalization outside India."
+    },
+    {
+      "addon_name": "Consumables Benefit",
+      "addon_type": "Addon",
+      "description": "We will pay for expenses incurred, for specified consumables listed in 'Annexure I - List I- Optional Items (Consumables Benefit)' which are consumed during the period of hospitalization directly related to the insured's medical or surgical treatment of illness/disease/injury.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers expenses for specified consumables during hospitalization."
+    },
+    {
+      "addon_name": "Bariatric Surgery Cover",
+      "addon_type": "Addon",
+      "description": "We will cover for reasonable and customary expenses for Bariatric Surgery if the insured fulfills all of the following conditions",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers expenses for Bariatric Surgery if certain conditions are met."
+    },
+    {
+      "addon_name": "In-Patient Treatment - Dental",
+      "addon_type": "Addon",
+      "description": "We will cover for medical expenses incurred towards hospitalization for dental treatment under anesthesia necessitated due to an accident/injury/illness.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers hospitalization for dental treatment under anesthesia due to accident/injury/illness."
+    },
+    {
+      "addon_name": "Vaccination cover",
+      "addon_type": "Addon",
+      "description": "We will cover for expenses related to the cost of the following vaccines only",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers expenses related to the cost of certain vaccines."
+    },
+    {
+      "addon_name": "Hearing Aid",
+      "addon_type": "Addon",
+      "description": "We will cover for reasonable charges for a hearing aid every third year. The maximum amount payable is 50% of actual cost or Rs. 10,000/- per policy, whichever is lower.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers charges for a hearing aid every third year."
+    },
+    {
+      "addon_name": "Daily Cash for choosing Shared Accommodation",
+      "addon_type": "Addon",
+      "description": "We will pay a fixed amount per day as mentioned in the policy schedule if the Insured Person is Hospitalized in Shared Accommodation in a Network Hospital for each continuous and completed period of 24 hours. The benefit payable per day would be 0.25% of base sum insured and a maximum of Rs. 2000 per day.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays a fixed amount per day if the Insured Person is Hospitalized in Shared Accommodation."
+    },
+    {
+      "addon_name": "Daily Cash for Accompanying an Insured Child",
+      "addon_type": "Addon",
+      "description": "We will pay a fixed amount per day, as mentioned in the policy schedule, if the Insured Person Hospitalized is a child Aged 12 years or less, for one accompanying adult for each complete period of 24 hours. The benefit payable per day would be 0.25% of base sum insured and a maximum of Rs.2000 per day.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays a fixed amount per day for one accompanying adult if the Insured Person Hospitalized is a child Aged 12 years or less."
+    },
+    {
+      "addon_name": "Second Opinion",
+      "addon_type": "Addon",
+      "description": "We will provide You a second opinion from Network Provider or Medical Practitioner, if an Insured Person is diagnosed with certain Illnesses during the Policy Period.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Provides a second opinion from Network Provider or Medical Practitioner for certain Illnesses."
+    },
+    {
+      "addon_name": "Maternity Cover",
+      "addon_type": "Addon",
+      "description": "We will cover for Maternity Expenses, upto limits as specified in the table below, per policy subject to a waiting period of 3 years of continuous coverage under this policy.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers Maternity Expenses, upto limits as specified in the table below, per policy subject to a waiting period of 3 years of continuous coverage under this policy."
+    },
+    {
+      "addon_name": "Delivery Complications Cover",
+      "addon_type": "Addon",
+      "description": "We will cover for medical expenses incurred for the medically necessary treatment of the new born baby upto limits as specified in the table below, for complications related to delivery if claim is admitted under the maternity benefit (B21) of this policy.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers medical expenses for the medically necessary treatment of the new born baby upto limits as specified in the table below, for complications related to delivery if claim is admitted under the maternity benefit (B21) of this policy."
+    },
+    {
+      "addon_name": "First year Vaccinations",
+      "addon_type": "Addon",
+      "description": "We will pay for vaccination expenses for up to one year after the birth of the child subject to a limit of Rs. 10,000/- provided the child is covered with Us. In case of girl child, applicable limit under this coverage would be Rs.15,000/-.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays for vaccination expenses for up to one year after the birth of the child subject to a limit of Rs. 10,000/- provided the child is covered with Us. In case of girl child, applicable limit under this coverage would be Rs.15,000/-."
+    },
+    {
+      "addon_name": "Prolonged Hospitalization Benefit",
+      "addon_type": "Addon",
+      "description": "We will pay a fixed amount of 1% of sum insured, in the event of insured hospitalized for a disease/illness/injury for a continuous period exceeding 10 days.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays a fixed amount of 1% of sum insured, in the event of insured hospitalized for a disease/illness/injury for a continuous period exceeding 10 days."
+    },
+    {
+      "addon_name": "High End Diagnostics",
+      "addon_type": "Addon",
+      "description": "We will cover for reasonable charges incurred for the following diagnostic tests only on OPD basis if required as part of a medically necessary treatment subject to limits as specified in the table below, per policy year",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers charges incurred for certain diagnostic tests only on OPD basis if required as part of a medically necessary treatment subject to limits as specified in the table below, per policy year"
+    },
+    {
+      "addon_name": "OPD Treatment",
+      "addon_type": "Addon",
+      "description": "Once the insured has completed two years of continuous coverage with Us, We will pay for expenses related to consultations and pharmacy up to limits specified in the table below, per policy year annually subject to policy terms and conditions.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays for expenses related to consultations and pharmacy up to limits specified in the table below, per policy year annually subject to policy terms and conditions."
+    },
+    {
+      "addon_name": "OPD Treatment - Dental",
+      "addon_type": "Addon",
+      "description": "Once the Insured has completed two years of continuous coverage with Us, we will pay for expenses related to the following dental treatments only subject to a maximum of limit specified in the table below, per policy year annually",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays for expenses related to certain dental treatments only subject to a maximum of limit specified in the table below, per policy year annually"
+    },
+    {
+      "addon_name": "Emergency Air Ambulance Cover",
+      "addon_type": "Addon",
+      "description": "We will pay for ambulance transportation of the Insured Person in an airplane or helicopter subject to maximum of limit specified in the table below, for emergency life threatening health conditions which require immediate and rapid ambulance transportation to the hospital/medical centre for further medical management.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays for ambulance transportation of the Insured Person in an airplane or helicopter subject to maximum of limit specified in the table below, for emergency life threatening health conditions which require immediate and rapid ambulance transportation to the hospital/medical centre for further medical management."
+    },
+    {
+      "addon_name": "Accidental Death Benefit",
+      "addon_type": "Addon",
+      "description": "If an Insured Person suffers an accident during the policy period and this is the sole and direct cause of his death within 365 days from the date of accident, then We will pay a fixed amount of 100% of the base Sum Insured, maximum up to Rs 50 Lacs.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Pays a fixed amount of 100% of the base Sum Insured, maximum up to Rs 50 Lacs if an Insured Person suffers an accident during the policy period and this is the sole and direct cause of his death within 365 days from the date of accident."
+    },
+    {
+      "addon_name": "Home Care Treatment Cover",
+      "addon_type": "Addon",
+      "description": "We will cover for reasonable and customary medical expenses incurred for treatment taken at home, which are \"Equivalent Medical charges\" as defined in this policy, for below specified conditions/illness upto the sum insured (excluding accrued cumulative bonus) for the Insured Person's medically necessary treatment at home.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers for reasonable and customary medical expenses incurred for treatment taken at home, which are \"Equivalent Medical charges\" as defined in this policy, for below specified conditions/illness upto the sum insured (excluding accrued cumulative bonus) for the Insured Person's medically necessary treatment at home."
+    },
+    {
+      "addon_name": "Wellness Services",
+      "addon_type": "Addon",
+      "description": "We / our Empanelled Service Provider will provide below mentioned wellness services designed to assist insured persons in maintaining and improving good health and fitness. These Wellness Services will be available for the insured person during the policy period and as specified in the Policy schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Provides wellness services designed to assist insured persons in maintaining and improving good health and fitness."
+    },
+    {
+      "addon_name": "Wellness Program",
+      "addon_type": "Addon",
+      "description": "We / our empanelled service provider will provide a wellness program designed to promote wellness and fitness amongst the insured persons. This wellness program is structured to reward the insured person in the form of measurable wellness score for the prescribed physical efforts/fitness activity undertaken by such insured person during the policy period.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Provides a wellness program designed to promote wellness and fitness amongst the insured persons."
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": 24,
+      "process_steps": [
+        "Prior to taking treatment and/or incurring Medical Expenses at a Network Hospital, You must notify our designated TPA/Us and request pre-authorization.",
+        "For any emergency Hospitalisation, our designated TPA/We must be informed no later than 24 hours of the start of Your hospitalization/ treatment.",
+        "For any planned hospitalization, our designated TPA/We must be informed atleast 48 hours prior to the start of your hospitalization/treatment.",
+        "Our designated TPA/We will check your coverage as per the eligibility and send an authorization letter to the provider. You have to provide the ID card issued to You along with any other information or documentation that is requested by the TPA/Us to the Network Hospital.",
+        "In case of deficiency in the documents sent to TPA/Us for cashless authorization or the ailment /treatment is not covered under the policy, the same shall be communicated to the Hospital/You by TPA/Us.",
+        "In case the ailment /treatment is not covered under the policy or cashless is rejected due to insufficient documents submitted, a rejection letter would be sent to the Hospital/You by ΤΡΑ/Us.",
+        "We/TPA will respond within TAT as prescribed by the Regulator under the Master Circular on IRDAI (Insurance Products) Regulations 2024- Health Insurance Ref: IRDAI/HLT/CIR/PRO/84/5/2024 and its subsequent amendments thereof.",
+        "Rejection of cashless in no way indicates rejection of the claim. You are required to submit the claim along with required documents for us to decide on the admissibility of the claim.",
+        "If the cashless is approved, the original bills and evidence of treatment in respect of the same shall be left with the Network Hospital."
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 24,
+      "submission_within_days": null,
+      "settlement_tat_days": 15
+    },
+    "documents_required": [
+      "Our claim form, duly completed and signed for on behalf of the Insured Person.",
+      "Original Bills (pharmacy purchase bill, consultation bill, diagnostic bill) and any attachments thereto like receipts or prescriptions in support of any amount claimed which will then become Our property.",
+      "All medical reports, case histories, investigation reports, indoor case papers/treatment papers (in reimbursement cases, if available), discharge summaries.",
+      "A precise diagnosis of the treatment for which a claim is made.",
+      "A detailed list of the individual medical services and treatments provided and a unit price for each in case not available in the submitted hospital bill.",
+      "Prescriptions that name the Insured Person and in the case of drugs: the drugs prescribed, their price and a receipt for payment. In case of pre/post hospitalization claim Prescriptions must be submitted with the corresponding Doctor/hospital invoice.",
+      "All pre and post investigation, treatment and follow up (consultation) records pertaining to the present ailment for which claim is being made, if and where applicable.",
+      "Treating doctor's certificate regarding missing information in case histories e.g. Circumstance of injury and Alcohol or drug influence at the time of accident, if available",
+      "Copy of settlement letter from other insurance company or TPA",
+      "Stickers and invoice of implants used during surgery",
+      "Copy of MLC (Medico legal case) records, if carried out and FIR (First information report) if registered, in case of claims arising out of an accident and available with the claimant.",
+      "Regulatory requirements as amended from time to time, currently mandatory NEFT (to enable direct credit of claim amount in bank account) and KYC (recent ID/Address proof and photograph) requirements",
+      "Legal heir/succession certificate, if required",
+      "PM report (wherever applicable)"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:12:47.888473",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "tata_aig_medicare_premier_policy_wordings_781aa2fd94",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/TATA AGI insurance WITH YOU ALWAYS/Medicare Premier/tata_aig_medicare_premier_policy_wordings_781aa2fd94.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": []
+  }
+}

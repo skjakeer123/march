@@ -1,0 +1,250 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Inter font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  /* Prevent body scroll on mobile when chat is open */
+  html, body {
+    @apply h-full;
+    height: 100dvh;
+    height: -webkit-fill-available;
+  }
+
+  /* Fluid base font size for better scaling */
+  html {
+    font-size: clamp(14px, 0.875rem + 0.25vw, 16px);
+  }
+
+  /* Fix mobile viewport height to account for browser chrome */
+  @supports (height: 100dvh) {
+    html, body, #root {
+      height: 100dvh;
+    }
+  }
+
+  body {
+    @apply font-inter antialiased;
+    /* Prevent pull-to-refresh and overscroll on mobile */
+    overscroll-behavior: none;
+    /* Improve text rendering on mobile */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Prevent text size adjustment on orientation change */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  /* Root container */
+  #root {
+    @apply h-full;
+  }
+
+  /* Prevent mobile browser zoom on input focus - must be 16px or larger */
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+
+  @media (min-width: 640px) {
+    input, select, textarea {
+      font-size: inherit !important;
+    }
+  }
+
+  /* Respect user's motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Custom scrollbar */
+  .thin-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .thin-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+
+  .thin-scrollbar::-webkit-scrollbar-thumb {
+    background: #06b6d4;
+    border-radius: 10px;
+  }
+
+  .thin-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #0891b2;
+  }
+
+  /* Gemini response styling */
+  .gemini-response {
+    @apply prose prose-sm max-w-none;
+  }
+
+  .gemini-response h1 {
+    @apply text-2xl font-bold mb-4 text-gray-900;
+  }
+
+  .gemini-response h2 {
+    @apply text-xl font-bold mb-3 text-gray-900;
+  }
+
+  .gemini-response h3 {
+    @apply text-lg font-semibold mb-2 text-gray-800;
+  }
+
+  .gemini-response p {
+    @apply mb-3 text-gray-700 leading-relaxed;
+  }
+
+  .gemini-response ul {
+    @apply list-disc pl-6 mb-3 space-y-1;
+  }
+
+  .gemini-response ol {
+    @apply list-decimal pl-6 mb-3 space-y-1;
+  }
+
+  .gemini-response li {
+    @apply text-gray-700;
+  }
+
+  .gemini-response strong {
+    @apply font-semibold text-gray-900;
+  }
+
+  .gemini-response em {
+    @apply italic text-gray-800;
+  }
+
+  .gemini-response code {
+    @apply bg-gray-100 px-2 py-1 rounded text-sm font-mono text-pink-600;
+  }
+
+  .gemini-response pre {
+    @apply bg-gray-100 p-4 rounded-lg overflow-x-auto mb-3;
+  }
+
+  .gemini-response a {
+    @apply text-cyan-600 hover:text-cyan-800 underline;
+  }
+
+  /* Responsive table wrapper for mobile */
+  .gemini-response table {
+    @apply w-full border-collapse mb-4;
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .gemini-response th {
+    @apply bg-cyan-50 border border-cyan-200 px-4 py-2 text-left font-semibold text-gray-900;
+    white-space: nowrap;
+  }
+
+  .gemini-response td {
+    @apply border border-gray-200 px-4 py-2 text-gray-700;
+  }
+
+  /* On very small screens, allow table cells to wrap */
+  @media (max-width: 374px) {
+    .gemini-response th,
+    .gemini-response td {
+      @apply px-2 py-1 text-sm;
+    }
+  }
+}
+
+@layer utilities {
+  .animate-fadeIn {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Touch-optimized scrolling */
+  .touch-scroll {
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    overscroll-behavior: contain;
+  }
+
+  /* Touch manipulation for faster taps (removes 300ms delay) */
+  .touch-action-manipulation {
+    touch-action: manipulation;
+  }
+
+  /* Safe area padding for notched devices */
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pl-safe {
+    padding-left: env(safe-area-inset-left);
+  }
+  .pr-safe {
+    padding-right: env(safe-area-inset-right);
+  }
+  .px-safe {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  .py-safe {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Responsive container that respects safe areas */
+  .container-safe {
+    @apply px-4 sm:px-6 lg:px-8;
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+}
+
+/* Skeleton loader animation */
+@keyframes skeleton-loading {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.skeleton {
+  animation: skeleton-loading 1.5s ease-in-out infinite;
+  background-color: #e0e0e0;
+  background-image: linear-gradient(
+    90deg,
+    #e0e0e0 0px,
+    #f5f5f5 40px,
+    #e0e0e0 80px
+  );
+  background-size: 200px 100%;
+  background-repeat: no-repeat;
+}

@@ -1,0 +1,150 @@
+{
+  "scraped_at": "2026-01-11T02:39:25.611810",
+  "total_insurers": 16,
+  "results": [
+    {
+      "insurer_name": "STAR HEALTH",
+      "hospital_count": 14000,
+      "state_coverage": 31,
+      "source": "Official Website",
+      "source_url": "https://www.starhealth.in/",
+      "scraped_at": "2026-01-11T02:39:25.610289",
+      "notes": "14,000+ network hospitals across India, largest standalone health insurer"
+    },
+    {
+      "insurer_name": "HDFC ERGO",
+      "hospital_count": 13000,
+      "state_coverage": 31,
+      "source": "Official Website",
+      "source_url": "https://www.hdfcergo.com/",
+      "scraped_at": "2026-01-11T02:39:25.610404",
+      "notes": "13,000+ cashless network hospitals across India"
+    },
+    {
+      "insurer_name": "CARE HEALTH",
+      "hospital_count": 18500,
+      "state_coverage": 31,
+      "source": "Official Website",
+      "source_url": "https://www.careinsurance.com/",
+      "scraped_at": "2026-01-11T02:39:25.610523",
+      "notes": "18,500+ network hospitals, one of the largest networks"
+    },
+    {
+      "insurer_name": "ICICI LOMBARD",
+      "hospital_count": 10000,
+      "state_coverage": 31,
+      "source": "Official Website",
+      "source_url": "https://www.icicilombard.com/",
+      "scraped_at": "2026-01-11T02:39:25.610636",
+      "notes": "10,000+ network hospitals across India"
+    },
+    {
+      "insurer_name": "DIGIT",
+      "hospital_count": 10500,
+      "state_coverage": 31,
+      "source": "Official Website",
+      "source_url": "https://www.godigit.com/",
+      "scraped_at": "2026-01-11T02:39:25.610744",
+      "notes": "10,500+ cashless hospitals across India"
+    },
+    {
+      "insurer_name": "NIVA BUPA",
+      "hospital_count": 7000,
+      "state_coverage": 31,
+      "source": "Official Website/Aggregators",
+      "source_url": "https://www.nivabupa.com/",
+      "scraped_at": "2026-01-11T02:39:25.610803",
+      "notes": "7,000+ hospitals (some sources mention 10,000+)"
+    },
+    {
+      "insurer_name": "ADITYA BIRLA",
+      "hospital_count": 10051,
+      "state_coverage": 32,
+      "source": "Official Website/Aggregators",
+      "source_url": "https://www.adityabirlacapital.com/healthinsurance/",
+      "scraped_at": "2026-01-11T02:39:25.610895",
+      "notes": "10,051+ cashless hospitals (some sources mention 10,500-11,000) across 32 states"
+    },
+    {
+      "insurer_name": "BAJAJ ALLIANZ",
+      "hospital_count": 18400,
+      "state_coverage": 31,
+      "source": "Official Website",
+      "source_url": "https://www.bajajallianz.com/",
+      "scraped_at": "2026-01-11T02:39:25.610975",
+      "notes": "More than 18,400 network hospitals across India in 31 states"
+    },
+    {
+      "insurer_name": "RELIANCE",
+      "hospital_count": 8000,
+      "state_coverage": null,
+      "source": "Official Website",
+      "source_url": "https://www.reliancegeneral.co.in/",
+      "scraped_at": "2026-01-11T02:39:25.611067",
+      "notes": "Empanelled hospitals available; specific count not publicly disclosed"
+    },
+    {
+      "insurer_name": "TATA AIG",
+      "hospital_count": 11000,
+      "state_coverage": null,
+      "source": "Official Website",
+      "source_url": "https://www.tataaig.com/",
+      "scraped_at": "2026-01-11T02:39:25.611147",
+      "notes": "11,000+ network hospitals. Cashless Everywhere facility available at any hospital in India"
+    },
+    {
+      "insurer_name": "MAGMA HDI",
+      "hospital_count": 7200,
+      "state_coverage": 31,
+      "source": "Web Search/Aggregators",
+      "source_url": "https://www.policybazaar.com/insurance-companies/magma-hdi-health-insurance/",
+      "scraped_at": "2026-01-11T02:39:25.611190",
+      "notes": "7,200+ network hospitals across India"
+    },
+    {
+      "insurer_name": "CHOLAMANDALAM",
+      "hospital_count": 10500,
+      "state_coverage": null,
+      "source": "Official Website",
+      "source_url": "https://www.cholainsurance.com/",
+      "scraped_at": "2026-01-11T02:39:25.611246",
+      "notes": "10,500+ network hospitals; some sources mention 12,000+"
+    },
+    {
+      "insurer_name": "NEW INDIA ASSURANCE",
+      "hospital_count": 7500,
+      "state_coverage": 31,
+      "source": "Official Website",
+      "source_url": "https://www.newindia.co.in/",
+      "scraped_at": "2026-01-11T02:39:25.611300",
+      "notes": "Over 7,500 network hospitals across 31 states"
+    },
+    {
+      "insurer_name": "EDELWEISS",
+      "hospital_count": 5000,
+      "state_coverage": null,
+      "source": "Aggregator Sites",
+      "source_url": "https://www.policyx.com/health-insurance/edelweiss-health-insurance/",
+      "scraped_at": "2026-01-11T02:39:25.611355",
+      "notes": "Network hospitals available; exact count not disclosed for 2024. Now operates as ZUNO."
+    },
+    {
+      "insurer_name": "IFFCO TOKIO",
+      "hospital_count": 7400,
+      "state_coverage": 31,
+      "source": "Aggregator Sites",
+      "source_url": "https://www.iffcotokio.co.in/",
+      "scraped_at": "2026-01-11T02:39:25.611442",
+      "notes": "Around 7,400 network hospitals across India in 31 states"
+    },
+    {
+      "insurer_name": "GALAXY",
+      "hospital_count": 2100,
+      "state_coverage": null,
+      "source": "Official Website/News",
+      "source_url": "https://www.galaxyhealth.com/",
+      "scraped_at": "2026-01-11T02:39:25.611501",
+      "notes": "2,100+ network hospitals. New insurer (licensed March 2024), expanding to 3,000-4,000 by FY25"
+    }
+  ]
+}

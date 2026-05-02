@@ -1,0 +1,421 @@
+{
+  "provider_information": {
+    "provider_id": "NIVA",
+    "provider_name": "Niva Bupa Health Insurance",
+    "claim_settlement_ratio": null,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": null,
+    "network_hospitals_count": null,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "NIVA-ASPIRE-GOLD+",
+    "plan_name": "Aspire",
+    "product_uin": "NBHHLIP24129V012324",
+    "policy_category": "Individual",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": null,
+      "max_child": null,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Self",
+      "Spouse",
+      "Dependent Children",
+      "Parents"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": null,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Specific Room Type",
+      "limit_value": null,
+      "is_percentage": null,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 2,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 180
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Unlimited",
+      "trigger": "For Same/Different Illness",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": 1,
+      "vaccination_covered": null
+    },
+    "mental_health_cover": {
+      "is_covered": null,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": true,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": false,
+    "bonus_type": null,
+    "bonus_percentage_per_year": null,
+    "max_bonus_percentage": null,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 48,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Pancreatitis",
+      "stones in biliary and urinary system",
+      "Cataract",
+      "glaucoma and retinal detachment",
+      "Hyperplasia of prostate, hydrocele and spermatocele",
+      "Prolapse uterus or cervix, endometriosis, Fibroids, Polycystic ovarian disease (PCOD), hysterectomy (unless necessitated by Malignancy)",
+      "Hemorrhoids, fissure, fistula or abscess of anal and rectal region",
+      "Hernia of any site or type",
+      "Osteoarthritis, joint replacement, osteoporosis, systemic connective tissue disorders, inflammatory polyarthropathies, Rheumatoid Arthritis, gout, intervertebral disc disorders, arthroscopic surgeries for ligament repair",
+      "Varicose veins of lower extremities",
+      "All internal or external benign neoplasms/ tumours, cyst, sinus, polyps, nodules, mass or lump",
+      "Ulcer, erosion or varices of gastro intestinal tract",
+      "Surgical treatment for diseases of middle ear and mastoid (including otitis media, cholesteatoma, perforation of tympanic membrane), Tonsils and adenoids, nasal septum and nasal sinuses"
+    ],
+    "maternity_months": null,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Excluded Providers",
+        "description": "Expenses incurred towards treatment in any Hospital or by any Medical Practitioner or any other provider specifically excluded by Us and disclosed in Our website / notified to the Policyholders are not admissible.",
+        "exception": "However, in case of life threatening situations or following an Accident, expenses up to the stage of stabilization are payable but not the complete claim."
+      },
+      {
+        "name": "Treatment for, alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "description": "Expenses related to treatment for, alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "description": "Expenses related to treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Refractive Error",
+        "description": "Expenses related to the treatment for correction of eye sight due to refractive error less than 7.5 dioptres.",
+        "exception": null
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Conflict & Disaster",
+        "description": "Treatment for any Injury or Illness resulting directly or indirectly from nuclear, radiological emissions, war or war like situations (whether war is declared or not), rebellion (act of armed resistance to an established government or leader), acts of terrorism.",
+        "exception": null
+      },
+      {
+        "name": "External Congenital Anomaly",
+        "description": "Screening, counseling or treatment related to external Congenital Anomaly.",
+        "exception": null
+      },
+      {
+        "name": "Dental treatment",
+        "description": "All dental treatments other than due to accidents and cancers.",
+        "exception": null
+      },
+      {
+        "name": "Unrecognized Physician or Hospital",
+        "description": "Treatment or Medical Advice provided by a Medical Practitioner not recognized by the Medical Council of India or by Central Council of Indian Medicine or by Central council of Homeopathy. Treatment provided by anyone with the same residence as an Insured Person or who is a member of the Insured Person's immediate family or relatives. Treatment provided by Hospital or health facility that is not recognized by the relevant authorities in India.",
+        "exception": null
+      },
+      {
+        "name": "Costs which are not Reasonable and Customary and treatments which are not Medically Necessary.",
+        "description": "Costs which are not Reasonable and Customary and treatments which are not Medically Necessary.",
+        "exception": null
+      },
+      {
+        "name": "Artificial life maintenance for the Insured Person who has been declared brain dead or in vegetative state",
+        "description": "Expenses related to artificial life maintenance for the Insured Person who has been declared brain dead or in vegetative state",
+        "exception": null
+      },
+      {
+        "name": "Cosmetic or plastic Surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured. For this to be considered a medical necessity, it must be certified by the attending Medical Practitioner.",
+        "exception": "reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured"
+      },
+      {
+        "name": "Hazardous or Adventure sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Breach of law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Obesity/ Weight Control",
+        "description": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions: Surgery to be conducted is upon the advice of the Doctor. The surgery/Procedure conducted should be supported by clinical protocols. The member has to be 18 years of age or older and; Body Mass Index (BMI); i. greater than or equal to 40 or ii. greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive methods of weight loss: 1. Obesity-related cardiomyopathy 2. Coronary heart disease 3. Severe Sleep Apnea 4. Uncontrolled Type2 Diabetes",
+        "exception": null
+      },
+      {
+        "name": "Rest Cure, rehabilitation and respite care",
+        "description": "Expenses related to any admission primarily for enforced bed rest and not for receiving treatment. This also includes: Custodial care either at home or in a nursing facility for personal care such as help with activities of daily living such as bathing, dressing, mov-ing around either by skilled nurses or assistant or non-skilled persons. Any services for people who are terminally ill to address physical, social, emotional and spiritual needs.",
+        "exception": null
+      },
+      {
+        "name": "Investigation & Evaluation",
+        "description": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-existing Diseases",
+        "waiting_period_months": 48,
+        "buyback_available": true
+      },
+      {
+        "name": "Specified disease/procedure waiting period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "30-day waiting period",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "ReAssure \"Forever\"",
+      "addon_type": "Addon",
+      "description": "Enjoy unlimited Sum Insured. The first paid claim in the life of the policy triggers ReAssure \"Forever\". Once Triggered it stays for life, provided that the policy is renewed without break.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Unlimited Sum Insured"
+    },
+    {
+      "addon_name": "Live Healthy",
+      "addon_type": "Addon",
+      "description": "Simply walk and earn up to 30% discount at renewal, by downloading the recommended mobile App and get your Health points. 1000 steps will help you earn one health point!",
+      "premium_impact": "up to 30% discount at renewal",
+      "key_benefit": "Discount on premium"
+    },
+    {
+      "addon_name": "WellConsult (OPD)",
+      "addon_type": "Addon",
+      "description": "Opt for complete wellness and OPD benefits.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Tele/Video Consultation, Physical Consultations, Prescribed Diagnostics, Prescribed Pharmacy, Online sessions on Emotional Wellness, Diet and Nutrition Coaching, Artificial Intelligence lead Smart Fitness Coaching, Access to Global online content on wellness, Access to Gym memberships"
+    },
+    {
+      "addon_name": "Annual Aggregate Deductible",
+      "addon_type": "Optional Benefit",
+      "description": "This is an aggregate amount in a year that is incurred by you on Expenses in reaching a Hospital, Expenses during Hospitalization, Expenses before and after hospitalization, Home Care / Domiciliary Treatment, Organ Donor, which we will NOT pay. Once the total expense exceeds this amount, balance we will pay.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Deductible amount borne by you should also be payable as per policy terms and conditions."
+    },
+    {
+      "addon_name": "Hospital Cash",
+      "addon_type": "Addon",
+      "description": "We will pay for an Insured, an additional fixed amount for each day's hospitalization for maximum up to 30 days. One day is considered as 24 continuous hours of hospitalization.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Additional fixed amount for each day's hospitalization"
+    },
+    {
+      "addon_name": "Pre-Existing Disease Waiting Time Modification",
+      "addon_type": "Addon",
+      "description": "You can choose to reduce or increase the Pre-Existing Disease waiting time.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Reduce or increase the Pre-Existing Disease waiting time"
+    },
+    {
+      "addon_name": "Room Type Modification",
+      "addon_type": "Addon",
+      "description": "You can as per your lifestyle, choose to change the room category we are offering, and opt for what suits you best!",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Choose between a Standard Single Room and a Shared Room up to Sum Insured."
+    },
+    {
+      "addon_name": "Future Ready",
+      "addon_type": "Addon",
+      "description": "Add your Future Spouse to the plan, and all waiting periods (Initial Waiting Period, Pre-Existing Disease, specified disease/procedure, M-iracle Waiting Periods) completed by you will be passed on to your Future Spouse, when they are added in the policy.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "All waiting periods completed by you will be passed on to your Future Spouse"
+    },
+    {
+      "addon_name": "Borderless",
+      "addon_type": "Addon",
+      "description": "Get emergency or planned treatments anywhere in the world. Choose from a range of co-payments options 0%, 20%, 30%, 40% & 50%",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Get emergency or planned treatments anywhere in the world"
+    },
+    {
+      "addon_name": "Safeguard",
+      "addon_type": "Addon",
+      "description": "We will cover non-payable items mentioned in 'List I - Expenses not covered' of Annexure I'. Clause 2.1.37 for Reasonable and Customary Charges will still apply.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "We will cover non-payable items mentioned in 'List I - Expenses not covered' of Annexure I'."
+    },
+    {
+      "addon_name": "Safeguard+",
+      "addon_type": "Addon",
+      "description": "We will cover non-payable items mentioned in 'List I,II,III,IV of Annexure I'. Clause 2.1.37 for Reasonable and Customary Charges will still apply.",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "We will cover non-payable items mentioned in 'List I,II,III,IV of Annexure I'."
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "Cashless claim facility is available at our network hospitals ONLY."
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": null,
+      "submission_within_days": 30,
+      "settlement_tat_days": 30
+    },
+    "documents_required": [
+      "Hospital / Medical records:",
+      "Original Discharge summary with first and subsequent consultation papers.",
+      "Original Final Hospital bill with detailed break-up and payment receipt (including pharmacy bills).",
+      "Laboratory investigation reports with supporting prescriptions.",
+      "MLC/First Information Report (FIR) (in accident cases).",
+      "Policyholder documents (Nominee in case of death of Policyholder):",
+      "KYC documents",
+      "Cancelled cheque"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:56:35.386864",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "Aspire_pw",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Niva/Aspire Gold+/Aspire_pw.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": []
+  }
+}

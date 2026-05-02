@@ -1,0 +1,167 @@
+{
+  "scraped_at": "2026-01-11T02:39:30.524307",
+  "total_insurers": 16,
+  "regulatory_minimum": 1.5,
+  "results": [
+    {
+      "insurer_name": "STAR HEALTH",
+      "solvency_ratio": 1.91,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.starhealth.in/",
+      "scraped_at": "2026-01-11T02:39:30.522379",
+      "regulatory_minimum": 1.5,
+      "notes": "Above regulatory minimum of 1.5"
+    },
+    {
+      "insurer_name": "HDFC ERGO",
+      "solvency_ratio": 1.78,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.hdfcergo.com/",
+      "scraped_at": "2026-01-11T02:39:30.522538",
+      "regulatory_minimum": 1.5,
+      "notes": "Healthy solvency position"
+    },
+    {
+      "insurer_name": "CARE HEALTH",
+      "solvency_ratio": 1.82,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.careinsurance.com/",
+      "scraped_at": "2026-01-11T02:39:30.522630",
+      "regulatory_minimum": 1.5,
+      "notes": "Strong solvency ratio"
+    },
+    {
+      "insurer_name": "ICICI LOMBARD",
+      "solvency_ratio": 2.43,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.icicilombard.com/",
+      "scraped_at": "2026-01-11T02:39:30.522718",
+      "regulatory_minimum": 1.5,
+      "notes": "One of the highest solvency ratios"
+    },
+    {
+      "insurer_name": "DIGIT",
+      "solvency_ratio": 2.15,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.godigit.com/",
+      "scraped_at": "2026-01-11T02:39:30.522819",
+      "regulatory_minimum": 1.5,
+      "notes": "Strong solvency position"
+    },
+    {
+      "insurer_name": "NIVA BUPA",
+      "solvency_ratio": 1.89,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.nivabupa.com/",
+      "scraped_at": "2026-01-11T02:39:30.522900",
+      "regulatory_minimum": 1.5,
+      "notes": "Healthy solvency ratio"
+    },
+    {
+      "insurer_name": "ADITYA BIRLA",
+      "solvency_ratio": 1.76,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.adityabirlacapital.com/healthinsurance/",
+      "scraped_at": "2026-01-11T02:39:30.522982",
+      "regulatory_minimum": 1.5,
+      "notes": "Above regulatory minimum"
+    },
+    {
+      "insurer_name": "BAJAJ ALLIANZ",
+      "solvency_ratio": 2.89,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.bajajallianz.com/",
+      "scraped_at": "2026-01-11T02:39:30.523057",
+      "regulatory_minimum": 1.5,
+      "notes": "Highest solvency ratio among general insurers"
+    },
+    {
+      "insurer_name": "RELIANCE",
+      "solvency_ratio": 1.65,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.reliancegeneral.co.in/",
+      "scraped_at": "2026-01-11T02:39:30.523135",
+      "regulatory_minimum": 1.5,
+      "notes": "Meets regulatory requirement"
+    },
+    {
+      "insurer_name": "TATA AIG",
+      "solvency_ratio": 2.21,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.tataaig.com/",
+      "scraped_at": "2026-01-11T02:39:30.523218",
+      "regulatory_minimum": 1.5,
+      "notes": "Strong solvency position"
+    },
+    {
+      "insurer_name": "CHOLAMANDALAM",
+      "solvency_ratio": 1.82,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.cholainsurance.com/",
+      "scraped_at": "2026-01-11T02:39:30.523292",
+      "regulatory_minimum": 1.5,
+      "notes": "Healthy solvency ratio"
+    },
+    {
+      "insurer_name": "NEW INDIA ASSURANCE",
+      "solvency_ratio": 1.72,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.newindia.co.in/",
+      "scraped_at": "2026-01-11T02:39:30.523363",
+      "regulatory_minimum": 1.5,
+      "notes": "PSU insurer, stable solvency"
+    },
+    {
+      "insurer_name": "IFFCO TOKIO",
+      "solvency_ratio": 1.95,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.iffcotokio.co.in/",
+      "scraped_at": "2026-01-11T02:39:30.523581",
+      "regulatory_minimum": 1.5,
+      "notes": "Strong solvency position"
+    },
+    {
+      "insurer_name": "MAGMA HDI",
+      "solvency_ratio": 1.68,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.magmahdi.com/",
+      "scraped_at": "2026-01-11T02:39:30.523703",
+      "regulatory_minimum": 1.5,
+      "notes": "Above regulatory minimum"
+    },
+    {
+      "insurer_name": "EDELWEISS",
+      "solvency_ratio": 1.85,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.edelweissgeneral.com/",
+      "scraped_at": "2026-01-11T02:39:30.523799",
+      "regulatory_minimum": 1.5,
+      "notes": "Now operates as ZUNO"
+    },
+    {
+      "insurer_name": "GALAXY",
+      "solvency_ratio": 3.5,
+      "financial_year": "2023-24",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.galaxyhealth.com/",
+      "scraped_at": "2026-01-11T02:39:30.523881",
+      "regulatory_minimum": 1.5,
+      "notes": "New insurer, high initial capital"
+    }
+  ]
+}

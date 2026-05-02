@@ -1,0 +1,548 @@
+{
+  "provider_information": {
+    "provider_id": "NIVA BUPA",
+    "provider_name": "Niva Bupa Health Insurance Company Limited",
+    "claim_settlement_ratio": 85.18,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": 1.89,
+    "network_hospitals_count": 7000,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "NIVA-HEALTH-PREMIA",
+    "plan_name": "Health Premia",
+    "product_uin": "MAXHLIP21176V022021",
+    "policy_category": "Individual, Family Floater",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": 1,
+      "max_child": 30,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Legally married spouse",
+      "Son",
+      "Daughter-in-law",
+      "Daughter",
+      "Son-in-law",
+      "Father",
+      "Mother",
+      "Father-in-law",
+      "Mother-in-law",
+      "Grandfather",
+      "Grandmother",
+      "Grandson",
+      "Granddaughter",
+      "Brother",
+      "Sister"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      500000,
+      750000,
+      1000000,
+      1500000,
+      2000000,
+      3000000,
+      5000000,
+      10000000,
+      20000000,
+      30000000
+    ],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": null,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Specific Room Type",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Single Private AC",
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "As Per Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 90,
+      "post_hospitalization_days": 180
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": "Annexure III"
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": false,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "On Claim",
+      "trigger": "On Partial Exhaustion",
+      "times_per_year": 1
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": 24,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": 1,
+      "vaccination_covered": true
+    },
+    "mental_health_cover": {
+      "is_covered": true,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": true,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 10,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 24,
+    "specific_ailments_months": 12,
+    "specific_ailments_list": [
+      "Pancreatitis and stones in biliary and urinary system",
+      "Cataract, glaucoma and other disorders of lens, disorders of retina",
+      "Hyperplasia of prostate, hydrocele and spermatocele",
+      "Abnormal utero-vaginal bleeding, female genital prolapse, endometriosis/adenomyosis, fibroids, PCOD, or any condition requiring dilation and curettage or hysterectomy",
+      "Hemorrhoids, fissure or fistula or abscess of anal and rectal region",
+      "Hernia of all sites",
+      "Osteoarthritis, systemic connective tissue disorders, dorsopathies, spondylopathies, inflammatory polyarthropathies, arthrosis such as RA, gout, intervertebral disc disorders, arthroscopic surgeries for ligament repair",
+      "Chronic kidney disease and failure",
+      "Varicose veins of lower extremities",
+      "All internal or external benign or in situ neoplasms/tumours, cyst, sinus, polyp, nodules, swelling, mass or lump",
+      "Ulcer, erosion and varices of gastro intestinal tract",
+      "Surgical treatment for diseases of middle ear and mastoid (including otitis media, cholesteatoma, perforation of tympanic membrane), Tonsils and adenoids, nasal septum and nasal sinuses",
+      "Internal Congenital Anomaly",
+      "Surgery of Genito-urinary system unless necessitated by malignancy",
+      "Spinal disorders"
+    ],
+    "maternity_months": 24,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": 20,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [
+    {
+      "condition_name": "HIV/AIDS",
+      "limit_amount_inr": 50000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 48,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": null
+    },
+    {
+      "condition_name": "Robotic surgeries",
+      "limit_amount_inr": 100000,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": "A limit of maximum INR 1 Lac will apply to all robotic surgeries, except the following: i. Robotic total radical prostatectomy ii. Robotic cardiac surgeries iii. Robotic partial nephrectomy iv. Robotic surgeries for malignancies"
+    },
+    {
+      "condition_name": "Mental Disorders Treatment",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": 36,
+      "copay_percentage": null,
+      "per_occurrence": null,
+      "notes": "The following disorders / conditions shall be covered only up to the limit specified in the Policy Schedule. This sub-limit shall apply for all the following disorders / conditions on cumulative basis."
+    }
+  ],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Investigation & Evaluation",
+        "description": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded.",
+        "exception": null
+      },
+      {
+        "name": "Rest Cure, rehabilitation and respite care",
+        "description": "Expenses related to any admission primarily for enforced bed rest and not for receiving treatment. This also includes: Custodial care either at home or in a nursing facility for personal care such as help with activities of daily living such as bathing, dressing, moving around either by skilled nurses or assistant or non-skilled persons. Any services for people who are terminally ill to address physical, social, emotional and spiritual needs.",
+        "exception": null
+      },
+      {
+        "name": "Obesity/ Weight Control",
+        "description": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions: Surgery to be conducted is upon the advice of the Doctor. The surgery/Procedure conducted should be supported by clinical protocols. The member has to be 18 years of age or older and; Body Mass Index (BMI); greater than or equal to 40 or greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive methods of weight loss: Obesity-related cardiomyopathy, Coronary heart disease, Severe Sleep Apnea, Uncontrolled Type2 Diabetes",
+        "exception": null
+      },
+      {
+        "name": "Change-of-Gender treatments",
+        "description": "Expenses related to any treatment, including surgical management, to change characteristics of the body to those of the opposite sex.",
+        "exception": null
+      },
+      {
+        "name": "Cosmetic or plastic Surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured. For this to be considered a medical necessity, it must be certified by the attending Medical Practitioner.",
+        "exception": "Covered for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured"
+      },
+      {
+        "name": "Hazardous or Adventure sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Breach of law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Excluded Providers",
+        "description": "Expenses incurred towards treatment in any Hospital or by any Medical Practitioner or any other provider specifically excluded by Us and disclosed in Our website / notified to the Policyholders are not admissible. However, in case of life threatening situations or following an Accident, expenses up to the stage of stabilization are payable but not the complete claim.",
+        "exception": "Expenses up to the stage of stabilization are payable but not the complete claim in case of life threatening situations or following an Accident"
+      },
+      {
+        "name": "Treatment for, alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "description": "Expenses related to treatment for, alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "description": "Expenses related to treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription, including but not limited to vitamins, minerals and organic substances unless prescribed by a Medical Practitioner as part of Hospitalization claim or Day Care procedure",
+        "description": "Expenses related to dietary supplements and substances that can be purchased without prescription, including but not limited to vitamins, minerals and organic substances unless prescribed by a Medical Practitioner as part of Hospitalization claim or Day Care procedure",
+        "exception": "Covered if prescribed by a Medical Practitioner as part of Hospitalization claim or Day Care procedure"
+      },
+      {
+        "name": "Refractive Error",
+        "description": "Expenses related to the treatment for correction of eye sight due to refractive error less than 7.5 dioptres.",
+        "exception": null
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and Infertility",
+        "description": "Expenses related to sterility and infertility. This includes: Any type of contraception, sterilization, Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI, Gestational Surrogacy, Reversal of sterilization",
+        "exception": null
+      },
+      {
+        "name": "Ancillary Hospital Charges",
+        "description": "Charges related to a Hospital stay not expressly mentioned as being covered. This will include charges for admission, discharge, administration, RMO charges, night charges, registration, documentation and filing, surcharges and service charges levied by the Hospital.",
+        "exception": null
+      },
+      {
+        "name": "Circumcision",
+        "description": "Circumcision unless necessary for the treatment of a disease or necessitated by an Accident.",
+        "exception": "Covered if necessary for the treatment of a disease or necessitated by an Accident"
+      },
+      {
+        "name": "Conflict & Disaster",
+        "description": "Treatment for any Injury or Illness resulting directly or indirectly from nuclear, radiological emissions, war or war like situations (whether war is declared or not), rebellion (act of armed resistance to an established government or leader), acts of terrorism.",
+        "exception": null
+      },
+      {
+        "name": "External Congenital Anomaly",
+        "description": "Screening, counseling or treatment related to external Congenital Anomaly.",
+        "exception": null
+      },
+      {
+        "name": "Hormone Replacement Therapy",
+        "description": "Treatment for any condition / illness which requires hormone replacement therapy.",
+        "exception": null
+      },
+      {
+        "name": "Multifocal Lens and ambulatory devices such as walkers, crutches, splints, stockings of any kind and also any medical equipment which is subsequently used at home.",
+        "description": "Treatment for any condition / illness which requires hormone replacement therapy.",
+        "exception": null
+      },
+      {
+        "name": "Sexually transmitted Infections & diseases (other than HIV / AIDS)",
+        "description": "Screening, prevention and treatment for sexually related infection or disease (other than HIV / AIDS).",
+        "exception": null
+      },
+      {
+        "name": "Sleep disorders",
+        "description": "Treatment for any conditions related to disturbance of normal sleep patterns or behaviors.",
+        "exception": null
+      },
+      {
+        "name": "Any treatment or medical services received outside the geographical limits of India.",
+        "description": "Any treatment or medical services received outside the geographical limits of India.",
+        "exception": null
+      },
+      {
+        "name": "Unrecognized Physician or Hospital",
+        "description": "Treatment or Medical Advice provided by a Medical Practitioner not recognized by the Medical Council of India or by Central Council of Indian Medicine or by Central council of Homeopathy. Treatment provided by anyone with the same residence as an Insured Person or who is a member of the Insured Person's immediate family or relatives. Treatment provided by Hospital or health facility that is not recognized by the relevant authorities in India.",
+        "exception": null
+      },
+      {
+        "name": "Artificial life maintenance for the Insured Person who has been declared brain dead or in vegetative state",
+        "description": "Artificial life maintenance for the Insured Person who has been declared brain dead or in vegetative state as demonstrated by: Deep coma and unresponsiveness to all forms of stimulation; or Absent pupillary light reaction; or Absent oculovestibular and corneal reflexes; or Complete apnea.",
+        "exception": null
+      },
+      {
+        "name": "AYUSH Treatment",
+        "description": "Any form of AYUSH Treatments, except as mentioned under Section 3.6",
+        "exception": "AYUSH Treatments as mentioned under Section 3.6"
+      },
+      {
+        "name": "Suicide or self inflicted Injury",
+        "description": "Suicide or self inflicted Injury, whether the Insured Person is medically sane or insane.",
+        "exception": null
+      },
+      {
+        "name": "Service in the armed forces, or any police organization, of any country at war or at peace or service in any force of an international body or participation in any of the naval, military or air force operation during peace time.",
+        "description": "Service in the armed forces, or any police organization, of any country at war or at peace or service in any force of an international body or participation in any of the naval, military or air force operation during peace time.",
+        "exception": null
+      },
+      {
+        "name": "Any change of profession after inception of the Policy or any Renewal which results in the enhancement of Our risk, if not accepted and endorsed by Us on the Policy Schedule.",
+        "description": "Any change of profession after inception of the Policy or any Renewal which results in the enhancement of Our risk, if not accepted and endorsed by Us on the Policy Schedule.",
+        "exception": null
+      },
+      {
+        "name": "Committing an assault, a criminal offence or any breach of law with criminal intent.",
+        "description": "Committing an assault, a criminal offence or any breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Taking or absorbing, accidentally or otherwise, any intoxicating liquor, drug, narcotic, medicine, sedative or poison, except as prescribed by a Medical Practitioner other than the Policyholder or an Insured Person.",
+        "description": "Taking or absorbing, accidentally or otherwise, any intoxicating liquor, drug, narcotic, medicine, sedative or poison, except as prescribed by a Medical Practitioner other than the Policyholder or an Insured Person.",
+        "exception": "Covered if prescribed by a Medical Practitioner other than the Policyholder or an Insured Person"
+      },
+      {
+        "name": "Participation in aviation/marine activities (including crew) other than as a passenger in an aircraft/water craft that is authorized by the relevant regulations to carry such passengers between established airports or ports.",
+        "description": "Participation in aviation/marine activities (including crew) other than as a passenger in an aircraft/water craft that is authorized by the relevant regulations to carry such passengers between established airports or ports.",
+        "exception": null
+      },
+      {
+        "name": "Engaging in or taking part in professional/adventure sports or any hazardous pursuits, speed contest or racing of any kind (other than on foot), bungee jumping, parasailing, ballooning, parachuting, skydiving, paragliding, hang gliding, mountain or rock climbing necessitating the use of guides or ropes, potholing, abseiling, deep sea diving, polo, snow and ice sports, hunting.",
+        "description": "Engaging in or taking part in professional/adventure sports or any hazardous pursuits, speed contest or racing of any kind (other than on foot), bungee jumping, parasailing, ballooning, parachuting, skydiving, paragliding, hang gliding, mountain or rock climbing necessitating the use of guides or ropes, potholing, abseiling, deep sea diving, polo, snow and ice sports, hunting.",
+        "exception": null
+      },
+      {
+        "name": "Body or mental infirmity or any Illness except where such condition arises directly as a result of an Accident during the Policy Period.",
+        "description": "Body or mental infirmity or any Illness except where such condition arises directly as a result of an Accident during the Policy Period.",
+        "exception": "Claims made under Section 4.1.c (Permanent Partial Disability)"
+      },
+      {
+        "name": "Any covered Critical Illnesses diagnosed and/or treated by a Medical Practitioner who practices AYUSH Treatment.",
+        "description": "Any covered Critical Illnesses diagnosed and/or treated by a Medical Practitioner who practices AYUSH Treatment.",
+        "exception": null
+      },
+      {
+        "name": "Treatment for any Injury or Illness resulting directly or indirectly from nuclear, radiological emissions, war or war like situations (whether war is declared or not), rebellion (act of armed resistance to an established government or leader), acts of terrorism.",
+        "description": "Treatment for any Injury or Illness resulting directly or indirectly from nuclear, radiological emissions, war or war like situations (whether war is declared or not), rebellion (act of armed resistance to an established government or leader), acts of terrorism.",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-existing Diseases",
+        "waiting_period_months": 24,
+        "buyback_available": true
+      },
+      {
+        "name": "Specified disease/procedure waiting period",
+        "waiting_period_months": 12,
+        "buyback_available": false
+      },
+      {
+        "name": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Personal Accident Cover",
+      "addon_type": "Optional Benefit",
+      "description": "Provides coverage for accidental death and disability",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Payment for accidental death and permanent total disability"
+    },
+    {
+      "addon_name": "Critical Illness Cover",
+      "addon_type": "Optional Benefit",
+      "description": "Provides coverage for specified critical illnesses",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Lump sum payment upon diagnosis of a specified critical illness"
+    },
+    {
+      "addon_name": "Hospital Cash",
+      "addon_type": "Optional Benefit",
+      "description": "Provides a daily cash benefit for each day of hospitalization",
+      "premium_impact": "Additional premium",
+      "key_benefit": "Daily cash benefit for each continuous period of 24 hours of Hospitalization"
+    },
+    {
+      "addon_name": "Enhanced Loyalty Additions",
+      "addon_type": "Optional Benefit",
+      "description": "Increases the loyalty additions to 20% of Base Sum Insured and the maximum Loyalty Additions shall not exceed 200% of the Base Sum Insured.",
+      "premium_impact": "additional premium",
+      "key_benefit": "Increases the Sum Insured applicable under the Policy"
+    },
+    {
+      "addon_name": "International coverage extension",
+      "addon_type": "Optional Benefit",
+      "description": "Extends the coverage as specified in the Policy Schedule",
+      "premium_impact": "additional premium",
+      "key_benefit": "Double Sum Insured for 'International coverage' benefit"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": 72,
+      "process_steps": [
+        "Process for Obtaining Pre-Authorization",
+        "For Planned Treatment: We must be contacted to pre-authorize Cashless Facility for planned treatment at least 72 hours prior to the proposed treatment. Once the request for pre-authorisation has been granted, the treatment must take place within 15 days of the pre-authorization date at a Network Provider.",
+        "In Emergencies: If the Insured Person has been Hospitalized in an Emergency, We must be contacted to pre-authorize Cashless Facility within 48 hours of the Insured Person's Hospitalizationor before discharge from the Hospital, whichever is earlier.",
+        "All final authorization requests, if required, shall be sent at least six hours prior to the Insured Person's discharge from the Hospital."
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 48,
+      "submission_within_days": 30,
+      "settlement_tat_days": 30
+    },
+    "documents_required": [
+      "Claim form duly completed and signed by the claimant.",
+      "Details of pastmedical history record, first and subsequent consultation.",
+      "Age / Identity proof document of Insured Person in case of claim approved under Cashless Facility (not required if submitted at the time of pre-authorization request) and Policyholder in case of Reimbursement claim.",
+      "Self attested copy of valid age proof (passport / driving license / PAN card / class X certificate / birth certificate);",
+      "Self attested copy of identity proof (passport / driving license / PAN card / voter identity card);",
+      "Recent passport size photograph",
+      "Cancelled cheque/ bank statement / copy of passbook mentioning account holder's name, IFSC code and account number printed on it of Policyholder / nominee ( in case of death of Policyholder).",
+      "Original discharge summary.",
+      "Bar code sticker and invoice for implants and prosthesis (if used and only in case of Surgery/Surgical Procedure).",
+      "Original final bill from Hospital with detailed break-up and paid receipt.",
+      "Room tariff of the entitled room category (in case of a Non-Network provider and if room tariff is not a part of Hospital bill): duly signed and stamped by the Hospital in which treatment is taken.",
+      "Original bills of pharmacy/medicines purchased, or of any other investigation done outside Hospital with reports and requisite prescriptions.",
+      "For Medico-legal cases (MLC) or in case of Accident",
+      "MLC/Panchnama / First Information Report (FIR) copy attested by the concerned Hospital / police station (if applicable);",
+      "Original self-narration of incident in absence of MLC / FIR.",
+      "Original laboratory investigation, diagnostic, radiological& pathological reports with supporting prescriptions.",
+      "Copy of death certificate (issued by the office of Registrar of Births and Deaths or any other authorized legal institution)",
+      "Copy of post mortem report wherever applicable",
+      "Certificate of disability issued by a Medical Board duly constituted by the Central and/or the State Government.",
+      "Treating Medical Practitioner's certification for insured person's survival post survival period.",
+      "Passport copy with entry and exit stamps",
+      "Additional documents as specified under each benefit"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T21:12:05.019452",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "Health Premia Policy Wording",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Niva/Health Premia/Health Premia Policy Wording.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": [],
+    "enriched_at": "2026-01-11T02:41:44.461100",
+    "enriched_fields": [
+      "claim_settlement_ratio",
+      "network_hospitals_count",
+      "solvency_ratio"
+    ]
+  }
+}

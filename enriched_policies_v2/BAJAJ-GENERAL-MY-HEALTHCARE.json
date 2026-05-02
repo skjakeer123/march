@@ -1,0 +1,515 @@
+{
+  "provider_information": {
+    "provider_id": "BAJAJ",
+    "provider_name": "Bajaj Allianz General Insurance Company Limited",
+    "claim_settlement_ratio": 96.0,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": 2.89,
+    "network_hospitals_count": 18400,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "BAJAJ-GENERAL-MY-HEALTHCARE",
+    "plan_name": "My Health Care Plan-5",
+    "product_uin": "BAJHLIP23143V012223",
+    "policy_category": "Individual",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": 65,
+      "min_child_days": 91,
+      "max_child": null,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Self",
+      "Spouse",
+      "Dependent Children",
+      "Dependent Parents",
+      "Dependent Sister",
+      "Dependent Brother",
+      "Dependent Parents-in-law",
+      "Dependent Aunt",
+      "Dependent Uncle",
+      "Dependent Grandchildren"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [],
+    "policy_term_options": [
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 30,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Specific Room Type",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": null
+    },
+    "icu_charges": {
+      "limit_type": "As Per Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": null,
+      "post_hospitalization_days": null
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": "Annexure I"
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": false,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Unlimited",
+      "trigger": "For Different Illness",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": null,
+      "vaccination_covered": null
+    },
+    "mental_health_cover": {
+      "is_covered": true,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": true,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": null,
+    "max_bonus_percentage": null,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 36,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Any type gastrointestinal ulcers",
+      "Any type of fistula",
+      "Benign prostatic hypertrophy",
+      "All types of sinuses",
+      "Haemorrhoids, piles",
+      "Dysfunctional uterine bleeding",
+      "Endometriosis",
+      "Hysterectomy",
+      "Uterine Prolapse",
+      "Surgery on ears/tonsils/adenoids/ paranasalsinuses",
+      "Diseases of gall bladder including cholecystitis",
+      "All forms of Cirrhosis",
+      "Gout and rheumatism",
+      "Cataracts",
+      "Macular Degeneration",
+      "Hernia of all types",
+      "Fissure in ano",
+      "Hydrocele",
+      "Fibromyoma",
+      "Stones in the urinary and biliary systems",
+      "Surgery for varicose veins and varicose ulcers",
+      "Chronic Kidney Disease",
+      "Alzheimer's Disease",
+      "Joint replacement surgery",
+      "Surgery for vertebral column disorders (unless necessitated due to an Accident)",
+      "Surgery to correct deviated nasal septum",
+      "Hypertrophied turbinate",
+      "Congenital internal diseases or anomalies",
+      "Treatment for correction of eye sight due to refractive error recommended by Ophthalmologist for medical reasons with refractive error greater or equal to 7.5",
+      "Bariatric Surgery"
+    ],
+    "maternity_months": null,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": 10,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [
+    {
+      "condition_name": "cataracts",
+      "limit_amount_inr": null,
+      "limit_percentage_of_si": null,
+      "waiting_period_months": null,
+      "copay_percentage": null,
+      "per_occurrence": true,
+      "notes": "Our obligation to make payment in respect of surgeries for cataracts (after the expiry of the waiting period as specified in the Policy Schedule) shall be as specified in the Policy Schedule"
+    }
+  ],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Any dental treatment",
+        "description": "Any dental treatment that comprises of cosmetic surgery, dentures, dental prosthesis, dental implants, orthodontics, surgery of any kind unless as a result of Injury to natural teeth and also requiring Hospitalisation.",
+        "exception": null
+      },
+      {
+        "name": "Medical Expenses where Inpatient care is not warranted",
+        "description": "Medical Expenses where Inpatient care is not warranted and does not require supervision of qualified nursing staff and qualified medical practitioner round the clock",
+        "exception": null
+      },
+      {
+        "name": "War, invasion, acts of foreign enemies",
+        "description": "War, invasion, acts of foreign enemies, hostilities (whether war be declared or not), civil war, commotion, unrest, rebellion, revolution, insurrection, military or usurped power or confiscation or nationalization or requisition of or damage by or under the order of any government or public local authority.",
+        "exception": "Any Medical Expenses incurred due to Act of Terrorism will be covered under the Policy Schedule."
+      },
+      {
+        "name": "The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.",
+        "description": "The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.",
+        "exception": null
+      },
+      {
+        "name": "External medical equipment of any kind used at home as post Hospitalisation care",
+        "description": "External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument used in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D) and Oxygen concentrator for Bronchial Asthmatic condition.",
+        "exception": null
+      },
+      {
+        "name": "Congenital external diseases or defects or anomalies",
+        "description": "Congenital external diseases or defects or anomalies, growth hormone therapy, stem cell implantation or surgery except for Hematopoietic stem cells for bone marrow transplant for haematological conditions.",
+        "exception": null
+      },
+      {
+        "name": "Intentional self-Injury",
+        "description": "Intentional self-Injury (including but not limited to the use or misuse of any intoxicating drugs or alcohol).",
+        "exception": null
+      },
+      {
+        "name": "Vaccination or inoculation",
+        "description": "Vaccination or inoculation unless forming a part of post bite treatment or if medically necessary and forming a part of treatment recommended by the treating Medical Practitioner.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in health hydros, nature cure clinics, spas or similar establishments",
+        "description": "Treatments received in health hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription",
+        "description": "Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a Medical Practitioner as part of Hospitalisation claim or day care procedure.",
+        "exception": null
+      },
+      {
+        "name": "Refractive Error",
+        "description": "Expenses related to the treatment for correction of eyesight due to refractive error less than 7.5 dioptres.",
+        "exception": null
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and Infertility",
+        "description": "Expenses related to sterility and infertility. This includes:\na) Any type of contraception, sterilization\nb) Assisted Reproduction services including artificial inseminationandadvanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI\nc) Gestational Surrogacy\nd) Reversal of sterilization",
+        "exception": null
+      },
+      {
+        "name": "Medical treatment expenses traceable to childbirth",
+        "description": "Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during Hospitalization) except ectopic pregnancy;\nii. Expenses towards miscarriage (unless due to an Accident) and lawful medical termination of pregnancy during the Cover Period.",
+        "exception": null
+      },
+      {
+        "name": "Change-of-gender treatments",
+        "description": "Expenses related to any treatment, including surgical management, to change characteristics of the body to those of the opposite sex.",
+        "exception": null
+      },
+      {
+        "name": "Cosmetic or plastic Surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured.",
+        "exception": "For this to be considered a medical necessity, it must be certified by the attending Medical Practitioner."
+      },
+      {
+        "name": "Hazardous or Adventure sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Breach of law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Beneficiary committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Excluded Providers",
+        "description": "Expenses incurred towards treatment in any Hospital or by any Medical Practitioner or any other provider specifically excluded by the Insurer and disclosed in its website / notified to the Policy Holder/Insured Beneficiary are not admissible.",
+        "exception": "However, in case of life threatening situations or following an Accident, expenses up to the stage of stabilization are payable but not the complete claim."
+      },
+      {
+        "name": "Treatment for Alcoholism, drug or substance abuse",
+        "description": "Treatment for Alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Obesity/Weight Control",
+        "description": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-Existing Diseases",
+        "waiting_period_months": 48,
+        "buyback_available": false
+      },
+      {
+        "name": "Specified disease/procedure",
+        "waiting_period_months": null,
+        "buyback_available": false
+      },
+      {
+        "name": "30-day Waiting Period",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      },
+      {
+        "name": "Maternity Package Expenses",
+        "waiting_period_months": null,
+        "buyback_available": false
+      },
+      {
+        "name": "Baby Care Waiting Period",
+        "waiting_period_months": null,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Modern Treatment Methods and Advancement in Technologies",
+      "addon_type": "Optional Covers",
+      "description": "Covers expenses incurred if You undergo procedures as listed below, maximum up to Inpatient Hospitalization Treatment Sum Insured.",
+      "premium_impact": "additional premium",
+      "key_benefit": "Covers Uterine Artery Embolization and HIFU, Balloon Sinuplasty, Deep Brain stimulation, Oralchemotherapy, Immunotherapy- Monoclonal Antibody to be given as injection, Intra-vitrealinjections, Roboticsurgeries, Stereotactic radio surgeries, Bronchial Thermoplasty, Vaporisation of the prostrate (Green laser treatment or holmium laser treatment), IONM-(Intra Operative Neuro Monitoring), Stem cell therapy: Hematopoietic stem cells for bone marrow transplant for haematological conditions to be covered."
+    },
+    {
+      "addon_name": "Road Ambulance",
+      "addon_type": "Optional Covers",
+      "description": "Covers expenses incurred on a road ambulance offered by a healthcare or ambulance service provider for transferring You to the nearest Hospital with adequate emergency facilities for the provision of health services following an Emergency.",
+      "premium_impact": "additional premium",
+      "key_benefit": "Reimburse the expenses incurred on a road ambulance offered by a healthcare or ambulance service provider for transferring You from the Hospital where You were admitted initially to another Hospital with higher medicalfacilities."
+    },
+    {
+      "addon_name": "Domiciliary Hospitalization",
+      "addon_type": "Optional Covers",
+      "description": "Covers expenses for Medical Treatment for an illness/disease/injury up to In-patient Hospitalization Treatment Sum Insured, which in the normal course, would require care and treatment at a Hospital but, on the advice of the attending Medical Practitioner, is taken whilst confined at home under any of the following circumstances.",
+      "premium_impact": "additional premium",
+      "key_benefit": "Covers expenses for Medical Treatment for an illness/disease/injury up to In-patient Hospitalization Treatment Sum Insured, which in the normal course, would require care and treatment at a Hospital but, on the advice of the attending Medical Practitioner, is taken whilst confined at home under any of the following circumstances."
+    },
+    {
+      "addon_name": "SumInsured Reinstatement",
+      "addon_type": "Optional Covers",
+      "description": "The In-patient Hospitalisation Treatment Sum Insured would be \"reinstated\" unlimited times as specified in the Policy Schedule for the particular Policy Year subject to the below conditions",
+      "premium_impact": "additional premium",
+      "key_benefit": "The reinstated Sum Insured will be available for utilization for subsequent claim made by the Insured Beneficiary provided that the subsequent hospitalization is after a gap of at least 15 days from the date of discharge."
+    },
+    {
+      "addon_name": "Family Visit",
+      "addon_type": "Optional Covers",
+      "description": "If Insured Beneficiary sustains Accidental Injury or contracts Illness during the Policy Period requiring Hospitalisation in an outstation location 200 kms away from Insured Beneficiary's place of residence, We will reimburse the actual to and fro economy class transportation expenses of most direct route via Common Carrier for one family member or relative or friend of the Insured Beneficiary as per the limit specified on the Policy Schedule, subject to the below conditions.",
+      "premium_impact": "additional premium",
+      "key_benefit": "reimburse the actual to and fro economy class transportation expenses of most direct route via Common Carrier for one family member or relative or friend of the Insured Beneficiary"
+    },
+    {
+      "addon_name": "Renewal Premium Waiver Benefit",
+      "addon_type": "Optional Covers",
+      "description": "In event of death of the proposer (who is also an Insured Beneficiary during the Policy Period due to Accidental Injury or Illness, we will pay the renewal premium of My Health Care Plan for the dependant Insured Beneficiary/ies covered under the Policy for same coverages.",
+      "premium_impact": "additional premium",
+      "key_benefit": "we will pay the renewal premium of My Health Care Plan for the dependant Insured Beneficiary/ies covered under the Policy for same coverages."
+    },
+    {
+      "addon_name": "Consumable Expenses",
+      "addon_type": "Optional Covers",
+      "description": "We will indemnify You against the Non-Medical Expenses/consumables (as specified in Annexure IV) incurred during treatment of the Insured Beneficiary during the Policy Period up to Inpatient hospitalisation treatment Sum Insured, provided that the claim is admissible and payable under \"In-patient Hospitalization Treatment\" cover.",
+      "premium_impact": "additional premium",
+      "key_benefit": "We will indemnify You against the Non-Medical Expenses/consumables (as specified in Annexure IV) incurred during treatment of the Insured Beneficiary during the Policy Period up to Inpatient hospitalisation treatment Sum Insured, provided that the claim is admissible and payable under \"In-patient Hospitalization Treatment\" cover."
+    },
+    {
+      "addon_name": "Major Illness and Accident Multiplier (Indemnity)",
+      "addon_type": "Optional Covers",
+      "description": "If this cover is opted and if You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner for the below listed Critical Illnesses or due to Accidental Bodily Injuries during the Policy Period, then the sum insured for such Major Illnesses or Injury would be increased up to number of times of \"Inpatient Hospitalization Treatment\" Sum Insured as specified in the Policy Schedule, subject otherwise to all other terms, conditions and exclusions of the policy.",
+      "premium_impact": "additional premium",
+      "key_benefit": "If this cover is opted and if You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner for the below listed Critical Illnesses or due to Accidental Bodily Injuries during the Policy Period, then the sum insured for such Major Illnesses or Injury would be increased up to number of times of \"Inpatient Hospitalization Treatment\" Sum Insured as specified in the Policy Schedule, subject otherwise to all other terms, conditions and exclusions of the policy."
+    },
+    {
+      "addon_name": "Super Cumulative Bonus",
+      "addon_type": "Optional Covers",
+      "description": "If this cover is opted, the Super Cumulative Bonus (\u201cSCB\u201d) will be increased by specific amount as specified in the Policy Schedule in respect of each claim free Policy year (no claims are reported), provided the Policy is renewed with the Company.",
+      "premium_impact": "additional premium",
+      "key_benefit": "If this cover is opted, the Super Cumulative Bonus (\u201cSCB\u201d) will be increased by specific amount as specified in the Policy Schedule in respect of each claim free Policy year (no claims are reported), provided the Policy is renewed with the Company."
+    },
+    {
+      "addon_name": "Double Sum Insured Benefit (Applicable only if Sum Insured Opted is 5 Lac andabove)",
+      "addon_type": "Optional Covers",
+      "description": "If this cover is opted by You, the Sum Insured specified under Part I In-patient Hospitalization Sum Insured would get doubled subject to the following conditions",
+      "premium_impact": "additional premium",
+      "key_benefit": "If this cover is opted by You, the Sum Insured specified under Part I In-patient Hospitalization Sum Insured would get doubled subject to the following conditions"
+    },
+    {
+      "addon_name": "Loss of Income Cover",
+      "addon_type": "Optional Covers",
+      "description": "If this cover is opted and if the Insured Beneficiary is Hospitalized during the Policy Period for a minimum of 72 consecutive hours on the advice of a Doctor/ Medical Practitioner because of Accidental Injury and Any Illness/Any Illness excluding Infection as per the plan opted and mentioned on the Policy Schedule, then the Company will make a weekly payment as per the amount shown under the heading \u201cLoss of income\" in the Policy Schedule, subject otherwise to all other terms, conditions and exclusions of the Policy.",
+      "premium_impact": "additional premium",
+      "key_benefit": "If this cover is opted and if the Insured Beneficiary is Hospitalized during the Policy Period for a minimum of 72 consecutive hours on the advice of a Doctor/ Medical Practitioner because of Accidental Injury and Any Illness/Any Illness excluding Infection as per the plan opted and mentioned on the Policy Schedule, then the Company will make a weekly payment as per the amount shown under the heading \u201cLoss of income\" in the Policy Schedule, subject otherwise to all other terms, conditions and exclusions of the Policy."
+    },
+    {
+      "addon_name": "International Cover \u2013 Emergency Care only",
+      "addon_type": "Optional Covers",
+      "description": "If You are hospitalized on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify You against Reasonable and Customary Medical Expenses incurred outside India and anywhere across the World for Emergency Care only, for below listed expenses, up to the Sum Insured specified on the Policy Schedule.",
+      "premium_impact": "additional premium",
+      "key_benefit": "If You are hospitalized on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify You against Reasonable and Customary Medical Expenses incurred outside India and anywhere across the World for Emergency Care only, for below listed expenses, up to the Sum Insured specified on the Policy Schedule."
+    },
+    {
+      "addon_name": "Health Prime (Rider)",
+      "addon_type": "Optional Covers",
+      "description": "If Insured Beneficiary opt for this Optional Covers, We will pay Customary and Reasonable Medical Expenses incurred for below listed coverage during the Rider Period up to the Sum Insured as specified in the Rider or up to the limit of indemnity as specified in the Rider:",
+      "premium_impact": "additional premium",
+      "key_benefit": "Tele Consultation Cover, Investigations Cover \u2013 Pathology & Radiology Cover, Doctor Consultation Cover, Annual Preventive Health Check-up cover"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "For planned treatment or Hospitalisation, prior to taking treatment and/or incurring Medical Expenses at a Bajaj Allianz Network Providers, You or Your representative must intimate Us 48 hours before the planned Hospitalisation and request pre-authorisation by way of the written form.",
+        "After considering Your request and after obtaining any further information or documentation We have sought, We may, if satisfied, send You or the Bajaj Allianz Network Providers, an authorisation letter.",
+        "The authorisation letter, the ID card issued to You along with this Policy and any other information or documentation that We have specified must be produced to the Bajaj Allianz Network Providers identified in the pre-authorization letter at the time of Your admission to the same.",
+        "If the procedure above is followed, You will not be required to directly pay for the bill amount in the Bajaj Allianz Network Providers that We are liable under In-Patient Hospitalisation Treatment and the original bills and evidence of treatment in respect of the same shall be left with the Bajaj Allianz Network Providers."
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 48,
+      "submission_within_days": 30,
+      "settlement_tat_days": 15
+    },
+    "documents_required": [
+      "Claim form with NEFT details & cancelled cheque duly signed by Insured Beneficiary",
+      "Original Discharge Summary / Discharge Certificate / Death Summary with Surgical & anesthetics notes",
+      "Attested copies of Indoor case papers, if available",
+      "Original Final Hospital Bill with break-up of surgical charges, surgeon's fees, OT charges etc.",
+      "Original Paid Receipt against the final Hospital Bill.",
+      "Original bills towards Investigations done / Laboratory Bills.",
+      "Original Investigation Reports against Investigations done.",
+      "Original bills and receipts paid for the transportation from Registered Ambulance Service Provider. Treating Medical Practitioner certificate to transfer the Injured person to a higher medical centre for further treatment (if Applicable).",
+      "Cashless settlement letter or other Company settlement letter, if applicable",
+      "First consultation letter for the current ailment.",
+      "In case of implant surgery, submit invoice & sticker.",
+      "Death certificate stating the reason of death.",
+      "Passport and Visa copy with Entry Stamp Overseas and exit Stamp from India",
+      "Release of Medical Information Form (ROMIF) BAJAJ and Assistance Provider (to be filled and signed by Insured) to obtain the medical records from facility"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:19:32.702516",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "My Health Care-Plan-5_PW",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Bajaj General/My HealthCare/My Health Care-Plan-5_PW.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": [],
+    "enriched_at": "2026-01-11T02:41:44.446561",
+    "enriched_fields": [
+      "claim_settlement_ratio",
+      "network_hospitals_count",
+      "solvency_ratio"
+    ]
+  }
+}

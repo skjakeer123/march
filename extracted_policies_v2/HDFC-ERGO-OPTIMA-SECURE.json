@@ -1,0 +1,447 @@
+{
+  "provider_information": {
+    "provider_id": "HDFC-ERGO",
+    "provider_name": "HDFC ERGO General Insurance Company Limited",
+    "claim_settlement_ratio": null,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": null,
+    "network_hospitals_count": null,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "HDFC-ERGO-OPTIMA-SECURE",
+    "plan_name": "my: Optima Secure",
+    "product_uin": "HDFHLIP23123V022223",
+    "policy_category": "Individual, Family Floater",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": 90,
+      "max_child": 25,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Legally wedded spouse",
+      "Parents and parents-in-law",
+      "Dependent Children"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": true,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      500000,
+      1000000,
+      1500000,
+      2000000,
+      2500000,
+      5000000,
+      10000000,
+      15000000,
+      20000000,
+      25000000,
+      50000000,
+      100000000,
+      200000000
+    ],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Yearly",
+        "Half Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "At Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": false
+    },
+    "icu_charges": {
+      "limit_type": "As Per Actuals",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 180
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Automatic",
+      "trigger": "On Partial Exhaustion",
+      "times_per_year": 1
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": false,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": false,
+      "from_day": null,
+      "vaccination_covered": null
+    },
+    "mental_health_cover": {
+      "is_covered": false,
+      "as_per_mhca_2017": false
+    },
+    "opd_cover": {
+      "is_available": false,
+      "is_addon": false,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 10,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": 10,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 36,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Pancreatitis",
+      "Diseases of gall bladder including cholecystitis",
+      "All forms of Cirrhosis",
+      "Cataract and other disorders of lens and Retina",
+      "Perineal Abscesses",
+      "Osteoarthritis and osteoporosis",
+      "Fibroids (fibromyoma)",
+      "Non infective Arthritis",
+      "calculus diseases of Urogenital system e.g. Kidneystone, Urinary Bladder Stone",
+      "Ulcer and erosion of stomach and duodenum",
+      "Gastro Esophageal Reflux Disorder (GERD)",
+      "Perianal Abscesses",
+      "Fissure/fistula in anus, Haemorrhoids including Gout and rheumatism",
+      "Benign Hyperplasia of Prostate",
+      "Adenoidectomy, tonsillectomy",
+      "Dilatation and curettage (D&C)",
+      "Myomectomy for fibroids",
+      "Surgery on prostate",
+      "Hydrocele/Rectocele",
+      "Ligament, Tendon and Meniscal tear",
+      "Endometriosis",
+      "Varicocele",
+      "Nasal polypectomy",
+      "Tympanoplasty, Mastoidectomy",
+      "Nasal concha resection",
+      "Surgery of Genito urinary system unless necessitated by Malignancy",
+      "Cholecystectomy",
+      "Joint replacement surgeries",
+      "Hysterectomy",
+      "Prolapsed Uterus",
+      "Retinal detachment",
+      "Pilonidal sinus",
+      "Benign tumors, cysts, nodules, polyps including breast lumps",
+      "Polycystic ovarian diseases",
+      "Sinusitis, Rhinitis",
+      "Skin tumors",
+      "Tonsillitis",
+      "Hernia",
+      "Surgery for prolapsed inter vertebral disc",
+      "Surgery for varicose veins and varicose ulcers",
+      "Surgery for Perianal Abscesses",
+      "Surgery for Nasal septum deviation",
+      "Fissurectomy, Haemorrhoidectomy, Fistulectomy, ENT surgeries",
+      "Rectal Prolapse",
+      "Glaucoma"
+    ],
+    "maternity_months": null,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": [
+        25000,
+        50000,
+        100000,
+        200000,
+        300000
+      ]
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Change-of-Gender treatments",
+        "description": "Expenses related to any treatment, including surgical management, to change characteristics of the body to those of the opposite sex.",
+        "exception": null
+      },
+      {
+        "name": "Cosmetic or plastic Surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of Medically Necessary Treatment to remove a direct and immediate health risk to the insured. For this to be considered a medical necessity, it must be certified by the attending Medical Practitioner.",
+        "exception": null
+      },
+      {
+        "name": "Hazardous or Adventure Sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in Hazardous or Adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Breach of Law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Excluded Providers",
+        "description": "Expenses incurred towards treatment in any hospital or by any Medical Practitioner or any other provider specifically excluded by the Insurer and disclosed in its website/notified to the Policyholders are not admissible. However, in case of Life Threatening Situations or following an Accident, expenses up to the stage of stabilization are payable but not the complete claim.",
+        "exception": null
+      },
+      {
+        "name": "Treatment for Alcoholism, drug or substance abuse",
+        "description": "Treatment for Alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in health hydros, nature cure clinics, spas",
+        "description": "Treatments received in health hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription",
+        "description": "Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a Medical Practitioner as part of Hospitalization claim or Day Care procedure.",
+        "exception": null
+      },
+      {
+        "name": "Refractive Error",
+        "description": "Expenses related to the treatment for correction of eye sight due to refractive error less than 7.5 dioptres.",
+        "exception": null
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and Infertility",
+        "description": "Expenses related to sterility and infertility. This includes: Any type of contraception, sterilization, Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI, Gestational Surrogacy, Reversal of sterilization.",
+        "exception": null
+      },
+      {
+        "name": "War or any act of war",
+        "description": "War or any act of war, invasion, act of foreign enemy, (whether war be declared or not or caused during service in the armed forces of any country), civil war, public defence, rebellion, revolution, insurrection, military or usurped acts, Nuclear, Chemical or Biological attack or weapons, radiation of any kind.",
+        "exception": null
+      },
+      {
+        "name": "Any Insured Person committing or attempting to commit intentional self-injury or attempted suicide or suicide.",
+        "description": "Any Insured Person committing or attempting to commit intentional self-injury or attempted suicide or suicide.",
+        "exception": null
+      },
+      {
+        "name": "Any Insured Person's participation or involvement in naval, military or air force operation.",
+        "description": "Any Insured Person's participation or involvement in naval, military or air force operation.",
+        "exception": null
+      },
+      {
+        "name": "Investigative treatment for sleep-apnoea, general debility or exhaustion (\"run-down condition\").",
+        "description": "Investigative treatment for sleep-apnoea, general debility or exhaustion (\"run-down condition\").",
+        "exception": null
+      },
+      {
+        "name": "Congenital external diseases, defects or anomalies.",
+        "description": "Congenital external diseases, defects or anomalies.",
+        "exception": null
+      },
+      {
+        "name": "Stem cell harvesting.",
+        "description": "Stem cell harvesting.",
+        "exception": null
+      },
+      {
+        "name": "Investigative treatments for analysis and adjustments of spinal sub luxation",
+        "description": "Investigative treatments for analysis and adjustments of spinal sub luxation, diagnosis and treatment by manipulation of the skeletal structure or for muscle stimulation by any means except treatment of fractures (excluding hairline fractures) and dislocations of the mandible and extremities.",
+        "exception": null
+      },
+      {
+        "name": "Circumcisions",
+        "description": "Circumcisions (unless necessitated by Illness or Injury and forming part of treatment).",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-Existing Diseases",
+        "waiting_period_months": 36,
+        "buyback_available": true
+      },
+      {
+        "name": "Specific Disease/Procedure",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "30-day waiting period",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "my: health Critical Illness Add On",
+      "addon_type": "Add on",
+      "description": "Provides comprehensive coverage by offering a Lumpsum payout on diagnosis of any of the listed 51 critical Illnesses.",
+      "key_benefit": "Sum Insured options range from Rs. 100,000 to Rs. 500,00,000 in multiples of Rs. 100,000"
+    },
+    {
+      "addon_name": "my: health Hospital Cash Benefit Add On",
+      "addon_type": "Add on",
+      "description": "Per day hospital cash benefit for each continuous and completed 24 hours of hospitalization.",
+      "key_benefit": "Per day Sum Insured options of Rs. 500/1000/1500/2000/2500/3000/5000/7500/10,000 are available."
+    },
+    {
+      "addon_name": "Individual Personal Accident Rider",
+      "addon_type": "Add on",
+      "description": "Provides Lumpsum pay out in case of Accidental Death, Permanent Total Disablement and Permanent Partial Disablement.",
+      "key_benefit": "Sum Insured shall be 5 (five) times the Sum Insured of Base Plan up to a maximum of Rs. 1 Crore"
+    },
+    {
+      "addon_name": "Unlimited Restore",
+      "addon_type": "Add on",
+      "description": "Provides unlimited restoration in a Policy Year.",
+      "key_benefit": "Provides unlimited restoration in a Policy Year"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "Treatment may be taken in a Network Provider and is subject to pre authorization by the Company.",
+        "Cashless request form is available with the Network Provider.",
+        "The Network Provider shall obtain the relevant information from the Insured Person / Policyholder and send a Cashless Facility request to the Company for authorization.",
+        "The Company upon getting cashless request form and related medical information from the Insured Person/ Network Provider shall issue pre-authorization letter to the Network Provider after verification.",
+        "At the time of discharge, the Insured Person shall verify and sign the discharge papers along with final bill, pay for non-medical and inadmissible expenses."
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 24,
+      "submission_within_days": 30,
+      "settlement_tat_days": 30
+    },
+    "documents_required": [
+      "Duly Completed claim form",
+      "Photo ID and Age Proof",
+      "Copy of the Hospital's Registration Certificate/ Hospital Registration number in case of Hospitalization in any non-Network Provider of the Company or certificate from Hospital authorities providing facilities available including number of beds",
+      "Discharge Card / Day Care Summary / Transfer Summary",
+      "Final Hospital bill with all original deposit and final payment receipt and refund receipt(s), if advance amount refunded",
+      "Invoice with payment receipt and implant stickers for all implants used during Surgeries e.g. lens sticker and invoice in cataract Surgery, stent invoice and sticker in Angioplasty Surgery",
+      "All previous consultation papers indicating history and treatment details for current Illness and advice for current Hospitalization",
+      "All diagnostic reports (including imaging and laboratory) along with prescription by Medical Practitioner and invoice / bill with receipt from diagnostic centre",
+      "All medicine / pharmacy bills along with prescription by Medical Practitioner",
+      "MLC / FIR Copy - in Accident cases only",
+      "History of alcohol consumption or any intoxication certified by first treating doctor in case of Accident cases",
+      "Copy of Death Summary and copy of Death Certificate (in death claims only)",
+      "Copy of indoor case papers with nursing sheet detailing medical history of the Insured Person, treatment details, and patient's progress (to be submitted wherever required by the Company)",
+      "Invoice for vaccination and payment receipt",
+      "Original invoices for the expenses incurred towards ambulance facility along with details of loss in the Company's prescribed format",
+      "KYC documents (in all claims above Rs. 1 lakh) of the Policyholder as per AML guidelines",
+      "Duly filled NEFT form with cancelled blank cheque (with IFSC code, A/C number, and name mentioned on cheque leaf)",
+      "Legal heir/succession certificate, wherever applicable",
+      "Passport copy with entry and exit stamps",
+      "Flight Tickets and Boarding Pass, if applicable",
+      "Accommodation Invoices, if applicable",
+      "Written advice from the overseas treating Medical Practitioner for requirement of an accompanying person during treatment"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T19:32:12.548546",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "optima_secure_policywordings",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/HDFC ERGO/Optima Secure/optima_secure_policywordings.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": []
+  }
+}

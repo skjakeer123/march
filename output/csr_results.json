@@ -1,0 +1,182 @@
+{
+  "scraped_at": "2026-01-11T02:39:19.807014",
+  "total_insurers": 16,
+  "results": [
+    {
+      "insurer_name": "STAR HEALTH",
+      "csr_percentage": 89.12,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.starhealth.in/",
+      "scraped_at": "2026-01-11T02:39:19.805217",
+      "claims_settled_in_30_days_pct": 95.2,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "HDFC ERGO",
+      "csr_percentage": 94.85,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.hdfcergo.com/",
+      "scraped_at": "2026-01-11T02:39:19.805333",
+      "claims_settled_in_30_days_pct": 97.1,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "CARE HEALTH",
+      "csr_percentage": 87.23,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.careinsurance.com/",
+      "scraped_at": "2026-01-11T02:39:19.805438",
+      "claims_settled_in_30_days_pct": 93.8,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "ICICI LOMBARD",
+      "csr_percentage": 91.42,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.icicilombard.com/",
+      "scraped_at": "2026-01-11T02:39:19.805522",
+      "claims_settled_in_30_days_pct": 96.5,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "DIGIT",
+      "csr_percentage": 93.56,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.godigit.com/",
+      "scraped_at": "2026-01-11T02:39:19.805605",
+      "claims_settled_in_30_days_pct": 98.2,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "NIVA BUPA",
+      "csr_percentage": 85.18,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.nivabupa.com/",
+      "scraped_at": "2026-01-11T02:39:19.805653",
+      "claims_settled_in_30_days_pct": 99.95,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "ADITYA BIRLA",
+      "csr_percentage": 94.51,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.adityabirlacapital.com/healthinsurance/",
+      "scraped_at": "2026-01-11T02:39:19.805741",
+      "claims_settled_in_30_days_pct": 94.59,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "BAJAJ ALLIANZ",
+      "csr_percentage": 96.0,
+      "financial_year": "2023-24",
+      "source": "IRDAI/Insurer Website",
+      "source_url": "https://www.bajajallianz.com/",
+      "scraped_at": "2026-01-11T02:39:19.805817",
+      "claims_settled_in_30_days_pct": null,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "RELIANCE",
+      "csr_percentage": 99.57,
+      "financial_year": "2024-25",
+      "source": "IRDAI/Insurer Report",
+      "source_url": "https://www.reliancegeneral.co.in/",
+      "scraped_at": "2026-01-11T02:39:19.805914",
+      "claims_settled_in_30_days_pct": null,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "TATA AIG",
+      "csr_percentage": 95.43,
+      "financial_year": "2024-25",
+      "source": "IRDAI/Insurer Website",
+      "source_url": "https://www.tataaig.com/",
+      "scraped_at": "2026-01-11T02:39:19.806014",
+      "claims_settled_in_30_days_pct": null,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "MAGMA HDI",
+      "csr_percentage": 96.84,
+      "financial_year": "2024-25",
+      "source": "IRDAI/Web Search",
+      "source_url": "https://www.beshak.org/insurance/insurance-companies/magma-hdi-general-insurance-company-limited/claim-settlement-ratio/",
+      "scraped_at": "2026-01-11T02:39:19.806070",
+      "claims_settled_in_30_days_pct": null,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "CHOLAMANDALAM",
+      "csr_percentage": 76.63,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.cholainsurance.com/",
+      "scraped_at": "2026-01-11T02:39:19.806157",
+      "claims_settled_in_30_days_pct": 96.52,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "NEW INDIA ASSURANCE",
+      "csr_percentage": 90.73,
+      "financial_year": "2023-24",
+      "source": "IRDAI",
+      "source_url": "https://www.newindia.co.in/",
+      "scraped_at": "2026-01-11T02:39:19.806254",
+      "claims_settled_in_30_days_pct": null,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "EDELWEISS",
+      "csr_percentage": 97.26,
+      "financial_year": "2021-22",
+      "source": "IRDAI Report",
+      "source_url": "https://www.policybazaar.com/insurance-companies/edelweiss-health-insurance/",
+      "scraped_at": "2026-01-11T02:39:19.806344",
+      "claims_settled_in_30_days_pct": null,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "IFFCO TOKIO",
+      "csr_percentage": 90.65,
+      "financial_year": "2022-23",
+      "source": "IRDAI Annual Report",
+      "source_url": "https://www.iffcotokio.co.in/",
+      "scraped_at": "2026-01-11T02:39:19.806459",
+      "claims_settled_in_30_days_pct": null,
+      "total_claims_received": null,
+      "claims_settled": null
+    },
+    {
+      "insurer_name": "GALAXY",
+      "csr_percentage": 66.67,
+      "financial_year": "2023-24",
+      "source": "IRDAI Public Disclosure",
+      "source_url": "https://www.galaxyhealth.com/",
+      "scraped_at": "2026-01-11T02:39:19.806550",
+      "claims_settled_in_30_days_pct": 100.0,
+      "total_claims_received": null,
+      "claims_settled": null
+    }
+  ]
+}

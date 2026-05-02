@@ -1,0 +1,437 @@
+{
+  "provider_information": {
+    "provider_id": "ABHI",
+    "provider_name": "Aditya Birla Health Insurance Co. Limited",
+    "claim_settlement_ratio": null,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": null,
+    "network_hospitals_count": null,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "ADITYABIRLA-CAPITAL-ACTIV-FIT-PLUS",
+    "plan_name": "Activ Fit (Young Adult Product)",
+    "product_uin": "ADIHLIP22008V012223",
+    "policy_category": "Individual",
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": 18,
+      "max_adult": 45,
+      "min_child_days": 91,
+      "max_child": 25,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Self",
+      "Legally married spouse",
+      "Dependent Children"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": false,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [],
+    "policy_term_options": [
+      1,
+      2,
+      3
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 15,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "Specific Room Type",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": "Any",
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 24,
+      "pre_hospitalization_days": null,
+      "post_hospitalization_days": null
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Unlimited",
+      "trigger": "On Complete Exhaustion",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": 36,
+      "normal_delivery_limit": 40000,
+      "caesarean_limit": 60000,
+      "pre_natal_post_natal_covered": null
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": null,
+      "vaccination_covered": true
+    },
+    "mental_health_cover": {
+      "is_covered": true,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": true,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 10,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 36,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Cataract",
+      "Glaucoma",
+      "Refractive Error Correction",
+      "Sinusitis",
+      "Rhinitis",
+      "Tonsillitis & Adenitis",
+      "Tympanitis & Non Traumatic Perforation",
+      "Deviated Nasal Septum",
+      "Otitis Media",
+      "Adenoiditis",
+      "Mastoiditis",
+      "Cholesteatoma",
+      "All Cysts, Mass, Swelling, Lump, Granulomas, Polyps, Fibroids & Benign Tumour of the female genito urinary system",
+      "Polycystic Ovarian Disease",
+      "Uterine Prolapse",
+      "Fibroids (Fibromyoma)",
+      "Breast lumps (excluding Malignant)",
+      "Dysfunctional Uterine Bleeding (DUB)",
+      "Endometriosis",
+      "Menorrhagia",
+      "Pelvic Inflammatory Disease",
+      "Gout",
+      "Rheumatism, Rheumatoid Arthritis",
+      "Non infective arthritis",
+      "Osteoarthritis",
+      "Osteoporosis",
+      "Prolapse of the intervertebral disc",
+      "Spondilosis, Spondioarthritis, Spondylopathies",
+      "Ankylosing Spondilitis / Spondylopathies",
+      "Psoriatic Arthritis / Arthropathy",
+      "Internal Derangement of Knee / Ligament or Tendon or Meniscus Tear",
+      "Joint Replacement Surgery",
+      "Non Specific Arthritis",
+      "Stone in Gall Bladder, Bile duct & other parts of Biliary System",
+      "Cholecystitis",
+      "Pancreatitis",
+      "Fissure, Fistula in ano, hemorrhoids (piles), Pilonidal Sinus, Ano-rectal & Perianal Abscess",
+      "Rectal Prolapse",
+      "Gastric or Duodenal Erosions or Ulcers + Gastritis & Duodenitis & Colitis",
+      "Gastro Esophageal Reflux Disease (GERD)",
+      "Cirrhosis",
+      "Chronic Appendicitis",
+      "Appendicular lump, Appendicular abscess",
+      "Stones in Urinary system (Stone in the Kidney, Ureter, Urinary Bladder)",
+      "Benign Hypertrophy / Enlargement of Prostate (BHP / BEP)",
+      "Hernia, Hydrocele,",
+      "Varicocoele / Spermatocoele",
+      "Skin tumour (unless malignant)",
+      "All skin diseases",
+      "Any swelling, tumour, cyst, nodule, ulcer, polyp Mass, Swelling, Lump, Granulomas, Benign Tumour anywhere in the body (unless malignant)",
+      "Varicose veins, Varicose ulcers",
+      "Internal Congenital Anomaly or internal congenital diseases"
+    ],
+    "maternity_months": 36,
+    "ped_buyback_available": null,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": false,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": false,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Treatment for, Alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "description": "Treatment for, Alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "description": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a medical practitioner as part of hospitalization claim or day care procedure",
+        "description": "Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a medical practitioner as part of hospitalization claim or day care procedure",
+        "exception": null
+      },
+      {
+        "name": "Refractive Error",
+        "description": "Expenses related to the treatment for correction of eye sight due to refractive error less than 7.5 dioptres.",
+        "exception": null
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and Infertility",
+        "description": "Expenses related to sterility and infertility. This includes: Any type of contraception, sterilization, Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI, Gestational Surrogacy, Reversal of sterilization",
+        "exception": null
+      },
+      {
+        "name": "Maternity Expenses",
+        "description": "Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalization) except ectopic pregnancy; Expenses towards miscarriage (unless due to an accident) and lawful medical termination of pregnancy during the policy period.",
+        "exception": null
+      },
+      {
+        "name": "Circumstantial Exclusion",
+        "description": "Treatment directly or indirectly arising from or consequent upon war or any act of war, invasion, act of foreign enemy, war like operations (whether war be declared or not or caused during service in the armed forces of any country), civil war, public defence, rebellion, uprising, revolution, insurrection, military participation or involvement in naval, military or air force operation, Usurped acts, nuclear weapons / materials, chemical and biological weapons, ionizing radiation, contamination by radioactive material or radiation of any kind, nuclear fuel, nuclear waste, The Insured Person's direct participation in terrorist acts;",
+        "exception": null
+      },
+      {
+        "name": "Behavioural Exclusions",
+        "description": "Suicide or attempted suicide, wilfully self-inflicted injury; Illegal act of the Insured Persons, Any treatment for Injury resulting from the consumption of alcohol or any intoxicating substance, its intake or abuse thereof, the use of drugs (other than drugs taken under treatment prescribed and directed by a Medical Practitioner but not for the treatment of drug addiction);",
+        "exception": null
+      },
+      {
+        "name": "Medical Exclusions",
+        "description": "All routine examinations and preventive health check-ups, Circumcisions (unless necessitated by Illness or Injury and forming part of treatment); Conditions for which treatment could have been done on an outpatient basis without any Hospitalization, Preventive care, vaccination including inoculation and immunizations (except in case of post-bite treatment); any physical, psychiatric or psychological examinations or testing, Admission for nutritional and electrolyte supplements unless certified to be required by the attending Medical Practitioner as a direct consequence of an otherwise covered claim, External Congenital Anomalies or diseases or defects, Stem cell therapy except Hematopoietic stem cells for bone marrow transplant for haematological conditions) or Surgery, or growth hormone therapy or Hormone Replacement Therapy.",
+        "exception": null
+      },
+      {
+        "name": "Prosthesis and Devices",
+        "description": "Hearing aids, spectacles or contact lenses including optometric therapy, multifocal lens, Wigs, or toupees, and related expenses, Any expenses incurred on prosthesis, corrective devices external durable medical equipments, wheelchairs crutches, instruments used in treatment of sleep apnea syndrome or continuous ambulatory peritoneal dialysis (C.A.P.D.), devices used for ambulatory monitoring of blood pressure, blood sugar, glucometers, nebulizers and oxygen concentrator for bronchial asthma/ COPD conditions, cost of cochlear implant(s) unless necessitated by an Accident. Cost of artificial limbs, crutches or any other external appliance and/or device used for diagnosis or treatment. Sleep apnea and other sleep disorders.",
+        "exception": null
+      },
+      {
+        "name": "Non-Medical expenses",
+        "description": "As mentioned under Annexure (I) List II, III & IV will be excluded unless forms a part of In-patient hospitalization.",
+        "exception": null
+      },
+      {
+        "name": "Specific treatment Exclusion",
+        "description": "Treatment for Rotational Field Quantum Magnetic Resonance (RFQMR), External Counter Pulsation (ECP), Enhanced External Counter Pulsation (EECP), Hyperbaric Oxygen Therapy, KTP Laser Surgeries, cyber knife treatment, Femto laser surgeries, bioabsorbable stents, bioabsorbable valves, bioabsorbable implants, use of Infliximab, rituximab, avastin, lucentis, Use of Radio Frequency (RF) probe for ablation.",
+        "exception": null
+      },
+      {
+        "name": "Activities and Profession Exclusions",
+        "description": "Treatment taken from a person not falling within the scope of definition of registered Medical Practitioner with any state medical council/medical council of India, Treatment charges or fees charged by any Medical Practitioner acting outside the scope of license or registration granted to him by any medical council, Treatments rendered by a Medical Practitioner who is a member of the Insured Person's immediate family or stays with him in the same residence, except if pre-approved by Us.",
+        "exception": null
+      },
+      {
+        "name": "Geographical Exclusion",
+        "description": "Treatment taken outside India",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-Existing Diseases",
+        "waiting_period_months": 48,
+        "buyback_available": true
+      },
+      {
+        "name": "Specified disease / procedure waiting period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "30-day waiting period",
+        "waiting_period_months": 0,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Binge Refill",
+      "addon_type": "Addon",
+      "description": "Refill of the Sum Insured, unlimited times during the Policy Year",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Provides for a refill of the Sum Insured if it is exhausted due to previous claims"
+    },
+    {
+      "addon_name": "Travel Protect",
+      "addon_type": "Addon",
+      "description": "Pays fixed benefits for travel-related inconveniences when traveling by common carrier within India",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Covers total loss of checked-in baggage, delay of checked-in baggage, trip cancellation, trip interruption, missed flight connection, and trip delay"
+    },
+    {
+      "addon_name": "Premium Waiver",
+      "addon_type": "Addon",
+      "description": "Waiver of premium for 1 Policy year if the Insured Person is diagnosed with a Critical Illness or suffers Permanent Total Disablement due to an Accident",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Provides financial relief in case of severe health events"
+    },
+    {
+      "addon_name": "EMI Protection",
+      "addon_type": "Addon",
+      "description": "Pays equated monthly installment due under existing loan account where the insured is hospitalized for more than 6 consecutive days",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Helps with loan repayments during hospitalization"
+    },
+    {
+      "addon_name": "Non-Medical Expense waiver",
+      "addon_type": "Addon",
+      "description": "Covers cost of Non-Medical Items, listed under Annexure I of this Policy, which are necessarily incurred towards Hospitalization of the Insured Person",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Covers expenses on non-medical items during hospitalization"
+    },
+    {
+      "addon_name": "Reduction in Maternity Waiting Period",
+      "addon_type": "Addon",
+      "description": "Provides for a waiver of waiting period for Maternity Expenses from 36 months to 24 months",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Reduces the waiting period for maternity coverage"
+    },
+    {
+      "addon_name": "OPD Expenses",
+      "addon_type": "Addon",
+      "description": "Covers the Medical Expenses incurred by the Insured Person during the Policy Period towards outpatient consultation",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Covers outpatient consultations"
+    },
+    {
+      "addon_name": "Super NCB",
+      "addon_type": "Optional Cover",
+      "description": "Super No Claim Bonus (over and above) No Claim Bonus",
+      "premium_impact": "Not mentioned",
+      "key_benefit": "Provides an additional No Claim Bonus"
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": 24,
+      "process_steps": [
+        "Step 1: Show health card at network hospital",
+        "Step 2: Hospital sends pre-auth request",
+        "Step 3: Insurer approves within 24 hours",
+        "Step 4: Treatment done, final bill settled"
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 48,
+      "submission_within_days": 30,
+      "settlement_tat_days": 30
+    },
+    "documents_required": [
+      "Duly signed, stamped and completed Claim Form",
+      "Photo ID & Age Proof",
+      "Copy of claim intimation letter / reference of Claim Intimation Number in the absence of main claim documents)",
+      "Copy of the Network Provider's Registration Certificate / Copy of Form C in case of Hospitalization",
+      "Original Discharge Card / Day Care Summary / Transfer Summary",
+      "Original final Hospital Bill with all original deposit and final payment receipt",
+      "Original invoice with payment receipt and implant stickers for all implants used during surgeries i.e. lens sticker and invoice in cataract Surgery, stent invoice and sticker in Angioplasty Surgery.",
+      "All previous consultation papers indicating history and treatment details for current ailment",
+      "All original diagnostic reports (including imaging and laboratory) along with Medical Practitioner's prescription and invoice / bill with receipt from diagnostic center",
+      "All original medicine / pharmacy bills along with Medical Practitioner's prescription",
+      "MLC / FIR Copy - in Accidental cases only",
+      "Copy of Death Summary and copy of Death Certificate (in death claims only)",
+      "Pre and Post-Operative Imaging reports - in Accidental cases only",
+      "Copy of indoor case papers with nursing sheet detailing medical history of the patient, treatment details, and patient's progress (if available)."
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T20:33:29.264323",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "Activ Fit_Policy Wording",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/AdityaBirla Capital/Activ Fit Plus/Activ Fit_Policy Wording.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": []
+  }
+}

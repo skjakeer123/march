@@ -1,0 +1,809 @@
+{
+  "provider_information": {
+    "provider_id": "CARE",
+    "provider_name": "Care Health Insurance Limited",
+    "claim_settlement_ratio": null,
+    "incurred_claim_ratio": null,
+    "solvency_ratio": null,
+    "network_hospitals_count": null,
+    "grievance_ratio": null
+  },
+  "policy_identification": {
+    "policy_id": "CARE-ULTIMATE-CARE",
+    "plan_name": "Ultimate Care",
+    "product_uin": "CHIHLIP25044V012425",
+    "policy_category": null,
+    "plan_variant": null,
+    "effective_date": null,
+    "version": null
+  },
+  "eligibility_criteria": {
+    "entry_age": {
+      "min_adult": null,
+      "max_adult": null,
+      "min_child_days": 90,
+      "max_child": 25,
+      "max_renewal_age": null
+    },
+    "family_definition": [
+      "Self",
+      "Legally married spouse",
+      "Dependent children",
+      "Dependent parents"
+    ],
+    "max_family_members": null,
+    "pre_medical_screening": {
+      "required": null,
+      "age_threshold": null,
+      "tests_required": []
+    }
+  },
+  "core_financials": {
+    "sum_insured_options": [
+      500000,
+      null
+    ],
+    "policy_term_options": [
+      1,
+      null
+    ],
+    "premium_details": {
+      "indicative_premium": null,
+      "payment_modes": [
+        "Annual",
+        "Half-Yearly",
+        "Quarterly",
+        "Monthly"
+      ]
+    },
+    "tax_benefit_80d": true,
+    "free_look_period_days": 30,
+    "grace_period_days": 30
+  },
+  "hospitalization_limits": {
+    "room_rent": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null,
+      "room_category": null,
+      "proportionate_deduction": true
+    },
+    "icu_charges": {
+      "limit_type": "No Capping",
+      "limit_value": null,
+      "is_percentage": false,
+      "max_cap_inr": null
+    }
+  },
+  "coverage_benefits": {
+    "in_patient_hospitalization": {
+      "is_covered": true,
+      "min_hours": 2,
+      "pre_hospitalization_days": 60,
+      "post_hospitalization_days": 90
+    },
+    "daycare_procedures": {
+      "is_covered": true,
+      "procedures_count": null,
+      "procedures_list_reference": null
+    },
+    "domiciliary_hospitalization": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "ambulance_cover": {
+      "is_covered": true,
+      "limit_per_hospitalization": null,
+      "air_ambulance_covered": true,
+      "air_ambulance_limit": null
+    },
+    "organ_donor_expenses": {
+      "is_covered": true,
+      "limit_percentage_of_si": null
+    },
+    "restoration_benefit": {
+      "is_available": true,
+      "restoration_percentage": 100,
+      "restoration_type": "Unlimited",
+      "trigger": "On Complete Exhaustion",
+      "times_per_year": null
+    },
+    "ayush_treatment": {
+      "is_covered": true,
+      "limit_percentage_of_si": null,
+      "treatments": [
+        "Ayurveda",
+        "Yoga",
+        "Unani",
+        "Siddha",
+        "Homeopathy"
+      ]
+    },
+    "maternity_cover": {
+      "is_available": true,
+      "waiting_period_months": null,
+      "normal_delivery_limit": null,
+      "caesarean_limit": null,
+      "pre_natal_post_natal_covered": true
+    },
+    "newborn_cover": {
+      "is_covered": true,
+      "from_day": 1,
+      "vaccination_covered": true
+    },
+    "mental_health_cover": {
+      "is_covered": true,
+      "as_per_mhca_2017": null
+    },
+    "opd_cover": {
+      "is_available": true,
+      "is_addon": true,
+      "annual_limit": null
+    },
+    "annual_health_checkup": {
+      "is_available": true,
+      "limit_percentage_of_si": null,
+      "max_limit_inr": null,
+      "condition": null
+    }
+  },
+  "no_claim_bonus": {
+    "is_available": true,
+    "bonus_type": "Cumulative Bonus on SI",
+    "bonus_percentage_per_year": 50,
+    "max_bonus_percentage": 100,
+    "reduction_on_claim_percentage": null,
+    "protection_addon_available": null
+  },
+  "waiting_periods": {
+    "initial_waiting_days": 30,
+    "pre_existing_disease_months": 36,
+    "specific_ailments_months": 24,
+    "specific_ailments_list": [
+      "Arthritis (if non-infective)",
+      "Osteoarthritis and Osteoporosis",
+      "Gout",
+      "Rheumatism",
+      "Spinal Disorders",
+      "Joint Replacement Surgery",
+      "Arthroscopic Knee Surgeries/ACL Reconstruction/Meniscal and Ligament Repair",
+      "Benign ear, nose and throat (ENT) disorders and surgeries (including but not limited to Adenoidectomy, Mastoidectomy, Tonsillectomy and Tympanoplasty), Nasal Septum Deviation, Sinusitis and related disorders",
+      "Benign Prostatic Hypertrophy",
+      "Cataract",
+      "Dilatation and Curettage",
+      "Fissure / Fistula in anus, Hemorrhoids / Piles, Pilonidal Sinus, Gastric and Duodenal Ulcers",
+      "Surgery of Genito-urinary system unless necessitated by malignancy",
+      "All types of Hernia & Hydrocele",
+      "Hysterectomy for menorrhagia or Fibromyoma or prolapse of uterus unless necessitated by malignancy",
+      "Internal tumours, skin tumours, cysts, nodules, polyps including breast lumps (each of any kind) unless malignant",
+      "Kidney Stone / Ureteric Stone / Lithotripsy / Gall Bladder Stone",
+      "Myomectomy for fibroids",
+      "Varicose veins and varicose ulcers",
+      "Parkinson's or Alzheimer's disease or Dementia"
+    ],
+    "maternity_months": null,
+    "ped_buyback_available": true,
+    "ped_buyback_reduces_to_months": null
+  },
+  "cost_sharing": {
+    "copay": {
+      "is_applicable": true,
+      "base_percentage": null,
+      "age_based": [],
+      "voluntary_copay_discount": []
+    },
+    "deductible": {
+      "is_applicable": true,
+      "amount_options": []
+    }
+  },
+  "disease_sublimits": [],
+  "exclusions": {
+    "permanent_exclusions": [
+      {
+        "name": "Investigation & Evaluation",
+        "description": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+        "exception": null
+      },
+      {
+        "name": "Rest Cure, rehabilitation and respite care",
+        "description": "Expenses related to any admission primarily for enforced bed rest and not for receiving treatment. This also includes: Custodial care either at home or in a nursing facility for personal care such as help with activities of daily living such as bathing, dressing, moving around either by skilled nurses or assistant or non-skilled persons. Any services for people who are terminally ill to address physical, social, emotional and spiritual needs.",
+        "exception": null
+      },
+      {
+        "name": "Obesity/Weight Control",
+        "description": "Expenses related to the surgical treatment of obesity that does not fulfill all the below conditions: Surgery to be conducted is upon the advice of the Doctor The surgery/Procedure conducted should be supported by clinical protocols The member has to be 18 years of age or older and Body Mass Index (BMI); greater than or equal to 40 or greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive methods of weight loss: Obesity-related cardiomyopathy",
+        "exception": null
+      },
+      {
+        "name": "Change-of-Gender treatments",
+        "description": "Expenses related to any treatment, including surgical management, to change characteristics of the body to those of the opposite sex.",
+        "exception": null
+      },
+      {
+        "name": "Cosmetic or plastic Surgery",
+        "description": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured.",
+        "exception": "For this to be considered a medical necessity, it must be certified by the attending Medical Practitioner."
+      },
+      {
+        "name": "Hazardous or Adventure sports",
+        "description": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+        "exception": null
+      },
+      {
+        "name": "Breach of law",
+        "description": "Expenses for treatment directly arising from or consequent upon any Insured Person committing or attempting to commit a breach of law with criminal intent.",
+        "exception": null
+      },
+      {
+        "name": "Excluded Providers",
+        "description": "Expenses incurred towards treatment in any hospital or by any Medical Practitioner or any other provider specifically excluded by the Insurer and disclosed in its website / notified to the policyholders are not admissible.",
+        "exception": "However, in case of life threatening situations or following an accident, expenses up to the stage of stabilization are payable but not the complete claim."
+      },
+      {
+        "name": "Treatment for Alcoholism, drug or substance abuse",
+        "description": "Treatment for Alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+        "exception": null
+      },
+      {
+        "name": "Treatments received in heath hydros, nature cure clinics, spas",
+        "description": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+        "exception": null
+      },
+      {
+        "name": "Dietary supplements and substances that can be purchased without prescription",
+        "description": "Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a medical practitioner as part of hospitalization claim or day care procedure",
+        "exception": null
+      },
+      {
+        "name": "Refractive Error",
+        "description": "Expenses related to the treatment for correction of eye sight due to refractive error less than 7.5 dioptres.",
+        "exception": null
+      },
+      {
+        "name": "Unproven Treatments",
+        "description": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "exception": null
+      },
+      {
+        "name": "Sterility and Infertility",
+        "description": "Expenses related to sterility and infertility. This includes: Any type of contraception, sterilization Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI Gestational Surrogacy Reversal of sterilization",
+        "exception": null
+      },
+      {
+        "name": "Maternity",
+        "description": "Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalization) except ectopic pregnancy; Expenses towards miscarriage (unless due to an accident) and lawful medical termination of pregnancy during the policy period.",
+        "exception": null
+      },
+      {
+        "name": "Any item or condition or treatment specified in List of Non-Medical Items",
+        "description": "Any item or condition or treatment specified in List of Non-Medical Items (Annexure - I to Policy Terms & Conditions).",
+        "exception": null
+      },
+      {
+        "name": "Taking part or is supposed to participate in a naval, military, air force operation or aviation",
+        "description": "Taking part or is supposed to participate in a naval, military, air force operation or aviation in a professional or semi-professional nature.",
+        "exception": null
+      },
+      {
+        "name": "Treatment taken from anyone who is not a Medical Practitioner",
+        "description": "Treatment taken from anyone who is not a Medical Practitioner or from a Medical Practitioner who is practicing outside the discipline for which he is licensed or any kind of self-medication.",
+        "exception": null
+      },
+      {
+        "name": "Charges incurred in connection with routine eye examinations and ear examinations",
+        "description": "Charges incurred in connection with routine eye examinations and ear examinations, dentures, artificial teeth and all other similar external appliances and / or devices whether for diagnosis or treatment",
+        "exception": null
+      },
+      {
+        "name": "Any expenses incurred on external prosthesis, corrective devices, external durable medical equipment of any kind",
+        "description": "Any expenses incurred on external prosthesis, corrective devices, external durable medical equipment of any kind, like wheelchairs, walkers, glucometer, crutches, ambulatory devices, instruments used in treatment of sleep apnea syndrome and oxygen concentrator for asthmatic condition, cost of cochlear implants and related surgery.",
+        "exception": null
+      },
+      {
+        "name": "Alopecia wigs and/or toupee and all hair or hair fall treatment and products.",
+        "description": "Alopecia wigs and/or toupee and all hair or hair fall treatment and products.",
+        "exception": null
+      },
+      {
+        "name": "Screening, counseling or treatment of any external Congenital Anomaly",
+        "description": "Screening, counseling or treatment of any external Congenital Anomaly, Illness or defects or anomalies or treatment relating to external birth defects.",
+        "exception": null
+      },
+      {
+        "name": "Treatment of mental retardation, arrested or incomplete development of mind of a person",
+        "description": "Treatment of mental retardation, arrested or incomplete development of mind of a person, subnormal intelligence or mental intellectual disability.",
+        "exception": null
+      },
+      {
+        "name": "Circumcision unless necessary for treatment of an Illness",
+        "description": "Circumcision unless necessary for treatment of an Illness or as may be necessitated due to an Accident.",
+        "exception": null
+      },
+      {
+        "name": "All preventive care",
+        "description": "All preventive care (except eligible and entitled for Benefit: 'Annual Health Check-up'), Vaccination including Inoculation and Immunizations (except eligible and entitled for Benefit: 'New Born Vaccination' and in case of post-bite treatment) and tonics.",
+        "exception": null
+      },
+      {
+        "name": "Expenses incurred for Artificial life maintenance",
+        "description": "Expenses incurred for Artificial life maintenance, including life support machine use, post confirmation of vegetative state or brain dead by treating medical practitioner where such treatment will not result in recovery or restoration of the previous state of health under any circumstances.",
+        "exception": null
+      },
+      {
+        "name": "Non-Allopathic Treatment",
+        "description": "Non-Allopathic Treatment, Hydrotherapy, Acupuncture, Reflexology, Chiropractic treatment or treatment related to any unrecognized systems of medicine.",
+        "exception": null
+      },
+      {
+        "name": "War",
+        "description": "War (whether declared or not) and war like occurrence or invasion, acts of foreign enemies, hostilities, civil war, rebellion, revolutions, insurrections, mutiny, military or usurped power, seizure, capture, arrest, restraints and detainment of all kinds.",
+        "exception": null
+      },
+      {
+        "name": "Act of self-destruction or self-inflicted Injury",
+        "description": "Act of self-destruction or self-inflicted Injury, attempted suicide or suicide while sane or insane.",
+        "exception": null
+      },
+      {
+        "name": "Any charges incurred to procure documents related to treatment or Illness",
+        "description": "Any charges incurred to procure documents related to treatment or Illness pertaining to any period of Hospitalization or Illness.",
+        "exception": null
+      },
+      {
+        "name": "Personal comfort and convenience items or services",
+        "description": "Personal comfort and convenience items or services including but not limited to T.V. (wherever specifically charged separately), charges for access to cosmetics, hygiene articles, body care products and bath additives, as well as similar incidental services and supplies.",
+        "exception": null
+      },
+      {
+        "name": "Expenses related to any kind of RMO charges, Service charge, Surcharge",
+        "description": "Expenses related to any kind of RMO charges, Service charge, Surcharge, night charges levied by the hospital under whatever head or transportation charges by visiting consultant.",
+        "exception": null
+      },
+      {
+        "name": "Nuclear, chemical or biological attack or weapons",
+        "description": "Nuclear, chemical or biological attack or weapons, contributed to, caused by, resulting from or from any other cause or event contributing concurrently or in any other sequence to the loss, claim or expense.",
+        "exception": null
+      },
+      {
+        "name": "Impairment of an Insured Person's intellectual faculties by abuse of stimulants or depressants",
+        "description": "Impairment of an Insured Person's intellectual faculties by abuse of stimulants or depressants unless prescribed by a medical practitioner.",
+        "exception": null
+      },
+      {
+        "name": "Any treatment taken in a clinic, rest home, convalescent home",
+        "description": "Any treatment taken in a clinic, rest home, convalescent home for the addicted, detoxification center, sanatorium, home for the aged, remodeling clinic or similar institutions.",
+        "exception": null
+      },
+      {
+        "name": "Remicade, Avastin or similar injectable treatment",
+        "description": "Remicade, Avastin or similar injectable treatment which is undergone other than as a part of In-Patient Care Hospitalization or Day Care Hospitalization is excluded.",
+        "exception": null
+      },
+      {
+        "name": "Expenses related to any kind of Advance Technology Methods",
+        "description": "Expenses related to any kind of Advance Technology Methods other than mentioned in the Clause 3.1.1(iii).",
+        "exception": null
+      },
+      {
+        "name": "Hormone replacement therapy.",
+        "description": "Hormone replacement therapy.",
+        "exception": null
+      },
+      {
+        "name": "Any Illness or Injury attributable to consumption, use, misuse or abuse of tobacco, intoxicating drugs, alcohol, hallucinogens, smoking.",
+        "description": "Any Illness or Injury attributable to consumption, use, misuse or abuse of tobacco, intoxicating drugs, alcohol, hallucinogens, smoking.",
+        "exception": null
+      },
+      {
+        "name": "Any treatment or part of treatment or any expenses incurred under this Policy that is not reasonable and customary and/or not medically necessary.",
+        "description": "Any treatment or part of treatment or any expenses incurred under this Policy that is not reasonable and customary and/or not medically necessary.",
+        "exception": null
+      },
+      {
+        "name": "The Insured Person is : Traveling against the advice of a Medical Practitioner",
+        "description": "The Insured Person is : Traveling against the advice of a Medical Practitioner; or Receiving, or is supposed to receive, medical treatment; or Having received terminal prognosis for a medical condition; or Travelling for the purpose of obtaining medical treatment; or",
+        "exception": null
+      },
+      {
+        "name": "Any condition directly or indirectly caused by or associated with any sexually transmitted disease",
+        "description": "Any condition directly or indirectly caused by or associated with any sexually transmitted disease except arising out of HIV.",
+        "exception": null
+      },
+      {
+        "name": "Any dental treatment or surgery unless necessitated due to an Injury or any Acute Pain",
+        "description": "Any dental treatment or surgery unless necessitated due to an Injury or any Acute Pain",
+        "exception": null
+      },
+      {
+        "name": "All expenses related to donor screening, treatment",
+        "description": "All expenses related to donor screening, treatment, including surgery to remove organs from the donor, in case of transplant surgery.",
+        "exception": null
+      },
+      {
+        "name": "Stem cell implantation, harvesting, storage or any kind of treatment using stem cells.",
+        "description": "Stem cell implantation, harvesting, storage or any kind of treatment using stem cells.",
+        "exception": null
+      },
+      {
+        "name": "The Insured Person engaged in any air travel unless he is flying as a passenger on an airline.",
+        "description": "The Insured Person engaged in any air travel unless he is flying as a passenger on an airline.",
+        "exception": null
+      },
+      {
+        "name": "Travel by any Insured Person against whom general or special travel restrictions have been imposed.",
+        "description": "Travel by any Insured Person against whom general or special travel restrictions have been imposed.",
+        "exception": null
+      },
+      {
+        "name": "Any consequential losses.",
+        "description": "Any consequential losses.",
+        "exception": null
+      },
+      {
+        "name": "Any specific time-bound or lifetime exclusions specified in the Policy Schedule.",
+        "description": "Any specific time-bound or lifetime exclusions specified in the Policy Schedule.",
+        "exception": null
+      }
+    ],
+    "waiting_period_exclusions": [
+      {
+        "name": "Pre-Existing Diseases",
+        "waiting_period_months": 36,
+        "buyback_available": false
+      },
+      {
+        "name": "Named Ailment Waiting Period",
+        "waiting_period_months": 24,
+        "buyback_available": false
+      },
+      {
+        "name": "30-day waiting period",
+        "waiting_period_months": 1,
+        "buyback_available": false
+      }
+    ]
+  },
+  "addons_and_riders": [
+    {
+      "addon_name": "Pre-Post Hospitalization Expenses Modification",
+      "addon_type": "Optional Benefit",
+      "description": "Modifies the number of days for pre and post hospitalization medical expenses",
+      "premium_impact": "Not specified",
+      "key_benefit": "Modifies the number of days as specified in the Policy Schedule"
+    },
+    {
+      "addon_name": "Infinity Bonus",
+      "addon_type": "Optional Benefit",
+      "description": "Extension to Cumulative Bonus",
+      "premium_impact": "Not specified",
+      "key_benefit": "Receive a flat 100% of the base Sum Insured on a cumulative basis irrespective of claim for unlimited period"
+    },
+    {
+      "addon_name": "Unlimited Automatic Recharge Booster",
+      "addon_type": "Optional Benefit",
+      "description": "Unlimited Automatic Recharge Benefit shall become payable for 1st claim in a lifetime of Policy",
+      "premium_impact": "Not specified",
+      "key_benefit": "Unlimited Automatic Recharge Benefit shall become payable for 1st claim in a lifetime of Policy"
+    },
+    {
+      "addon_name": "Premium Payback",
+      "addon_type": "Optional Benefit",
+      "description": "Refund of 1st Policy Year premium if no hospitalization claim is made for 5 consecutive years",
+      "premium_impact": "Not specified",
+      "key_benefit": "Refund the 1st Policy Year premium of base plan to the Policyholder subject to subsequent renewal of Policy"
+    },
+    {
+      "addon_name": "Unlimited Care",
+      "addon_type": "Optional Benefit",
+      "description": "Covers Hospitalization Expenses without any restriction/ limits on the annual Sum Insured for any one claim in the policy lifetime",
+      "premium_impact": "Not specified",
+      "key_benefit": "Covers Hospitalization Expenses without any restriction/ limits on the annual Sum Insured for any one claim in the policy lifetime"
+    },
+    {
+      "addon_name": "Unlimited E-Consultations",
+      "addon_type": "Optional Benefit",
+      "description": "Offers unlimited e-consultations with qualified General and/or Specialist Physicians",
+      "premium_impact": "Not specified",
+      "key_benefit": "Offers unlimited e-consultations with qualified General and/or Specialist Physicians"
+    },
+    {
+      "addon_name": "Cover Pause",
+      "addon_type": "Optional Benefit",
+      "description": "Pauses Policy coverage if Insured Person(s) travels outside India",
+      "premium_impact": "Not specified",
+      "key_benefit": "Policy coverage can be paused for maximum period of 30 continuous days"
+    },
+    {
+      "addon_name": "Grace Period cover",
+      "addon_type": "Optional Benefit",
+      "description": "Provides coverage under 'Hospitalization Expenses' Benefit incurred during the grace period for Policies due for renewal.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Provides coverage under 'Hospitalization Expenses' Benefit incurred during the grace period for Policies due for renewal."
+    },
+    {
+      "addon_name": "Tenure Multiplier",
+      "addon_type": "Optional Benefit",
+      "description": "Allows Insured Person to combine the annual Sum Insured of Policy across the entire Policy tenure in case of a multi-year Policy.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Allows Insured Person to combine the annual Sum Insured of Policy across the entire Policy tenure in case of a multi-year Policy."
+    },
+    {
+      "addon_name": "Instant Cover",
+      "addon_type": "Optional Benefit",
+      "description": "Waives off the applicable PED waiting period on Diabetes/ Hypertension/ Hyperlipidemia/ Asthma /Obesity / Hypothyroidism/Coronary Artery Disease (PTCA prior 1 year)",
+      "premium_impact": "Not specified",
+      "key_benefit": "Waives off the applicable PED waiting period on Diabetes/ Hypertension/ Hyperlipidemia/ Asthma /Obesity / Hypothyroidism/Coronary Artery Disease (PTCA prior 1 year)"
+    },
+    {
+      "addon_name": "Claim Shield",
+      "addon_type": "Optional Benefit",
+      "description": "If a claim has been accepted under this benefit, then the items which are not payable as per List- I, II, II and IV under Annexure I related to the particular claim, will become payable.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If a claim has been accepted under this benefit, then the items which are not payable as per List- I, II, II and IV under Annexure I related to the particular claim, will become payable."
+    },
+    {
+      "addon_name": "Inflation shield",
+      "addon_type": "Optional Benefit",
+      "description": "The Inflation Shield is designed to provide additional increase in Sum Insured on the basis of inflation rate in previous calendar year.",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Inflation Shield is designed to provide additional increase in Sum Insured on the basis of inflation rate in previous calendar year."
+    },
+    {
+      "addon_name": "Be-Fit Plus Benefit",
+      "addon_type": "Optional Benefit",
+      "description": "The Insured Person, who is above 12 years of age, may avail unlimited visits to the Fitness Centers in a Policy year at the Company's network.",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Insured Person, who is above 12 years of age, may avail unlimited visits to the Fitness Centers in a Policy year at the Company's network."
+    },
+    {
+      "addon_name": "Concierge/ Geriatric Care",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted then the Company shall provide the following services through the Company's network to the Insured Person during the Policy Period",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted then the Company shall provide the following services through the Company's network to the Insured Person during the Policy Period"
+    },
+    {
+      "addon_name": "Maternity Cover",
+      "addon_type": "Optional Benefit",
+      "description": "The Company shall indemnify the Medical Expenses associated with Hospitalization of an Insured Person for the delivery of a child including pre-natal Medical Expenses & Post natal Medical Expenses",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company shall indemnify the Medical Expenses associated with Hospitalization of an Insured Person for the delivery of a child including pre-natal Medical Expenses & Post natal Medical Expenses"
+    },
+    {
+      "addon_name": "New Born Baby Cover",
+      "addon_type": "Optional Benefit",
+      "description": "The Company shall indemnify the Hospitalization Expenses within 'Maternity Cover' Sum Insured up to 90 days",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company shall indemnify the Hospitalization Expenses within 'Maternity Cover' Sum Insured up to 90 days"
+    },
+    {
+      "addon_name": "New Born External Congenital Disease/Defects",
+      "addon_type": "Optional Benefit",
+      "description": "The Company shall indemnify the Hospitalization Expenses up to amount, as specified in the Policy Schedule incurred towards treatment of medically diagnosed external congenital defects/disease of new born baby whose claim under Benefit 'Maternity Cover' is admissible by the Company.",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company shall indemnify the Hospitalization Expenses up to amount, as specified in the Policy Schedule incurred towards treatment of medically diagnosed external congenital defects/disease of new born baby whose claim under Benefit 'Maternity Cover' is admissible by the Company."
+    },
+    {
+      "addon_name": "New Born Vaccination",
+      "addon_type": "Optional Benefit",
+      "description": "The Company shall indemnify the Medical Expenses incurred on Vaccinations of the new born baby till one year of age during the Policy Period up to the amount, as specified in the Policy Schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company shall indemnify the Medical Expenses incurred on Vaccinations of the new born baby till one year of age during the Policy Period up to the amount, as specified in the Policy Schedule."
+    },
+    {
+      "addon_name": "Assisted Reproductive Treatment",
+      "addon_type": "Optional Benefit",
+      "description": "The Company will indemnify the Insured Person, up to the amount, as specified in Policy Schedule, for the medically necessary expenses incurred towards Assisted Reproductive Treatment, where indicated for sub-fertility",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company will indemnify the Insured Person, up to the amount, as specified in Policy Schedule, for the medically necessary expenses incurred towards Assisted Reproductive Treatment, where indicated for sub-fertility"
+    },
+    {
+      "addon_name": "OPD Reward",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted and no claim related to 'Hospitalization Expenses' has been made other than due to accident or injury for 3 subsequent Policy Years then the Company shall provide OPD voucher of specified amount, as mentioned in the Policy Schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted and no claim related to 'Hospitalization Expenses' has been made other than due to accident or injury for 3 subsequent Policy Years then the Company shall provide OPD voucher of specified amount, as mentioned in the Policy Schedule."
+    },
+    {
+      "addon_name": "Policyholder – Child Protection",
+      "addon_type": "Optional Benefit",
+      "description": "In case of death of Policyholder, the Company shall provide 25% discount on renewal premium till Insured dependent child's age of 30 years.",
+      "premium_impact": "Not specified",
+      "key_benefit": "In case of death of Policyholder, the Company shall provide 25% discount on renewal premium till Insured dependent child's age of 30 years."
+    },
+    {
+      "addon_name": "Spouse Care",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit opted, then the Insured Person has option to add his/her spouse in this Policy.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit opted, then the Insured Person has option to add his/her spouse in this Policy."
+    },
+    {
+      "addon_name": "Smart Select",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted, then Policyholder is entitled for a reduction in the total premium",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted, then Policyholder is entitled for a reduction in the total premium"
+    },
+    {
+      "addon_name": "Room Rent Modification",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted, the Company agrees to modify the Room Category/ Room Rent to Single Private AC room / Twin sharing room/General Ward/ General ward maximum up to Rs. 3000 per day as specified in Policy schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted, the Company agrees to modify the Room Category/ Room Rent to Single Private AC room / Twin sharing room/General Ward/ General ward maximum up to Rs. 3000 per day as specified in Policy schedule."
+    },
+    {
+      "addon_name": "PED Wait Period Modification",
+      "addon_type": "Optional Benefit",
+      "description": "By choosing this Optional Benefit, the applicable waiting period of 36 months for Claims related to Pre-existing diseases shall be modified to specific time period as mentioned in the Policy Schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "By choosing this Optional Benefit, the applicable waiting period of 36 months for Claims related to Pre-existing diseases shall be modified to specific time period as mentioned in the Policy Schedule."
+    },
+    {
+      "addon_name": "Named Ailment Wait Period Modification",
+      "addon_type": "Optional Benefit",
+      "description": "Notwithstanding anything to the contrary in the Policy, by choosing this Optional Benefit, the applicable waiting period of 24 months for Claims related to Names ailments shall be modified to specific time period as mentioned in the Policy Schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Notwithstanding anything to the contrary in the Policy, by choosing this Optional Benefit, the applicable waiting period of 24 months for Claims related to Names ailments shall be modified to specific time period as mentioned in the Policy Schedule."
+    },
+    {
+      "addon_name": "Initial Wait Period Modification",
+      "addon_type": "Optional Benefit",
+      "description": "Notwithstanding anything to the contrary in the Policy, by choosing this Optional Benefit, the applicable initial waiting period of 30 days shall be modified to specific time period as mentioned in the Policy Schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Notwithstanding anything to the contrary in the Policy, by choosing this Optional Benefit, the applicable initial waiting period of 30 days shall be modified to specific time period as mentioned in the Policy Schedule."
+    },
+    {
+      "addon_name": "Deductible",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted, then Policyholder is entitled for a discount on the Premium payable.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted, then Policyholder is entitled for a discount on the Premium payable."
+    },
+    {
+      "addon_name": "Co-payment",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted, then the Insured Person will have an option to bear a Co-payment, as specified in the Policy Schedule, and the Company's liability shall be restricted to the balance amount payable.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted, then the Insured Person will have an option to bear a Co-payment, as specified in the Policy Schedule, and the Company's liability shall be restricted to the balance amount payable."
+    },
+    {
+      "addon_name": "Plus Benefit",
+      "addon_type": "Optional Benefit",
+      "description": "An additional amount as specified in the Policy Schedule will be available to the Insured Person for all claims (admissible under Base Benefits) during the Policy Year",
+      "premium_impact": "Not specified",
+      "key_benefit": "An additional amount as specified in the Policy Schedule will be available to the Insured Person for all claims (admissible under Base Benefits) during the Policy Year"
+    },
+    {
+      "addon_name": "Wellness Benefit",
+      "addon_type": "Optional Benefit",
+      "description": "Insured Person who is covered as Adult aged 18 years and above in the Policy can avail following, provided this benefit is opted for",
+      "premium_impact": "Not specified",
+      "key_benefit": "Insured Person who is covered as Adult aged 18 years and above in the Policy can avail following, provided this benefit is opted for"
+    },
+    {
+      "addon_name": "Travel Plus",
+      "addon_type": "Optional Benefit",
+      "description": "The Benefits under 'Travel Plus' are valid outside India, which will be available for number of continuous days (as specified in Policy Schedule) from the date of travel in a Policy Year as per the geography opted.",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Benefits under 'Travel Plus' are valid outside India, which will be available for number of continuous days (as specified in Policy Schedule) from the date of travel in a Policy Year as per the geography opted."
+    },
+    {
+      "addon_name": "Surrogacy Care",
+      "addon_type": "Optional Benefit",
+      "description": "If an Insured Person requires to be admitted in a Hospital in India only for complication arising during Surrogacy pregnancy & Post-partum delivery in respect of the Surrogate Mother then the Company shall indemnify the Insured Person for Medical Expenses incurred towards Hospitalization through Cashless or Reimbursement Facility",
+      "premium_impact": "Not specified",
+      "key_benefit": "If an Insured Person requires to be admitted in a Hospital in India only for complication arising during Surrogacy pregnancy & Post-partum delivery in respect of the Surrogate Mother then the Company shall indemnify the Insured Person for Medical Expenses incurred towards Hospitalization through Cashless or Reimbursement Facility"
+    },
+    {
+      "addon_name": "Oocyte Care",
+      "addon_type": "Optional Benefit",
+      "description": "If an Insured Person requires to be admitted in a Hospital in India only for complications arising due to Oocyte retrieval in respect of the Oocyte Donor then the Company shall indemnify the Insured Person for Medical Expenses incurred towards Hospitalization through Cashless or Reimbursement Facility",
+      "premium_impact": "Not specified",
+      "key_benefit": "If an Insured Person requires to be admitted in a Hospital in India only for complications arising due to Oocyte retrieval in respect of the Oocyte Donor then the Company shall indemnify the Insured Person for Medical Expenses incurred towards Hospitalization through Cashless or Reimbursement Facility"
+    },
+    {
+      "addon_name": "Cancer Care",
+      "addon_type": "Optional Benefit",
+      "description": "Notwithstanding anything to the contrary in the Policy, by choosing this Optional Benefit, the Company shall indemnify the Medical Expenses incurred in respect of Insured Person who has been previously diagnosed and treated for Cancer and now in good health as certified by Medical Practitioner, maximum up to the amount, as specified in the Policy Schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "Notwithstanding anything to the contrary in the Policy, by choosing this Optional Benefit, the Company shall indemnify the Medical Expenses incurred in respect of Insured Person who has been previously diagnosed and treated for Cancer and now in good health as certified by Medical Practitioner, maximum up to the amount, as specified in the Policy Schedule."
+    },
+    {
+      "addon_name": "Out-patient Consultations",
+      "addon_type": "Optional Benefit",
+      "description": "The Company will indemnify the Insured, for availing Physical Consultations with General Physicians and/or with below specified specialist doctors on out-patient basis up to the amount/limit as specified in the Policy Schedule, during Policy Year.",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company will indemnify the Insured, for availing Physical Consultations with General Physicians and/or with below specified specialist doctors on out-patient basis up to the amount/limit as specified in the Policy Schedule, during Policy Year."
+    },
+    {
+      "addon_name": "OPD Diagnostics",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted, then the Company will indemnify the Insured, up to the amount as specified in the Policy Schedule, for medical expenses incurred by the Insured for outpatient diagnostic tests as prescribed by Medical Practitioner in relation to any Illness contracted or Injury suffered by the Insured during the Policy Year.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted, then the Company will indemnify the Insured, up to the amount as specified in the Policy Schedule, for medical expenses incurred by the Insured for outpatient diagnostic tests as prescribed by Medical Practitioner in relation to any Illness contracted or Injury suffered by the Insured during the Policy Year."
+    },
+    {
+      "addon_name": "OPD Pharmacy",
+      "addon_type": "Optional Benefit",
+      "description": "The Company will indemnify the Insured, for availing Out-Patient Pharmacy expenses, as prescribed by Medical Practitioner, up to the amount as specified in the Policy Schedule.",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company will indemnify the Insured, for availing Out-Patient Pharmacy expenses, as prescribed by Medical Practitioner, up to the amount as specified in the Policy Schedule."
+    },
+    {
+      "addon_name": "OPD Care",
+      "addon_type": "Optional Benefit",
+      "description": "The Company will indemnify the Insured Person, only through Reimbursement Facility, for availing Out-Patient consultations, Diagnostic Examinations and Pharmacy expenses, up to the amount as specified in the Policy Schedule, during the Policy Year",
+      "premium_impact": "Not specified",
+      "key_benefit": "The Company will indemnify the Insured Person, only through Reimbursement Facility, for availing Out-Patient consultations, Diagnostic Examinations and Pharmacy expenses, up to the amount as specified in the Policy Schedule, during the Policy Year"
+    },
+    {
+      "addon_name": "Women Support Program",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted then the Company shall provide the online comprehensive services designed to support and enhance the health of female Insured Person through the Company's network during the Policy Period.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted then the Company shall provide the online comprehensive services designed to support and enhance the health of female Insured Person through the Company's network during the Policy Period."
+    },
+    {
+      "addon_name": "Premium Freeze",
+      "addon_type": "Optional Benefit",
+      "description": "If this Optional Benefit is opted, then the Insured Person age will be locked at entry when a policy is purchased 1st time with the Company until a claim is paid.",
+      "premium_impact": "Not specified",
+      "key_benefit": "If this Optional Benefit is opted, then the Insured Person age will be locked at entry when a policy is purchased 1st time with the Company until a claim is paid."
+    }
+  ],
+  "claim_process": {
+    "cashless_claim": {
+      "tat_hours": null,
+      "process_steps": [
+        "Step 1: Submission of Pre-authorization Form",
+        "Step 2: Identification Documents",
+        "Step 3: Company's Approval",
+        "Step 4: Company's Authorization",
+        "Step 5: Event of Discharge from Hospital"
+      ]
+    },
+    "reimbursement_claim": {
+      "intimation_within_hours": 48,
+      "submission_within_days": 30,
+      "settlement_tat_days": 15
+    },
+    "documents_required": [
+      "Duly filled and signed Claim form by the Insured Person",
+      "Copy of Photo ID and address proof of Insured Person",
+      "Medical Practitioner's first consultation paper and referral letter advising Hospitalization",
+      "Medical Practitioner's prescription advising drugs or diagnostic tests or consultations",
+      "Original numbered bills/ receipts and discharge summary from the Hospital/Medical Practitioner",
+      "Original numbered bills from licensed pharmacy/chemists",
+      "Original pathological/diagnostic test reports/radiology reports and payment receipts",
+      "Operation Theatre Notes(if applicable)",
+      "Emergency Notes, Initial Assessment Sheet and Indoor case papers(if applicable)",
+      "Original investigation test reports and payment receipts supported by Doctor's reference slip",
+      "MLC/FIR report, Post Mortem Report if applicable and conducted",
+      "Ambulance Receipt",
+      "Any other document as required by the Company to assess the Claim, in case fraud is suspected"
+    ]
+  },
+  "portability": {
+    "is_portable": true,
+    "ped_credit_available": true,
+    "waiting_period_credit": true
+  },
+  "metadata": {
+    "schema_version": "2.0.0",
+    "extraction_date": "2026-01-09T19:22:06.988140",
+    "extraction_method": "gemini-sectional-gemini-2.0-flash",
+    "confidence_score": null,
+    "source_documents": [
+      {
+        "document_id": "ultimate-care-----policy-terms-&-conditions",
+        "document_type": "Policy Wording",
+        "file_path": "/Users/jayanthiboddu/Downloads/Policy Documents/Care/Ultimate Care/ultimate-care-----policy-terms-&-conditions.pdf",
+        "total_pages": null
+      }
+    ],
+    "chunk_details": []
+  }
+}
