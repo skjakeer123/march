@@ -653,6 +653,22 @@ const PolicyAdvisorChat = ({
       setShowChatPolicyFeaturesDropdown(false);
     }
   };
+
+  const handlePolicyFeaturesToggle = () => {
+    if (onMobilePolicyFeaturesClick) {
+      onMobilePolicyFeaturesClick();
+      return;
+    }
+
+    if (!showChatPolicyFeaturesDropdown) {
+      setShowMenuSidePanel(false);
+      setShowComparisonSidePanel(false);
+      setShowSingleComparison(false);
+      setShowChatHistorySidebar(false);
+      setExpandedFeatureCategory(null);
+    }
+    setShowChatPolicyFeaturesDropdown(prev => !prev);
+  };
   
   // Handle payment modal close
   const handlePaymentModalClose = () => {
@@ -1427,6 +1443,15 @@ const PolicyAdvisorChat = ({
                     <Grid3x3 className="h-4 w-4 mr-1.5" />
                     <span>Choose Policy</span>
                   </motion.button>
+                  <motion.button
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    onClick={handlePolicyFeaturesToggle}
+                    className="bg-white border border-cyan-200 text-cyan-700 font-medium py-2 px-4 rounded-lg flex items-center justify-center transition-all duration-200 shadow-sm text-sm touch-manipulation"
+                    aria-label="Policy Features"
+                  >
+                    <span>Policy Features</span>
+                  </motion.button>
                   {/* Tip/Info icon - mobile only, right of Choose Policy */}
                   <div className="relative flex-shrink-0">
                     <motion.button
@@ -1665,7 +1690,7 @@ const PolicyAdvisorChat = ({
       )}
       {/* Check My Policy Free Button - Only shown when blocking side panels are not open */}
       {!isBlockingSidePanelOpen && (
-        <div className="absolute right-4 top-4 z-10">
+        <div className="absolute right-4 top-4 z-10 flex items-center gap-2">
           {/* Desktop version - original functionality */}
           <button
             onClick={onMenuClick}

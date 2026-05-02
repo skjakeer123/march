@@ -461,7 +461,7 @@ const PolicyComparisonSidePanel = ({
         transition={{ type: "spring", stiffness: 300, damping: 30 }}
         className="h-full w-full bg-white shadow-xl z-40 flex flex-col border-l border-gray-300 touch-pan-y"
       >
-        <div className="p-4 sm:p-5 bg-gradient-to-r from-cyan-50 to-blue-50 border-b-2 border-gray-300 flex justify-between items-center">
+        <div className="relative p-4 sm:p-5 bg-gradient-to-r from-cyan-50 to-blue-50 border-b-2 border-gray-300">
           <div className="flex items-center gap-3">
             <motion.div
               animate={{ rotate: [0, 10, -10, 0] }}
@@ -482,7 +482,7 @@ const PolicyComparisonSidePanel = ({
               e.stopPropagation();
               onClose();
             }}
-            className="p-2 text-gray-700 hover:bg-gray-200 rounded-lg transition-colors duration-200 min-w-touch min-h-touch flex items-center justify-center touch-manipulation"
+            className="absolute top-3 right-3 p-2 text-gray-700 hover:bg-gray-200 rounded-lg transition-colors duration-200 min-w-touch min-h-touch flex items-center justify-center touch-manipulation"
             aria-label="Close comparison"
           >
             <X className="h-5 w-5 sm:h-6 sm:w-6" />
@@ -561,7 +561,7 @@ const PolicyComparisonSidePanel = ({
       transition={{ type: "spring", stiffness: 300, damping: 30 }}
       className="fixed top-14 sm:top-14 right-0 bottom-0 w-full sm:w-3/4 bg-white shadow-xl z-40 flex flex-col rounded-l-xl sm:rounded-l-xl border-l border-gray-300"
     >
-      <div className="p-4 sm:p-5 bg-gradient-to-r from-cyan-50 to-blue-50 border-b-2 border-gray-300 flex justify-between items-center">
+      <div className="relative p-4 sm:p-5 bg-gradient-to-r from-cyan-50 to-blue-50 border-b-2 border-gray-300">
         <div className="flex items-center gap-3">
           <motion.div
             animate={{ rotate: [0, 10, -10, 0] }}
@@ -582,7 +582,7 @@ const PolicyComparisonSidePanel = ({
             e.stopPropagation();
             onClose();
           }}
-          className="p-2 text-gray-700 hover:bg-gray-200 rounded-lg transition-colors duration-200"
+          className="absolute top-3 right-3 p-2 text-gray-700 hover:bg-gray-200 rounded-lg transition-colors duration-200"
           aria-label="Close comparison"
         >
           <X className="h-5 w-5 sm:h-6 sm:w-6" />

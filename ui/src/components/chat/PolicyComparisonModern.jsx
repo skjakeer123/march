@@ -214,13 +214,28 @@ const PolicyComparisonModern = ({
       className={containerClasses}
     >
       {/* Header */}
-      <div className="p-4 sm:p-5 bg-gradient-to-r from-cyan-600 to-blue-600 border-b border-gray-300">
+      <div className="relative p-4 sm:p-5 bg-gradient-to-r from-cyan-600 to-blue-600 border-b border-gray-300">
         <div>
           <h3 className="text-lg sm:text-xl font-bold text-white">Policy Comparison</h3>
           <p className="text-xs sm:text-sm text-cyan-50 mt-1">
             Comparing {policiesToDisplay.length} {policiesToDisplay.length === 1 ? 'policy' : 'policies'}
           </p>
         </div>
+        <motion.button
+          whileHover={{ scale: 1.1, rotate: 90 }}
+          whileTap={{ scale: 0.9 }}
+          onClick={(e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            onClose();
+          }}
+          className="absolute top-3 right-3 p-2 text-white hover:bg-white/20 rounded-lg transition-colors duration-200"
+          aria-label="Close comparison"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </motion.button>
       </div>
 
       {/* Tabs + Content */}
